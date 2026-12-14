@@ -1,0 +1,63 @@
+# Release Notes
+
+## 2.3.13 — Top notifications
+- Removed the extra Copy code button; tap the room-code card to copy.
+- Notifications now appear at the top center of the app.
+
+## 2.3.12 — Profile interactions + download smoothness
+- Restored the Use tracker photo button and tracker avatar.
+- Fixed the clipped online dot on profile photos.
+- Moved Switch Profile and Settings to the right side of the profile hero with a clearer profiles icon.
+- Tap the watch-party room code to copy it.
+- Added MoonTV Community beside Offline Downloads; friends Refresh is now an icon-only button at the top-right.
+- Downloads page updates progress in place instead of flickering on every percentage tick.
+- Cleaner toast notifications: deduped, capped at three, adaptive timing.
+
+## 2.3.11 — Device photos only
+- Old remote/tracker avatar photo URLs are ignored; profile photos are chosen from device storage.
+- Shortened the cover search placeholder for phones.
+
+## 2.3.10 — Device photos + profile polish
+- Profile cover: choose a photo from device storage (auto-resized), search title artwork, pick a recent title or use the last watched title. The URL field was removed.
+- Fixed the cover search dialog clipping/scroll issue on phones; search results replace the recent list while searching.
+- Profile photo: choose from device storage; removed photo URLs and the tracker photo option.
+- New avatar icon choices with the moon as default, and a clearer switch-profile icon.
+- Extra spacing around the Friends Refresh / Lounge buttons.
+
+## 2.3.9 — Security update
+- Signed update manifests (Ed25519) and SHA-256 verification before installing updates.
+- HTTPS-only update downloads; unsigned manifests are rejected.
+- Backup exports redact tracker/API tokens; restore keeps the device's current secrets.
+- Wi-Fi Sync / Couch Remote: 6-digit PINs and a 30-second lockout after five wrong attempts; wildcard CORS removed.
+- Ko-fi QR on Windows and Copy link in System & About.
+
+## 2.3.8 — Friends, QR and copy titles
+- Ko-fi QR code on Windows (hidden on phones) with Support and Copy link actions.
+- Long-press (or right-click) a poster, title, history row or details title to copy its name.
+- Circle friends strip: Find circle, friend avatars, presence dots and quick watch-party badges.
+- Account & Trackers box removed from Profile; trackers are managed in Settings.
+- System & About restored on phones.
+
+## 2.3.7 — Cleaner profile + community
+- Removed the Account & Trackers box from Profile.
+- Added Support MoonTV on Ko-fi in System & About.
+- Circle friends strip replaced the large friend cards.
+
+## 2.3.6 — Profile polish + phone layout
+- Tighter phone top spacing on Profile and Search.
+- Searchable cover art picker: search a title, choose its backdrop or paste a URL.
+- Profile photo URL, tracker photo, larger avatar ring and online dot.
+- Community & Friends profile tab; standalone Community button removed.
+- Smaller moon in the Android launcher icon.
+- 27 themes, offline downloads, trackers and Wi-Fi features preserved.
+
+## 2.3.5 — Starry icon + download fixes
+- New starfield app icon for Windows, Android and iOS, with matching in-app brand mark and Android TV banner.
+- Delete control on every offline download card and for downloaded movies.
+- Fixed offline delete handlers and removed blank poster holes.
+- Fixed backup import, offline artwork port, tracker state after profile switches, and playback of completed downloads.
+
+## 2.3.4 — Personal profile
+- Cover photo/hero profile with avatar, tracker identity, Edit profile and Change cover.
+- Compact AniList / MyAnimeList / Trakt.tv login buttons.
+- Dead poster URLs show a themed title tile instead of a blank card.
