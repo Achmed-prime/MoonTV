@@ -14,8 +14,8 @@ Each release includes the Windows EXE, Android APK, SHA-256 checksums and releas
 
 | Platform | File | SHA-256 |
 |---|---|---|
-| Windows 10/11 (x64) | [MoonTV-2.3.13-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.13/MoonTV-2.3.13-windows-x64.exe) | `70D3267F0E32E3E814A188877D7204CEA98088C620000894B886E2887291C49A` |
-| Android 7.0+ (arm64) | [MoonTV-2.3.13-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.13/MoonTV-2.3.13-android-arm64.apk) | `03F5E6ADB1519B7CCC726DEBF4EF266A8319872F87BCF708624A173DF61DC070` |
+| Windows 10/11 (x64) | [MoonTV-2.3.13-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.13/MoonTV-2.3.13-windows-x64.exe) | `98377B05C3AE03B92121531BFDD0F285694EAE0BDC70D5FFEB3ED1571261B0E6` |
+| Android 7.0+ (arm64) | [MoonTV-2.3.13-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.13/MoonTV-2.3.13-android-arm64.apk) | `1FAFFC4A314D816622778DD8A61CB14A1176D61CBBFBA882B89902F59A4C1935` |
 
 ### What's new
 - Personal profile with cover artwork search and photos chosen from device storage.
@@ -37,15 +37,22 @@ Each release includes the Windows EXE, Android APK, SHA-256 checksums and releas
 - Friends Refresh is an icon-only button at the top-right.
 - Dead poster URLs show a title tile instead of a blank card.
 - Toast notifications appear at the top center, deduplicated and capped at three.
+- Offline: tabs with no cached data show an Offline card with Retry and Open Downloads instead of a blank screen; failed offline searches show "Search unavailable offline" instead of "No titles found"; catalog requests time out cleanly.
+- Offline behavior verified on Android with Wi-Fi and mobile data disabled: cached Movies loads, uncached tabs show the Offline card, Try again and Open Downloads work, and offline search shows its offline message with Retry.
 - Security: signed update manifests, SHA-256 verified installs, HTTPS-only updates, redacted backups, 6-digit LAN PINs with lockout.
+
+### Built with & memory use
+- Tauri 2 + Rust backend + plain HTML/CSS/ES-module frontend; system WebView on Windows (WebView2) and Android (Android System WebView).
+- Download sizes: 16.0 MB Windows EXE, 14.3 MB Android APK.
+- Measured 2.3.13 memory: Windows `MoonTV.exe` ~41 MB working set (about 479 MB working set / ~267 MB private across all MoonTV + WebView2 processes with the home feed loaded); Android whole app ~120 MB total PSS in `dumpsys meminfo` during active use.
 
 ### Install
 - **Windows:** run the EXE. SmartScreen may warn because it is not Authenticode-signed — choose **More info → Run anyway** from the official release link.
 - **Android:** open the APK and allow installation from your browser/file manager. Updates install over the existing app and keep your data.
 
 ### Notes
-- Windows EXE: `70D3267F…887291C49A`
-- Android APK: `03F5E6AD…3DF61DC070`
+- Windows EXE: `98377B05…61261B0E6`
+- Android APK: `1FAFFC4A…F59A4C1935`
 - The in-app updater uses signed manifests and verifies the package checksum before installing.
 
 ---

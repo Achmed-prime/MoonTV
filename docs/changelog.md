@@ -3,6 +3,7 @@
 ## 2.3.13 — Top notifications
 - Removed the extra Copy code button; tap the room-code card to copy.
 - Notifications now appear at the top center of the app.
+- Offline: cold-start tabs without cache now show an Offline card with Try again / Open Downloads; failed offline searches show a clear offline message; empty/offline feeds are never cached as valid; catalog/search requests time out instead of hanging. Verified on Android with Wi-Fi and mobile data disabled.
 
 ## 2.3.12 — Profile interactions + download smoothness
 - Restored the Use tracker photo button and tracker avatar.
