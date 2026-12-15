@@ -43,4 +43,4 @@ Yes. Create/switch profiles from the Profile screen. Each profile has its own wa
 MoonTV’s source code is not published. This repository contains the public documentation, screenshots and branding assets only.
 
 ### How can I support MoonTV?
-Visit [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp) or scan the Ko-fi QR code in **Settings → System & About** on Windows.
+Visit [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp) or scan the Ko-fi QR code in **Settings → Support** on Windows.

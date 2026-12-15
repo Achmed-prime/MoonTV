@@ -8,7 +8,36 @@ Each release includes the Windows EXE, Android APK, SHA-256 checksums and releas
 
 ---
 
-## v2.3.14 — Latest
+## v2.3.15 — Latest
+
+**Separate Support settings + color-named themes.**
+
+| Platform | File | SHA-256 |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV-2.3.15-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-windows-x64.exe) | `961F9FE7E0F6D7D562B53259E2ACCF19B4BD7FAF996C892CB5891A13BB93AC51` |
+| Android 7.0+ (arm64) | [MoonTV-2.3.15-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64.apk) | `B5F7A04151F0684DA7E7263D6F15256E38614EAE86B03A173490ABBE892DF872` |
+
+### What's new
+- **Support** is now its own Settings page with **MoonTV Discord** (Join Discord, Report a bug, Suggest an idea, live member/online count) and **Support MoonTV on Ko-fi** with QR on Windows. **System & About** is app/system settings only.
+- All **27 themes renamed to color names** (Amber Black, Amber Navy, Teal Black, Purple Black, Blue Steel, Green Moss, Cream Brown, Cool Blue, Sea Green, Neon Pink, Leaf Green, Burnt Orange, Neon Cyan, Snow Blue, Desert Orange, Spring Green, Autumn Orange, Wine Red, Lime Green, Crimson Red, Olive Green, Navy Red, Charcoal Red, Gold Navy, Sky Blue, Violet Purple, Coral Red). Saved theme ids stay compatible.
+- Removed old game/movie/anime badges from theme cards.
+- **Active resolvers** now says **Built-in** instead of a misleading “Online” when offline.
+- Added a read-only **`#releases`** channel on the MoonTV Discord server: https://discord.gg/CNvv6KwWet
+- Verified on Android (Samsung SM-A236B) with Wi-Fi and mobile data disabled: Support page, color theme names, cached Movies, Offline error cards and Search offline state all work with data preserved.
+
+### Built with & memory use
+- Tauri 2 + Rust backend + plain HTML/CSS/ES-module frontend; system WebView on Windows (WebView2) and Android (Android System WebView).
+- Download sizes: 16.05 MB Windows EXE, 14.3 MB Android APK.
+- Measured memory: Windows `MoonTV.exe` ~31–42 MB working set depending on page; all MoonTV + WebView2 processes ~479 MB working set / ~266 MB private memory with home feed loaded. Android ~123 MB total PSS in `dumpsys meminfo` during active use on 2.3.14/2.3.15.
+
+### Notes
+- Windows EXE: `961F9FE7…BB93AC51`
+- Android APK: `B5F7A041…92DF872`
+- Everything from 2.3.14 stays, including the official Discord integration, offline-aware UI, 27 themes, trackers, Wi-Fi Sync, Couch Remote and signed updates.
+
+---
+
+## v2.3.14
 
 **Official MoonTV Discord + live community stats.**
 

@@ -68,12 +68,13 @@ Settings → Appearance → Profile layout offers **Dashboard**, **Library** (ta
 
 ## MoonTV Discord
 
-- Open **Profile → MoonTV Community** or **Settings → System & About → Support MoonTV** to see the official **MoonTV Discord** card.
+- Open **Profile → MoonTV Community** or the separate **Settings → Support** page to see the official **MoonTV Discord** card.
 - It shows live **members / online** counts from Discord’s public invite API, with a safe fallback if you are offline.
 - Buttons open in your browser:
   - **Join Discord** — join the server.
   - **Report a bug** — opens the `#bug-reports` channel invite.
   - **Suggest an idea** — opens the `#suggestions` channel invite.
+- The server also has a read-only **`#releases`** channel for version notes and download links: [MoonTV Releases on Discord](https://discord.gg/CNvv6KwWet).
 - MoonTV does not ask for your Discord login or run a Discord bot/chat inside the app.
 - Direct links: [Join MoonTV Discord](https://discord.gg/V95V5hQuVZ) · [Report a bug](https://discord.gg/mynpM4vYTC) · [Suggest an idea](https://discord.gg/cNDvaG2Krv)
 
@@ -96,10 +97,10 @@ Tracker friends appear in the Profile friends strip and in **Community → Frien
 
 ![MoonTV themes](../assets/screenshots/themes.png)
 
-MoonTV includes **27 themes**:
+MoonTV includes **27 color-named themes** with dark and light palettes:
 
-- Core palettes: Warm Ink, Icon Ink, Deep Sea, Orchid, Steel, Moss, plus light and editorial themes.
-- Special themes: GTA 6, Zelda, Rust, Pragmata, Snow, Desert, Spring, Autumn, Harry Potter, Breaking Bad, La Casa de Papel, The Walking Dead, The Avengers, Black Clover, One Piece, Reincarnated as a Slime, Jujutsu Kaisen and Demon Slayer.
+- Dark: Amber Black, Amber Navy, Teal Black, Purple Black, Blue Steel, Green Moss, Neon Pink, Burnt Orange, Neon Cyan, Lime Green, Crimson Red, Olive Green, Navy Red, Charcoal Red, Gold Navy, Violet Purple, Coral Red.
+- Light: Cream Brown, Cool Blue, Sea Green, Leaf Green, Snow Blue, Desert Orange, Spring Green, Autumn Orange, Wine Red, Sky Blue.
 
 Theme mode can be **Manual**, **Auto** (sunrise/sunset) or **Random** (new pick on relaunch).
 
@@ -111,7 +112,8 @@ Theme mode can be **Manual**, **Auto** (sunrise/sunset) or **Random** (new pick 
 - **Network / Rust & Memory** — DNS and cache controls (desktop).
 - **AniList / MyAnimeList / Trakt.tv** — tracker accounts.
 - **Wi-Fi Sync** — local device-to-device sync.
-- **System & About** — check for updates, diagnostics, backups, reset settings, **MoonTV Discord** links (bug reports, suggestions, members) and **Support MoonTV on Ko-fi** with a QR code on Windows.
+- **System & About** — check for updates, diagnostics, backups, reset settings and keyboard shortcuts.
+- **Support** — separate support page with **MoonTV Discord** links (Join Discord, Report a bug, Suggest an idea) and **Support MoonTV on Ko-fi** with a QR code on Windows.
 
 ## Copy a title
 
@@ -121,5 +123,5 @@ Theme mode can be **Manual**, **Auto** (sunrise/sunset) or **Random** (new pick 
 
 ## Support
 
-- Open **Settings → System & About → Support MoonTV on Ko-fi**, or visit [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp).
+- Open **Settings → Support → Support MoonTV on Ko-fi**, or visit [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp).
 - On Windows, scan the QR code with your phone camera.

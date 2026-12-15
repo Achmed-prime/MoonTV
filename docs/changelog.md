@@ -1,5 +1,13 @@
 # Release Notes
 
+## 2.3.15 — Separate Support + color theme names
+- **Support** is now its own Settings page: MoonTV Discord (Join, Report a bug, Suggest an idea, live member/online count) and Ko-fi support with QR on Windows. **System & About** no longer mixes support links into app/system settings.
+- All **27 themes renamed to color names** (Amber Black, Amber Navy, Teal Black, Purple Black, Blue Steel, Green Moss, Cream Brown, Cool Blue, Sea Green, Neon Pink, Leaf Green, Burnt Orange, Neon Cyan, Snow Blue, Desert Orange, Spring Green, Autumn Orange, Wine Red, Lime Green, Crimson Red, Olive Green, Navy Red, Charcoal Red, Gold Navy, Sky Blue, Violet Purple, Coral Red). Saved theme ids stay compatible.
+- Removed old game/movie/anime theme badges from the picker.
+- **System & About → Active resolvers** now says **Built-in** instead of a misleading “Online” label when offline.
+- Offline testing on Android 2.3.14/2.3.15: cached tabs, Offline cards, Search unavailable offline, Discord fallback card and profile/download data preserved.
+- Discord: added read-only **`#releases`** channel for MoonTV version notes and download links (https://discord.gg/CNvv6KwWet).
+
 ## 2.3.14 — Official MoonTV Discord
 - Added the official MoonTV Discord server to **MoonTV Community** and **Settings → Support MoonTV**.
 - Shows live member/online counts from Discord's public invite API, with a safe fallback when offline.
