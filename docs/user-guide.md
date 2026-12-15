@@ -66,6 +66,17 @@ Settings → Appearance → Profile layout offers **Dashboard**, **Library** (ta
 - Remove a download with the trash button on the card, or from an offline title’s details page. This removes the downloaded files and any queued batch job for that title.
 - Offline artwork is cached so downloaded titles still show posters without internet.
 
+## MoonTV Discord
+
+- Open **Profile → MoonTV Community** or **Settings → System & About → Support MoonTV** to see the official **MoonTV Discord** card.
+- It shows live **members / online** counts from Discord’s public invite API, with a safe fallback if you are offline.
+- Buttons open in your browser:
+  - **Join Discord** — join the server.
+  - **Report a bug** — opens the `#bug-reports` channel invite.
+  - **Suggest an idea** — opens the `#suggestions` channel invite.
+- MoonTV does not ask for your Discord login or run a Discord bot/chat inside the app.
+- Direct links: [Join MoonTV Discord](https://discord.gg/V95V5hQuVZ) · [Report a bug](https://discord.gg/mynpM4vYTC) · [Suggest an idea](https://discord.gg/cNDvaG2Krv)
+
 ## Trackers and friends
 
 Open **Settings → AniList / MyAnimeList / Trakt.tv** to connect:
@@ -100,7 +111,7 @@ Theme mode can be **Manual**, **Auto** (sunrise/sunset) or **Random** (new pick 
 - **Network / Rust & Memory** — DNS and cache controls (desktop).
 - **AniList / MyAnimeList / Trakt.tv** — tracker accounts.
 - **Wi-Fi Sync** — local device-to-device sync.
-- **System & About** — check for updates, diagnostics, backups, reset settings, and **Support MoonTV on Ko-fi** with a QR code on Windows.
+- **System & About** — check for updates, diagnostics, backups, reset settings, **MoonTV Discord** links (bug reports, suggestions, members) and **Support MoonTV on Ko-fi** with a QR code on Windows.
 
 ## Copy a title
 

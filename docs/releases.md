@@ -8,7 +8,35 @@ Each release includes the Windows EXE, Android APK, SHA-256 checksums and releas
 
 ---
 
-## v2.3.13 — Latest
+## v2.3.14 — Latest
+
+**Official MoonTV Discord + live community stats.**
+
+| Platform | File | SHA-256 |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV-2.3.14-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.14/MoonTV-2.3.14-windows-x64.exe) | `FC0FD3CBD76EB46BCB370095C34920B9932813C2F9DA759001E41C2E6CA21D24` |
+| Android 7.0+ (arm64) | [MoonTV-2.3.14-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.14/MoonTV-2.3.14-android-arm64.apk) | `9BC9B796AF20D98BDE87A7A5B7FCC77DE93D8FB4B22240F97D07080EB1EC8195` |
+
+### What's new
+- **Official MoonTV Discord** in **MoonTV Community** and **Settings → Support MoonTV**.
+- Live **members / online** counts from Discord's public invite API with a safe offline fallback.
+- **Join Discord**, **🐞 Report a bug** (`#bug-reports`) and **💡 Suggest an idea** (`#suggestions`) buttons open in your browser.
+- No Discord login, in-app Discord chat or account linking; MoonTV stays server-free.
+- Direct links: [Join MoonTV Discord](https://discord.gg/V95V5hQuVZ) · [Report a bug](https://discord.gg/mynpM4vYTC) · [Suggest an idea](https://discord.gg/cNDvaG2Krv)
+
+### Built with & memory use
+- Tauri 2 + Rust backend + plain HTML/CSS/ES-module frontend; system WebView on Windows (WebView2) and Android (Android System WebView).
+- Download sizes: 16.05 MB Windows EXE, 14.3 MB Android APK.
+- Measured 2.3.14 Windows memory: `MoonTV.exe` ~31–42 MB working set depending on the loaded page; all MoonTV + WebView2 processes ~479 MB working set / ~266 MB private memory with the home feed loaded. Android whole app ~120 MB total PSS in `dumpsys meminfo` during active use.
+
+### Notes
+- Windows EXE: `FC0FD3CB…CA21D24`
+- Android APK: `9BC9B796…E1EC8195`
+- Everything from 2.3.13 stays, including offline-aware UI, 27 themes, trackers, Wi-Fi Sync, Couch Remote and signed updates.
+
+---
+
+## v2.3.13
 
 **One app. Every screen. Endless nights.**
 

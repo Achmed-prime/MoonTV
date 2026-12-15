@@ -1,5 +1,12 @@
 # Release Notes
 
+## 2.3.14 — Official MoonTV Discord
+- Added the official MoonTV Discord server to **MoonTV Community** and **Settings → Support MoonTV**.
+- Shows live member/online counts from Discord's public invite API, with a safe fallback when offline.
+- Quick buttons: **Join Discord**, **🐞 Report a bug** (`#bug-reports`) and **💡 Suggest an idea** (`#suggestions`) — opens in your browser.
+- No Discord login, chat or account linking inside the app; MoonTV remains server-free.
+- Invite links: https://discord.gg/V95V5hQuVZ · bug reports: https://discord.gg/mynpM4vYTC · suggestions: https://discord.gg/cNDvaG2Krv
+
 ## 2.3.13 — Top notifications
 - Removed the extra Copy code button; tap the room-code card to copy.
 - Notifications now appear at the top center of the app.
