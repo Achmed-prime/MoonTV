@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="MoonTV">
+  <defs>
+    <linearGradient id="bg" x1="0.15" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#0B1326"/>
+      <stop offset="0.52" stop-color="#070B16"/>
+      <stop offset="1" stop-color="#04060C"/>
+    </linearGradient>
+    <radialGradient id="nebulaA" cx="0.16" cy="0.06" r="0.8">
+      <stop offset="0" stop-color="#2C4278" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2C4278" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaB" cx="0.9" cy="0.94" r="0.62">
+      <stop offset="0" stop-color="#452A68" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#452A68" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6C86E" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#F6C86E" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#F6C86E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0.12" y1="0.05" x2="0.86" y2="1">
+      <stop offset="0" stop-color="#FFF6CD"/>
+      <stop offset="0.3" stop-color="#F9D983"/>
+      <stop offset="0.62" stop-color="#E5AD45"/>
+      <stop offset="0.86" stop-color="#C07F29"/>
+      <stop offset="1" stop-color="#9A5D1D"/>
+    </linearGradient>
+    <linearGradient id="playGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9DE"/>
+      <stop offset="0.45" stop-color="#FCE49C"/>
+      <stop offset="1" stop-color="#EAB652"/>
+    </linearGradient>
+    <radialGradient id="holeShade" cx="0.5" cy="0.48" r="0.52">
+      <stop offset="0" stop-color="#070B16" stop-opacity="0.94"/>
+      <stop offset="0.68" stop-color="#070B16" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonSheen" cx="0.32" cy="0.22" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="playShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <mask id="crescentMask">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <circle cx="624" cy="470" r="246" fill="#000"/>
+    </mask>
+    <symbol id="spark" viewBox="-1 -1 2 2">
+      <path d="M0 -1C0.07 -0.32 0.32 -0.07 1 0C0.32 0.07 0.07 0.32 0 1C-0.07 0.32 -0.32 0.07 -1 0C-0.32 -0.07 -0.07 -0.32 0 -1Z"/>
+    </symbol>
+  </defs>
+
+  <rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="232" fill="url(#nebulaA)"/>
+  <rect width="1024" height="1024" rx="232" fill="url(#nebulaB)"/>
+
+  <circle cx="474" cy="516" r="356" fill="url(#halo)"/>
+  <circle cx="624" cy="470" r="250" fill="url(#holeShade)"/>
+
+  <g mask="url(#crescentMask)">
+    <circle cx="474" cy="516" r="288" fill="url(#gold)"/>
+    <circle cx="474" cy="516" r="288" fill="url(#moonSheen)"/>
+    <circle cx="474" cy="516" r="285" fill="none" stroke="#FFEFB8" stroke-opacity="0.42" stroke-width="3"/>
+  </g>
+
+  <path d="M588 447L698 506L588 565Z" fill="#02040A" opacity="0.45" filter="url(#playShadow)"/>
+  <path d="M586 444L700 505L586 566Z" fill="url(#playGold)" stroke="url(#playGold)" stroke-width="23" stroke-linejoin="round"/>
+  <path d="M604 466L672 505L604 544Z" fill="#FFF4C9" opacity="0.34"/>
+
+  <g fill="#FFE9A8">
+    <use href="#spark" x="716" y="218" width="58" height="58"/>
+    <use href="#spark" x="832" y="342" width="30" height="30"/>
+    <use href="#spark" x="780" y="136" width="20" height="20"/>
+    <use href="#spark" x="888" y="486" width="16" height="16"/>
+    <use href="#spark" x="332" y="142" width="14" height="14" opacity="0.8"/>
+    <use href="#spark" x="700" y="736" width="13" height="13" opacity="0.75"/>
+    <use href="#spark" x="884" y="624" width="12" height="12" opacity="0.7"/>
+  </g>
+  <g fill="#FFF4D0">
+    <circle cx="690" cy="118" r="3.6" opacity="0.85"/>
+    <circle cx="862" cy="246" r="2.6" opacity="0.7"/>
+    <circle cx="946" cy="424" r="3" opacity="0.65"/>
+    <circle cx="170" cy="258" r="3" opacity="0.6"/>
+    <circle cx="146" cy="700" r="2.4" opacity="0.55"/>
+    <circle cx="262" cy="850" r="3" opacity="0.55"/>
+    <circle cx="622" cy="838" r="2.6" opacity="0.6"/>
+    <circle cx="932" cy="764" r="2.4" opacity="0.5"/>
+  </g>
+</svg>
