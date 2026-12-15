@@ -21,7 +21,7 @@ All images here are ready for the MoonTV documentation site, Ko-fi page, Product
 | `search.png` | Search results with keyboard and filters |
 | `profile.png` | Profile hero, stats and circle friends strip |
 | `themes.png` | Theme engine and palette picker |
-| `support.png` | System & About → Support MoonTV on Ko-fi with QR |
+| `support.png` | Support MoonTV on Ko-fi with QR (Settings → Support) |
 | `phone-profile.png` | Android profile layout |
 
 The screenshots use a clean demo profile named **MoonTV**; no real user account or personal viewing history is included.
