@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.3.13-D9A441?style=for-the-badge" />
+  <img alt="Version" src="https://img.shields.io/badge/version-2.3.14-D9A441?style=for-the-badge" />
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20Android-4A6FA5?style=for-the-badge" />
   <img alt="Server" src="https://img.shields.io/badge/server-none-2E7D5B?style=for-the-badge" />
   <img alt="Themes" src="https://img.shields.io/badge/themes-27-B57EDC?style=for-the-badge" />
@@ -70,6 +70,7 @@
 - **Couch Remote** — control playback from your phone over local Wi-Fi.
 - **Ko-fi support built in** — scan the QR code on Windows or open `ko-fi.com/moontvapp` from the app.
 - **Server-free by design** — no MoonTV social server, no online account, no server beta channel.
+- **Official MoonTV Discord** — from **MoonTV Community** or **Settings → Support MoonTV**, see live member/online counts, join the server, open the bug-report channel or suggest an improvement. Opens in your browser; no Discord login inside MoonTV.
 - **Offline-aware UI** — cached tabs still open without internet, and missing feeds or failed searches show a clear offline card with Retry and Open Downloads instead of a blank screen.
 
 ---
@@ -81,14 +82,14 @@ MoonTV is built with **Tauri 2** and a **Rust** backend, with a plain HTML/CSS/E
 - **Windows 10/11:** Tauri 2 + Rust + Microsoft Edge WebView2 (x64)
 - **Android 7.0+:** Tauri 2 + Rust + Android System WebView (arm64)
 
-That keeps the downloads compact: the 2.3.13 Windows build is a single **16.0 MB** EXE and the Android build is a **14.3 MB** APK.
+That keeps the downloads compact: the 2.3.14 Windows build is a single **16.0 MB** EXE and the Android build is a **14.3 MB** APK.
 
-Memory use measured for 2.3.13 (actual Task Manager / `dumpsys meminfo` readings, not estimates — real use varies by page, images, theme and open downloads):
+Memory use measured for 2.3.14 (actual Task Manager / `dumpsys meminfo` readings, not estimates — real use varies by page, images, theme and open downloads):
 
 | Platform | What was measured | Result |
 |---|---|---|
-| Windows 10/11 | `MoonTV.exe` process only, home feed loaded | ~41 MB working set |
-| Windows 10/11 | `MoonTV.exe` + its WebView2 processes, home feed loaded | ~479 MB working set total (~267 MB private memory) |
+| Windows 10/11 | `MoonTV.exe` process only, loaded page | ~31–42 MB working set |
+| Windows 10/11 | `MoonTV.exe` + its WebView2 processes, home feed loaded | ~479 MB working set total (~266 MB private memory) |
 | Android (Samsung SM-A236B) | Whole app via `adb shell dumpsys meminfo`, active use | ~120 MB total PSS |
 
 MoonTV's own Rust process is small; most of the total on Windows comes from the system WebView2 renderer processes that draw the interface. Because MoonTV relies on the WebView already installed with Windows and Android rather than shipping a separate runtime, the installers stay small.
@@ -99,8 +100,8 @@ MoonTV's own Rust process is small; most of the total on Windows comes from the 
 
 | Platform | File |
 |---|---|
-| Windows (x64) | [MoonTV-2.3.13-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.13/MoonTV-2.3.13-windows-x64.exe) |
-| Android (arm64) | [MoonTV-2.3.13-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.13/MoonTV-2.3.13-android-arm64.apk) |
+| Windows (x64) | [MoonTV-2.3.14-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.14/MoonTV-2.3.14-windows-x64.exe) |
+| Android (arm64) | [MoonTV-2.3.14-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.14/MoonTV-2.3.14-android-arm64.apk) |
 
 See all versions on the [Releases page](https://github.com/Achmed-prime/MoonTV/releases) or read the [release notes](docs/releases.md).
 
