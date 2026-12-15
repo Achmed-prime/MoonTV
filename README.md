@@ -70,6 +70,28 @@
 - **Couch Remote** — control playback from your phone over local Wi-Fi.
 - **Ko-fi support built in** — scan the QR code on Windows or open `ko-fi.com/moontvapp` from the app.
 - **Server-free by design** — no MoonTV social server, no online account, no server beta channel.
+- **Offline-aware UI** — cached tabs still open without internet, and missing feeds or failed searches show a clear offline card with Retry and Open Downloads instead of a blank screen.
+
+---
+
+## Built with & real memory use
+
+MoonTV is built with **Tauri 2** and a **Rust** backend, with a plain HTML/CSS/ES-module frontend. It uses the operating system's WebView instead of bundling its own browser engine:
+
+- **Windows 10/11:** Tauri 2 + Rust + Microsoft Edge WebView2 (x64)
+- **Android 7.0+:** Tauri 2 + Rust + Android System WebView (arm64)
+
+That keeps the downloads compact: the 2.3.13 Windows build is a single **16.0 MB** EXE and the Android build is a **14.3 MB** APK.
+
+Memory use measured for 2.3.13 (actual Task Manager / `dumpsys meminfo` readings, not estimates — real use varies by page, images, theme and open downloads):
+
+| Platform | What was measured | Result |
+|---|---|---|
+| Windows 10/11 | `MoonTV.exe` process only, home feed loaded | ~41 MB working set |
+| Windows 10/11 | `MoonTV.exe` + its WebView2 processes, home feed loaded | ~479 MB working set total (~267 MB private memory) |
+| Android (Samsung SM-A236B) | Whole app via `adb shell dumpsys meminfo`, active use | ~120 MB total PSS |
+
+MoonTV's own Rust process is small; most of the total on Windows comes from the system WebView2 renderer processes that draw the interface. Because MoonTV relies on the WebView already installed with Windows and Android rather than shipping a separate runtime, the installers stay small.
 
 ---
 

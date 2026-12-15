@@ -157,6 +157,7 @@
       <nav>
         <a href="#screenshots">Screenshots</a>
         <a href="#features">Features</a>
+        <a href="#tech">Tech</a>
         <a href="#download">Download</a>
         <a href="https://github.com/Achmed-prime/MoonTV/releases">Releases</a>
         <a href="#docs">Docs</a>
@@ -244,6 +245,26 @@
           <div class="feature"><div class="ico">📋</div><h3>Copy titles</h3><p>Long-press or right-click a title to copy its name to the clipboard.</p></div>
           <div class="feature"><div class="ico">🌙</div><h3>Server-free</h3><p>No PC server, no online account, no server beta channel. Your data stays with you.</p></div>
           <div class="feature"><div class="ico">☕</div><h3>Ko-fi support</h3><p>Support development at ko-fi.com/moontvapp or scan the QR code inside the Windows app.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tech">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-label">Tech</div>
+            <h2>Built small, measured honestly</h2>
+          </div>
+          <div class="section-note">Tauri 2 + Rust with the operating system's WebView — no bundled browser engine. Memory figures are real readings from version 2.3.13; usage varies by page, images and theme.</div>
+        </div>
+        <div class="features">
+          <div class="feature"><div class="ico">🦀</div><h3>Tauri 2 + Rust</h3><p>Rust backend and a plain HTML/CSS/ES-module interface. Windows uses Microsoft Edge WebView2; Android uses Android System WebView.</p></div>
+          <div class="feature"><div class="ico">📦</div><h3>Compact downloads</h3><p>The Windows 2.3.13 build is a single 16.0 MB EXE; the Android APK is 14.3 MB. No separate Chromium or Electron runtime is shipped.</p></div>
+          <div class="feature"><div class="ico">🧠</div><h3>Memory use</h3><p>On Windows, MoonTV.exe itself used about 41 MB working set while the home feed was loaded. All MoonTV + WebView2 processes together used about 479 MB working set (~267 MB private). On Android, the whole app measured about 120 MB total PSS via <code>dumpsys meminfo</code> during active use.</p></div>
+          <div class="feature"><div class="ico">✈️</div><h3>Offline-aware</h3><p>Cached tabs open without internet, and unavailable feeds or searches show an offline card with Retry and Open Downloads instead of a blank screen.</p></div>
+          <div class="feature"><div class="ico">🔐</div><h3>Verified updates</h3><p>Ed25519-signed update manifests, SHA-256 package checks and HTTPS-only update downloads.</p></div>
+          <div class="feature"><div class="ico">🖥️</div><h3>Server-free data</h3><p>Profiles, history, watchlists and downloads live locally. Trackers connect directly; there is no MoonTV account server.</p></div>
         </div>
       </div>
     </section>
