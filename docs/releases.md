@@ -4,7 +4,7 @@ All official releases are published on the GitHub **Releases** page:
 
 **https://github.com/Achmed-prime/MoonTV/releases**
 
-Each release includes the Windows EXE, Android APK, SHA-256 checksums and release notes.
+Each release includes the Windows EXE, Android APKs (arm64-v8a, armeabi-v7a and universal), SHA-256 checksums and release notes.
 
 ---
 
@@ -15,7 +15,11 @@ Each release includes the Windows EXE, Android APK, SHA-256 checksums and releas
 | Platform | File | SHA-256 |
 |---|---|---|
 | Windows 10/11 (x64) | [MoonTV-2.3.15-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-windows-x64.exe) | `961F9FE7E0F6D7D562B53259E2ACCF19B4BD7FAF996C892CB5891A13BB93AC51` |
-| Android 7.0+ (arm64) | [MoonTV-2.3.15-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64.apk) | `B5F7A04151F0684DA7E7263D6F15256E38614EAE86B03A173490ABBE892DF872` |
+| Android — arm64-v8a | [MoonTV-2.3.15-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64-v8a.apk) | `B5F7A04151F0684DA7E7263D6F15256E38614EAE86B03A173490ABBE892DF872` |
+| Android — armeabi-v7a | [MoonTV-2.3.15-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-armeabi-v7a.apk) | `420EC22669DF7BDED50B1B87A6AB1DE0E8958AD90E632D8F19FCAB3D7390355F` |
+| Android — Universal | [MoonTV-2.3.15-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-universal.apk) | `E48F262CADF1137863BFB27426B0A1899F3AD696EAC39A5B7E2CFB88D2A23870` |
+
+Android APK sizes: arm64-v8a 14.3 MB · armeabi-v7a 10.45 MB · Universal 22.47 MB (contains both ABIs). All signed with the same MoonTV production key.
 
 ### What's new
 - **Support** is now its own Settings page with **MoonTV Discord** (Join Discord, Report a bug, Suggest an idea, live member/online count) and **Support MoonTV on Ko-fi** with QR on Windows. **System & About** is app/system settings only.
@@ -27,12 +31,14 @@ Each release includes the Windows EXE, Android APK, SHA-256 checksums and releas
 
 ### Built with & memory use
 - Tauri 2 + Rust backend + plain HTML/CSS/ES-module frontend; system WebView on Windows (WebView2) and Android (Android System WebView).
-- Download sizes: 16.05 MB Windows EXE, 14.3 MB Android APK.
+- Download sizes: 16.05 MB Windows EXE; Android arm64-v8a 14.3 MB, armeabi-v7a 10.45 MB, Universal 22.47 MB.
 - Measured memory: Windows `MoonTV.exe` ~31–42 MB working set depending on page; all MoonTV + WebView2 processes ~479 MB working set / ~266 MB private memory with home feed loaded. Android ~123 MB total PSS in `dumpsys meminfo` during active use on 2.3.14/2.3.15.
 
 ### Notes
 - Windows EXE: `961F9FE7…BB93AC51`
-- Android APK: `B5F7A041…92DF872`
+- Android arm64-v8a APK: `B5F7A041…92DF872`
+- Android armeabi-v7a APK: `420EC226…D7390355F`
+- Android Universal APK: `E48F262C…8D2A23870`
 - Everything from 2.3.14 stays, including the official Discord integration, offline-aware UI, 27 themes, trackers, Wi-Fi Sync, Couch Remote and signed updates.
 
 ---
@@ -55,7 +61,7 @@ Each release includes the Windows EXE, Android APK, SHA-256 checksums and releas
 
 ### Built with & memory use
 - Tauri 2 + Rust backend + plain HTML/CSS/ES-module frontend; system WebView on Windows (WebView2) and Android (Android System WebView).
-- Download sizes: 16.05 MB Windows EXE, 14.3 MB Android APK.
+- Download sizes: 16.05 MB Windows EXE; Android arm64-v8a 14.3 MB, armeabi-v7a 10.45 MB, Universal 22.47 MB.
 - Measured 2.3.14 Windows memory: `MoonTV.exe` ~31–42 MB working set depending on the loaded page; all MoonTV + WebView2 processes ~479 MB working set / ~266 MB private memory with the home feed loaded. Android whole app ~120 MB total PSS in `dumpsys meminfo` during active use.
 
 ### Notes

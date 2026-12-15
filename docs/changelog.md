@@ -1,6 +1,7 @@
 # Release Notes
 
 ## 2.3.15 — Separate Support + color theme names
+- **Android APK variants:** release now includes **arm64-v8a** (14.3 MB), **armeabi-v7a** (10.45 MB) and **Universal** (arm64-v8a + armeabi-v7a, 22.47 MB), all signed with the production key. `SHA256SUMS-2.3.15.txt` lists all four files.
 - **Support** is now its own Settings page: MoonTV Discord (Join, Report a bug, Suggest an idea, live member/online count) and Ko-fi support with QR on Windows. **System & About** no longer mixes support links into app/system settings.
 - All **27 themes renamed to color names** (Amber Black, Amber Navy, Teal Black, Purple Black, Blue Steel, Green Moss, Cream Brown, Cool Blue, Sea Green, Neon Pink, Leaf Green, Burnt Orange, Neon Cyan, Snow Blue, Desert Orange, Spring Green, Autumn Orange, Wine Red, Lime Green, Crimson Red, Olive Green, Navy Red, Charcoal Red, Gold Navy, Sky Blue, Violet Purple, Coral Red). Saved theme ids stay compatible.
 - Removed old game/movie/anime theme badges from the picker.
