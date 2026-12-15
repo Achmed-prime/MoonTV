@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.3.14-D9A441?style=for-the-badge" />
+  <img alt="Version" src="https://img.shields.io/badge/version-2.3.15-D9A441?style=for-the-badge" />
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20Android-4A6FA5?style=for-the-badge" />
   <img alt="Server" src="https://img.shields.io/badge/server-none-2E7D5B?style=for-the-badge" />
   <img alt="Themes" src="https://img.shields.io/badge/themes-27-B57EDC?style=for-the-badge" />
@@ -60,7 +60,7 @@
 ## Features
 
 - **Movies, TV and anime** in one library with hero banners, rows, search, filters and genre browsing.
-- **27 hand-crafted themes** — 9 core palettes plus 18 special game, nature, movie and anime themes, with manual, auto (sunrise/sunset) and random modes.
+- **27 hand-crafted themes** — dark and light palettes named after their colors (Amber Black, Amber Navy, Teal Black, Purple Black, Blue Steel, Green Moss, Cream Brown, Cool Blue, Sea Green, Neon Pink, Leaf Green, Burnt Orange, Neon Cyan, Snow Blue, Desert Orange, Spring Green, Autumn Orange, Wine Red, Lime Green, Crimson Red, Olive Green, Navy Red, Charcoal Red, Gold Navy, Sky Blue, Violet Purple, Coral Red), with manual, auto (sunrise/sunset) and random modes.
 - **Rich title pages** with artwork, cast, episode lists, batch save and official title logos.
 - **Offline downloads** — save episodes or movies, manage them from Profile → Downloads, and delete any title with one tap.
 - **Tracker accounts** — connect **AniList**, **MyAnimeList** and **Trakt.tv** directly from Settings for watchlists, stats and progress sync.
@@ -70,7 +70,7 @@
 - **Couch Remote** — control playback from your phone over local Wi-Fi.
 - **Ko-fi support built in** — scan the QR code on Windows or open `ko-fi.com/moontvapp` from the app.
 - **Server-free by design** — no MoonTV social server, no online account, no server beta channel.
-- **Official MoonTV Discord** — from **MoonTV Community** or **Settings → Support MoonTV**, see live member/online counts, join the server, open the bug-report channel or suggest an improvement. Opens in your browser; no Discord login inside MoonTV.
+- **Official MoonTV Discord** — from **MoonTV Community** or the separate **Settings → Support** page, see live member/online counts, join the server, open the bug-report channel or suggest an improvement. Opens in your browser; no Discord login inside MoonTV.
 - **Offline-aware UI** — cached tabs still open without internet, and missing feeds or failed searches show a clear offline card with Retry and Open Downloads instead of a blank screen.
 
 ---
@@ -82,9 +82,9 @@ MoonTV is built with **Tauri 2** and a **Rust** backend, with a plain HTML/CSS/E
 - **Windows 10/11:** Tauri 2 + Rust + Microsoft Edge WebView2 (x64)
 - **Android 7.0+:** Tauri 2 + Rust + Android System WebView (arm64)
 
-That keeps the downloads compact: the 2.3.14 Windows build is a single **16.0 MB** EXE and the Android build is a **14.3 MB** APK.
+That keeps the downloads compact: the 2.3.15 Windows build is a single **16.0 MB** EXE and the Android build is a **14.3 MB** APK.
 
-Memory use measured for 2.3.14 (actual Task Manager / `dumpsys meminfo` readings, not estimates — real use varies by page, images, theme and open downloads):
+Memory use measured for 2.3.15 (actual Task Manager / `dumpsys meminfo` readings, not estimates — real use varies by page, images, theme and open downloads):
 
 | Platform | What was measured | Result |
 |---|---|---|
@@ -100,8 +100,8 @@ MoonTV's own Rust process is small; most of the total on Windows comes from the 
 
 | Platform | File |
 |---|---|
-| Windows (x64) | [MoonTV-2.3.14-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.14/MoonTV-2.3.14-windows-x64.exe) |
-| Android (arm64) | [MoonTV-2.3.14-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.14/MoonTV-2.3.14-android-arm64.apk) |
+| Windows (x64) | [MoonTV-2.3.15-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-windows-x64.exe) |
+| Android (arm64) | [MoonTV-2.3.15-android-arm64.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64.apk) |
 
 See all versions on the [Releases page](https://github.com/Achmed-prime/MoonTV/releases) or read the [release notes](docs/releases.md).
 
@@ -144,7 +144,7 @@ The app checks a signed update manifest and verifies the package checksum before
 MoonTV is built and maintained independently. If it is useful to you:
 
 - ☕ **Ko-fi:** [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp)
-- Or scan the Ko-fi QR inside **Settings → System & About** on Windows.
+- Or scan the Ko-fi QR inside **Settings → Support** on Windows.
 
 ---
 
