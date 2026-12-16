@@ -4,132 +4,88 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>MoonTV — Movies, TV and anime for Windows & Android</title>
-<meta name="description" content="MoonTV is a clean, server-free movie, TV and anime app for Windows and Android with 27 color-named themes, offline downloads, tracker sync, Wi-Fi Sync, Discord community and signed updates." />
-<meta name="theme-color" content="#070b16" />
-<meta name="color-scheme" content="dark" />
-<link rel="canonical" href="https://achmed-prime.github.io/MoonTV/" />
+<meta name="description" content="MoonTV is a clean, server-free movie, TV and anime app for Windows and Android with 27 themes, offline downloads, tracker sync, Wi-Fi Sync and watch parties." />
+<meta property="og:title" content="MoonTV — Endless nights, endless stories." />
+<meta property="og:description" content="Movies, TV and anime in one clean app for Windows and Android. No PC server, no account required." />
+<meta property="og:image" content="assets/branding/social-preview.png" />
 <link rel="icon" href="assets/branding/icon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="assets/branding/icon.png" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://achmed-prime.github.io/MoonTV/" />
-<meta property="og:title" content="MoonTV — Endless nights, endless stories." />
-<meta property="og:description" content="Movies, TV and anime in one clean app for Windows and Android. No PC server, no MoonTV account required." />
-<meta property="og:image" content="https://achmed-prime.github.io/MoonTV/assets/branding/social-preview.png" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="MoonTV — Movies, TV and anime for Windows & Android" />
-<meta name="twitter:description" content="Clean, server-free movie, TV and anime app for Windows and Android." />
-<meta name="twitter:image" content="https://achmed-prime.github.io/MoonTV/assets/branding/social-preview.png" />
 <style>
   :root {
     --bg: #070b16;
     --bg2: #0b1326;
     --card: #0e1628;
     --line: rgba(255, 255, 255, 0.09);
-    --line-strong: rgba(246, 200, 110, 0.34);
+    --line-strong: rgba(246, 200, 110, 0.32);
     --text: #f8f2e4;
     --muted: #a9b0c2;
     --gold: #f1c768;
     --gold2: #e3ac48;
-    --blue: #5865f2;
+    --blue: #2c4278;
     --radius: 22px;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  html { scroll-behavior: smooth; }
   body {
     margin: 0;
     color: var(--text);
     background:
-      radial-gradient(900px 520px at 10% -6%, rgba(44, 66, 120, 0.5), transparent 62%),
-      radial-gradient(760px 460px at 96% 24%, rgba(88, 101, 242, 0.22), transparent 60%),
-      radial-gradient(700px 420px at 50% 100%, rgba(76, 44, 104, 0.2), transparent 60%),
+      radial-gradient(900px 520px at 12% -5%, rgba(44, 66, 120, 0.48), transparent 62%),
+      radial-gradient(800px 480px at 95% 28%, rgba(69, 42, 104, 0.32), transparent 60%),
       var(--bg);
     font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
     line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
   }
-  img { max-width: 100%; }
-  a { color: inherit; }
   .wrap { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+  a { color: inherit; }
   .top {
-    position: sticky; top: 0; z-index: 20;
+    position: sticky; top: 0; z-index: 10;
     backdrop-filter: blur(14px);
-    background: rgba(7, 11, 22, 0.82);
+    background: rgba(7, 11, 22, 0.78);
     border-bottom: 1px solid var(--line);
   }
-  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: Bahnschrift, "Segoe UI", sans-serif; font-weight: 700; font-size: 1.15rem; letter-spacing: -0.3px; }
-  .brand img { width: 34px; height: 34px; border-radius: 10px; display: block; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; }
   .brand span { color: var(--gold); }
   nav { display: flex; gap: 20px; align-items: center; font-size: 0.88rem; }
-  nav a { color: var(--muted); text-decoration: none; transition: color .15s ease; }
+  nav a { color: var(--muted); text-decoration: none; }
   nav a:hover { color: var(--text); }
   nav .nav-kofi { color: var(--gold); font-weight: 600; }
-  @media (max-width: 780px) { nav a:not(.nav-kofi) { display: none; } }
+  @media (max-width: 720px) { nav a:not(.nav-kofi) { display: none; } }
 
-  .hero { padding: 44px 0 24px; }
-  .hero-grid { display: grid; grid-template-columns: 1.06fr 0.94fr; gap: 34px; align-items: center; }
-  .hero-badge {
-    display: inline-flex; align-items: center; gap: 9px;
-    padding: 6px 13px 6px 8px; border-radius: 999px;
-    border: 1px solid var(--line-strong); background: rgba(241, 199, 104, 0.08);
-    color: var(--gold); font-family: Consolas, "Courier New", monospace;
-    font-size: 0.72rem; letter-spacing: 1.2px; text-transform: uppercase;
+  .hero { padding: 34px 0 18px; }
+  .cover { width: 100%; display: block; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45); }
+  .eyebrow {
+    margin: 32px 0 10px;
+    color: var(--gold);
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
   }
-  .hero-badge img { width: 24px; height: 24px; border-radius: 7px; }
-  h1 { margin: 18px 0 0; font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1.03; letter-spacing: -1.7px; }
+  h1 { margin: 0; font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -1.6px; }
   h1 span { color: var(--gold); }
-  .lead { max-width: 620px; margin: 18px 0 0; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.1rem); }
-  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .lead { max-width: 720px; margin: 18px 0 0; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.13rem); }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     padding: 12px 20px; border-radius: 999px;
     background: linear-gradient(180deg, #f9d983, var(--gold2));
     color: #171208; font-weight: 700; text-decoration: none;
     border: 1px solid transparent;
-    transition: transform .15s ease, filter .15s ease;
+    transition: transform 0.15s ease, filter 0.15s ease;
   }
   .btn:hover { transform: translateY(-1px); filter: brightness(1.06); }
   .btn.ghost { background: rgba(255, 255, 255, 0.06); color: var(--text); border-color: var(--line); font-weight: 600; }
   .btn.ghost:hover { border-color: var(--line-strong); }
-  .btn.discord { background: #5865f2; color: #fff; }
-  .meta { margin-top: 16px; color: var(--muted); font-family: Consolas, "Courier New", monospace; font-size: 0.75rem; letter-spacing: 0.4px; }
-  .hero-art { position: relative; }
-  .hero-art::before {
-    content: ""; position: absolute; inset: 12% 6%; border-radius: 999px;
-    background: radial-gradient(closest-side, rgba(241, 199, 104, 0.3), transparent 72%);
-    filter: blur(28px); opacity: .75; pointer-events: none;
-  }
-  .cover { position: relative; width: 100%; display: block; border-radius: var(--radius); border: 1px solid var(--line-strong); box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5); }
-  .stat-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 30px; }
-  .stat { padding: 12px 14px; border-radius: 15px; background: rgba(255, 255, 255, 0.035); border: 1px solid var(--line); }
-  .stat strong { display: block; font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: 1.15rem; color: var(--text); line-height: 1.2; }
-  .stat span { color: var(--muted); font-size: 0.75rem; }
-  @media (max-width: 880px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 26px; }
-    .hero-art { max-width: 640px; margin: 0 auto; }
-    .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
+  .meta { margin-top: 18px; color: var(--muted); font-family: "Consolas", "Courier New", monospace; font-size: 0.76rem; letter-spacing: 0.4px; }
 
-  .section { padding: 54px 0 10px; }
+  .section { padding: 58px 0 10px; }
   .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
-  .section-label { color: var(--gold); font-family: Consolas, "Courier New", monospace; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; }
+  .section-label { color: var(--gold); font-family: "Consolas", "Courier New", monospace; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; }
   h2 { margin: 4px 0 0; font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: clamp(1.6rem, 3vw, 2.25rem); letter-spacing: -0.7px; }
-  .section-note { color: var(--muted); font-size: 0.9rem; max-width: 540px; }
-
-  .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-  .feature {
-    padding: 19px; border-radius: 18px;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
-    border: 1px solid var(--line);
-    transition: border-color .15s ease, transform .15s ease;
-  }
-  .feature:hover { border-color: var(--line-strong); transform: translateY(-2px); }
-  .feature .ico { width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: rgba(241, 199, 104, 0.12); border: 1px solid var(--line-strong); font-size: 1.05rem; }
-  .feature h3 { margin: 13px 0 5px; font-size: 1rem; }
-  .feature p { margin: 0; color: var(--muted); font-size: 0.87rem; }
-  .feature code { color: var(--gold); font-family: Consolas, monospace; font-size: 0.8rem; }
-  @media (max-width: 900px) { .features { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 560px) { .features { grid-template-columns: 1fr; } }
+  .section-note { color: var(--muted); font-size: 0.9rem; max-width: 520px; }
 
   .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .shot {
@@ -143,36 +99,39 @@
   .shot figcaption strong { color: var(--text); font-weight: 600; }
   .shot.wide { grid-column: 1 / -1; }
   .shot.phone { display: flex; flex-direction: column; align-items: center; }
-  .shot.phone a { display: block; width: min(270px, 78%); }
+  .shot.phone a { display: block; width: min(280px, 80%); }
   .shot.phone figcaption { text-align: center; }
   @media (max-width: 760px) { .gallery { grid-template-columns: 1fr; } }
 
-  .downloads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  .dl-card {
-    padding: 22px; border-radius: 20px;
-    background: linear-gradient(150deg, rgba(44, 66, 120, 0.26), rgba(14, 22, 40, 0.72));
+  .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .feature {
+    padding: 20px; border-radius: 18px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
     border: 1px solid var(--line);
   }
-  .dl-card h3 { margin: 0 0 4px; font-size: 1.2rem; }
-  .dl-card p { margin: 0 0 16px; color: var(--muted); font-size: 0.88rem; }
-  .dl-card .btn { width: 100%; }
-  .dl-card .small { margin: 12px 0 0; font-size: 0.77rem; color: var(--muted); }
-  .variant-list { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
-  .variant {
-    display: flex; align-items: center; justify-content: space-between; gap: 10px;
-    padding: 9px 12px; border-radius: 12px; text-decoration: none;
-    background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line);
-    font-size: 0.82rem; transition: border-color .15s ease, background .15s ease;
+  .feature .ico { width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: rgba(241, 199, 104, 0.12); border: 1px solid var(--line-strong); font-size: 1.05rem; }
+  .feature h3 { margin: 14px 0 6px; font-size: 1.02rem; }
+  .feature p { margin: 0; color: var(--muted); font-size: 0.88rem; }
+  @media (max-width: 900px) { .features { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .features { grid-template-columns: 1fr; } }
+
+  .downloads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .dl-card {
+    padding: 24px; border-radius: 20px;
+    background: linear-gradient(150deg, rgba(44, 66, 120, 0.26), rgba(14, 22, 40, 0.7));
+    border: 1px solid var(--line);
   }
-  .variant:hover { border-color: var(--line-strong); background: rgba(241, 199, 104, 0.08); }
-  .variant span { color: var(--muted); font-family: Consolas, monospace; font-size: 0.73rem; white-space: nowrap; }
+  .dl-card h3 { margin: 0 0 4px; font-size: 1.25rem; }
+  .dl-card p { margin: 0 0 16px; color: var(--muted); font-size: 0.9rem; }
+  .dl-card .small { margin: 12px 0 0; font-size: 0.78rem; color: var(--muted); }
+  .dl-card .btn { width: 100%; }
   @media (max-width: 680px) { .downloads { grid-template-columns: 1fr; } }
 
   .docs-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-  .doc-link { display: block; padding: 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.035); border: 1px solid var(--line); text-decoration: none; transition: border-color .15s ease; }
+  .doc-link { display: block; padding: 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.035); border: 1px solid var(--line); text-decoration: none; }
   .doc-link:hover { border-color: var(--line-strong); }
-  .doc-link strong { display: block; font-size: 0.94rem; }
-  .doc-link span { color: var(--muted); font-size: 0.79rem; }
+  .doc-link strong { display: block; font-size: 0.95rem; }
+  .doc-link span { color: var(--muted); font-size: 0.8rem; }
   @media (max-width: 820px) { .docs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 480px) { .docs-grid { grid-template-columns: 1fr; } }
 
@@ -187,32 +146,18 @@
   .support p { margin: 0 0 14px; color: var(--muted); font-size: 0.9rem; }
   @media (max-width: 620px) { .support { grid-template-columns: 1fr; justify-items: start; } }
 
-  footer { margin-top: 66px; padding: 26px 0 38px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.8rem; }
+  footer { margin-top: 70px; padding: 26px 0 38px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.8rem; }
   footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   footer a { color: var(--muted); }
-  footer img { width: 18px; height: 18px; vertical-align: -4px; border-radius: 5px; margin-right: 6px; }
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "MoonTV",
-  "operatingSystem": "Windows 10/11, Android 7.0+",
-  "applicationCategory": "EntertainmentApplication",
-  "description": "Clean, server-free movie, TV and anime app for Windows and Android with 27 color-named themes, offline downloads, trackers, Wi-Fi Sync and Discord community.",
-  "downloadUrl": "https://github.com/Achmed-prime/MoonTV/releases/latest",
-  "softwareVersion": "2.3.15",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-}
-</script>
 </head>
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="#"><img src="assets/branding/icon.svg" alt="" width="34" height="34" />Moon<span>TV</span></a>
+      <a class="brand" href="#"><img src="assets/branding/icon.svg" alt="" width="32" height="32" />Moon<span>TV</span></a>
       <nav>
-        <a href="#features">Features</a>
         <a href="#screenshots">Screenshots</a>
+        <a href="#features">Features</a>
         <a href="#tech">Tech</a>
         <a href="#download">Download</a>
         <a href="https://github.com/Achmed-prime/MoonTV/releases">Releases</a>
@@ -224,53 +169,17 @@
 
   <main>
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <div class="hero-badge"><img src="assets/branding/icon.svg" alt="" width="24" height="24" />Windows · Android · Server-free</div>
-          <h1>Movies, TV and anime.<br /><span>Endless nights, endless stories.</span></h1>
-          <p class="lead">MoonTV is a clean, personal streaming companion for Windows and Android. Your watchlist, tracker accounts, offline downloads and 27 color-named themes — without a PC server or a MoonTV account.</p>
-          <div class="btns">
-            <a class="btn" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-windows-x64.exe">⬇ Download for Windows</a>
-            <a class="btn ghost" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64-v8a.apk">⬇ Download for Android</a>
-            <a class="btn ghost" href="https://discord.gg/V95V5hQuVZ">💬 Discord</a>
-          </div>
-          <div class="meta">Version 2.3.15 · Windows 10/11 (x64) · Android 7.0+ (arm64-v8a / armeabi-v7a / universal)</div>
-          <div class="stat-strip">
-            <div class="stat"><strong>27 themes</strong><span>Color-named dark &amp; light palettes</span></div>
-            <div class="stat"><strong>Offline</strong><span>Downloads + cached tabs &amp; offline cards</span></div>
-            <div class="stat"><strong>Trackers</strong><span>AniList · MyAnimeList · Trakt.tv</span></div>
-            <div class="stat"><strong>0 servers</strong><span>No PC server, no MoonTV account</span></div>
-          </div>
-        </div>
-        <div class="hero-art">
-          <img class="cover" src="assets/branding/cover.png" alt="MoonTV — Movies · TV · Anime" width="1200" height="400" />
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="features">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <div class="section-label">Features</div>
-            <h2>Everything in one clean app</h2>
-          </div>
-          <div class="section-note">Built for everyday watching: one library, simple profiles and no account wall.</div>
+        <img class="cover" src="assets/branding/cover.png" alt="MoonTV — Movies · TV · Anime" />
+        <div class="eyebrow">Windows · Android · Server-free</div>
+        <h1>Movies, TV and anime.<br /><span>Endless nights, endless stories.</span></h1>
+        <p class="lead">MoonTV is a clean, personal streaming companion for Windows and Android. Your watchlist, tracker accounts, offline downloads and 27 themes — without a PC server or a MoonTV account.</p>
+        <div class="btns">
+          <a class="btn" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-windows-x64.exe">Download for Windows</a>
+          <a class="btn" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64-v8a.apk">Download for Android</a>
+          <a class="btn ghost" href="https://ko-fi.com/moontvapp">☕ Support on Ko-fi</a>
         </div>
-        <div class="features">
-          <div class="feature"><div class="ico">🎬</div><h3>Movies, TV &amp; anime</h3><p>Hero banners, curated rows, detailed title pages, seasons and episode lists.</p></div>
-          <div class="feature"><div class="ico">🎨</div><h3>27 color themes</h3><p>Dark and light palettes with clear color names — Amber Black, Neon Pink, Coral Red, Sky Blue and more. Manual, auto or random.</p></div>
-          <div class="feature"><div class="ico">⬇️</div><h3>Offline downloads</h3><p>Save movies and episodes, manage them from Profile → Downloads, and remove any title with one tap.</p></div>
-          <div class="feature"><div class="ico">✈️</div><h3>Offline-aware UI</h3><p>Cached tabs still open offline; uncached tabs and failed searches show clear Offline cards with Retry and Open Downloads.</p></div>
-          <div class="feature"><div class="ico">🔗</div><h3>Tracker sync</h3><p>Connect AniList, MyAnimeList and Trakt.tv directly from Settings — no MoonTV account.</p></div>
-          <div class="feature"><div class="ico">👥</div><h3>Friends &amp; Watch Party</h3><p>Circle friends strip, AniList messages, and tap-to-copy room codes for watching together.</p></div>
-          <div class="feature"><div class="ico">📶</div><h3>Wi-Fi Sync &amp; Remote</h3><p>Merge Continue Watching, My List and settings over local Wi-Fi, or use your phone as a couch remote.</p></div>
-          <div class="feature"><div class="ico">🖼️</div><h3>Personal profile</h3><p>Cover artwork or device photo, profile photo or emoji avatar, watch stats and multiple local profiles.</p></div>
-          <div class="feature"><div class="ico">💬</div><h3>MoonTV Discord</h3><p>Live member/online counts, Join Discord, Report a bug and Suggest an idea from Community or Settings → Support.</p></div>
-          <div class="feature"><div class="ico">🔒</div><h3>Signed updates</h3><p>Ed25519-signed update manifests, SHA-256 verified installs, HTTPS-only updates and redacted backups.</p></div>
-          <div class="feature"><div class="ico">📋</div><h3>Copy titles</h3><p>Long-press or right-click a title to copy its name to the clipboard.</p></div>
-          <div class="feature"><div class="ico">☕</div><h3>Ko-fi support</h3><p>Support development at ko-fi.com/moontvapp from Settings → Support or scan the QR inside the Windows app.</p></div>
-        </div>
+        <div class="meta">Version 2.3.15 · Windows 10/11 (x64) · Android 7.0+ (arm64)</div>
       </div>
     </section>
 
@@ -281,37 +190,63 @@
             <div class="section-label">Gallery</div>
             <h2>See MoonTV in action</h2>
           </div>
-          <div class="section-note">Screenshots use a clean demo profile. Click any image to open it full size.</div>
+          <div class="section-note">Screenshots use a clean demo profile named MoonTV. Click any image to open it full size.</div>
         </div>
         <div class="gallery">
           <figure class="shot wide">
-            <a href="assets/screenshots/home.png"><img src="assets/screenshots/home.png" alt="MoonTV home screen with hero banner and navigation" loading="lazy" decoding="async" /></a>
-            <figcaption><strong>Home</strong> — hero banners, Movies/TV/Anime tabs, Continue Watching and curated rows.</figcaption>
+            <a href="assets/screenshots/home.png"><img src="assets/screenshots/home.png" alt="MoonTV home screen with hero banner and navigation" loading="lazy" /></a>
+            <figcaption><strong>Home</strong> — hero banners, Movies/TV/Anime, Continue Watching and curated rows.</figcaption>
           </figure>
           <figure class="shot">
-            <a href="assets/screenshots/details.png"><img src="assets/screenshots/details.png" alt="Title details with episodes and download controls" loading="lazy" decoding="async" /></a>
+            <a href="assets/screenshots/details.png"><img src="assets/screenshots/details.png" alt="Title details with episodes and download controls" loading="lazy" /></a>
             <figcaption><strong>Title details</strong> — episodes, season controls, cast, batch save and downloads.</figcaption>
           </figure>
           <figure class="shot">
-            <a href="assets/screenshots/search.png"><img src="assets/screenshots/search.png" alt="Search page with posters and filters" loading="lazy" decoding="async" /></a>
+            <a href="assets/screenshots/search.png"><img src="assets/screenshots/search.png" alt="Search page with results" loading="lazy" /></a>
             <figcaption><strong>Search</strong> — movies, TV and anime with filters, sort and the on-screen keyboard.</figcaption>
           </figure>
           <figure class="shot">
-            <a href="assets/screenshots/profile.png"><img src="assets/screenshots/profile.png" alt="MoonTV profile page" loading="lazy" decoding="async" /></a>
-            <figcaption><strong>Profile</strong> — cover, avatar, stats and the Friends &amp; Watch Party strip.</figcaption>
+            <a href="assets/screenshots/profile.png"><img src="assets/screenshots/profile.png" alt="MoonTV profile page" loading="lazy" /></a>
+            <figcaption><strong>Profile</strong> — cover, avatar, stats and the circle Friends &amp; Watch Party strip.</figcaption>
           </figure>
           <figure class="shot">
-            <a href="assets/screenshots/themes.png"><img src="assets/screenshots/themes.png" alt="MoonTV themes settings" loading="lazy" decoding="async" /></a>
-            <figcaption><strong>27 color themes</strong> — dark and light palettes with clear color names.</figcaption>
+            <a href="assets/screenshots/themes.png"><img src="assets/screenshots/themes.png" alt="MoonTV themes settings" loading="lazy" /></a>
+            <figcaption><strong>27 themes</strong> — dark and daylight palettes with clear color names.</figcaption>
           </figure>
-          <figure class="shot">
-            <a href="assets/screenshots/support.png"><img src="assets/screenshots/support.png" alt="MoonTV support section with Ko-fi QR" loading="lazy" decoding="async" /></a>
-            <figcaption><strong>Support</strong> — separate Support settings page with Discord links and Ko-fi QR on Windows.</figcaption>
+          <figure class="shot wide">
+            <a href="assets/screenshots/support.png"><img src="assets/screenshots/support.png" alt="MoonTV support section with Ko-fi QR" loading="lazy" /></a>
+            <figcaption><strong>Support &amp; System</strong> — backups, updates, diagnostics and the Ko-fi QR code on Windows.</figcaption>
           </figure>
           <figure class="shot phone wide">
-            <a href="assets/screenshots/phone-profile.png"><img src="assets/screenshots/phone-profile.png" alt="MoonTV profile on Android" loading="lazy" decoding="async" /></a>
+            <a href="assets/screenshots/phone-profile.png"><img src="assets/screenshots/phone-profile.png" alt="MoonTV profile on Android" loading="lazy" /></a>
             <figcaption><strong>Android layout</strong> — the same profile, downloads and friends on a phone.</figcaption>
           </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-label">Features</div>
+            <h2>Everything in one place</h2>
+          </div>
+        </div>
+        <div class="features">
+          <div class="feature"><div class="ico">🎬</div><h3>Movies, TV &amp; anime</h3><p>Hero banners, curated rows, detailed title pages, seasons and episode lists.</p></div>
+          <div class="feature"><div class="ico">🎨</div><h3>27 color themes</h3><p>Dark and light palettes with simple color names — Amber Black, Neon Pink, Coral Red, Lime Green, Sky Blue and more. Manual, auto or random.</p></div>
+          <div class="feature"><div class="ico">⬇️</div><h3>Offline downloads</h3><p>Save movies and episodes, manage them from Profile → Downloads, and remove any title with one tap.</p></div>
+          <div class="feature"><div class="ico">🔗</div><h3>Tracker sync</h3><p>Connect AniList, MyAnimeList and Trakt.tv directly from Settings — no MoonTV account.</p></div>
+          <div class="feature"><div class="ico">👥</div><h3>Friends &amp; Watch Party</h3><p>Circle friends strip, AniList messages, and room-code Watch Party sync for watching together.</p></div>
+          <div class="feature"><div class="ico">📶</div><h3>Wi-Fi Sync</h3><p>Merge Continue Watching, My List, history and settings between PC and phone over local Wi-Fi.</p></div>
+          <div class="feature"><div class="ico">📱</div><h3>Couch Remote</h3><p>Use your phone as a remote for playback on your PC over Wi-Fi.</p></div>
+          <div class="feature"><div class="ico">🖼️</div><h3>Personal profile</h3><p>Cover artwork or device photo, profile photo from device storage or your tracker, emoji avatar, watch stats and multiple local profiles.</p></div>
+          <div class="feature"><div class="ico">🔒</div><h3>Signed updates</h3><p>Signed manifests and SHA-256 verified installs, with redacted backups and 6-digit LAN PINs.</p></div>
+          <div class="feature"><div class="ico">📋</div><h3>Copy titles</h3><p>Long-press or right-click a title to copy its name to the clipboard.</p></div>
+          <div class="feature"><div class="ico">🌙</div><h3>Server-free</h3><p>No PC server, no online account, no server beta channel. Your data stays with you.</p></div>
+          <div class="feature"><div class="ico">💬</div><h3>MoonTV Discord</h3><p>Live member/online counts, Join Discord, Report a bug and Suggest an idea — from Community or Settings → Support. Opens in your browser.</p></div>
+          <div class="feature"><div class="ico">☕</div><h3>Ko-fi support</h3><p>Support development at ko-fi.com/moontvapp or scan the QR code inside the Windows app.</p></div>
         </div>
       </div>
     </section>
@@ -327,11 +262,11 @@
         </div>
         <div class="features">
           <div class="feature"><div class="ico">🦀</div><h3>Tauri 2 + Rust</h3><p>Rust backend and a plain HTML/CSS/ES-module interface. Windows uses Microsoft Edge WebView2; Android uses Android System WebView.</p></div>
-          <div class="feature"><div class="ico">📦</div><h3>Compact downloads</h3><p>Windows is a single 16 MB EXE. Android comes in arm64-v8a (14.3 MB), armeabi-v7a (10.45 MB) or Universal (22.47 MB). No separate Chromium or Electron runtime is shipped.</p></div>
-          <div class="feature"><div class="ico">🧠</div><h3>Memory use</h3><p>On Windows, MoonTV.exe itself used about 31–42 MB working set depending on the loaded page. All MoonTV + WebView2 processes together used about 479 MB working set (~266 MB private) with the home feed loaded. On Android, the whole app measured about 120–123 MB total PSS via <code>dumpsys meminfo</code> during active use.</p></div>
+          <div class="feature"><div class="ico">📦</div><h3>Compact downloads</h3><p>The Windows 2.3.15 build is a single 16.0 MB EXE; the Android APK is 14.3 MB. No separate Chromium or Electron runtime is shipped.</p></div>
+          <div class="feature"><div class="ico">🧠</div><h3>Memory use</h3><p>On Windows, MoonTV.exe itself used about 31–42 MB working set depending on the loaded page. All MoonTV + WebView2 processes together used about 479 MB working set (~266 MB private) with the home feed loaded. On Android, the whole app measured about 120 MB total PSS via <code>dumpsys meminfo</code> during active use.</p></div>
+          <div class="feature"><div class="ico">✈️</div><h3>Offline-aware</h3><p>Cached tabs open without internet, and unavailable feeds or searches show an offline card with Retry and Open Downloads instead of a blank screen.</p></div>
           <div class="feature"><div class="ico">🔐</div><h3>Verified updates</h3><p>Ed25519-signed update manifests, SHA-256 package checks and HTTPS-only update downloads.</p></div>
           <div class="feature"><div class="ico">🖥️</div><h3>Server-free data</h3><p>Profiles, history, watchlists and downloads live locally. Trackers connect directly; there is no MoonTV account server.</p></div>
-          <div class="feature"><div class="ico">🧩</div><h3>One responsive UI</h3><p>The same interface adapts from desktop to phone and TV layouts with 27 themes and keyboard/remote shortcuts.</p></div>
         </div>
       </div>
     </section>
@@ -341,30 +276,26 @@
         <div class="section-head">
           <div>
             <div class="section-label">Download</div>
-            <h2>Get MoonTV 2.3.15</h2>
+            <h2>Get MoonTV</h2>
           </div>
-          <div class="section-note">Official downloads are on GitHub Releases and mirrored through the MoonTV R2 bucket. Updates are signed and verified by the app.</div>
+          <div class="section-note">Official downloads are served from the MoonTV bucket. Updates are signed and verified by the app.</div>
         </div>
         <div class="downloads">
           <div class="dl-card">
             <h3>Windows</h3>
-            <p>Windows 10/11 · x64 · WebView2 · 16.05 MB</p>
+            <p>Windows 10/11 · x64 · WebView2</p>
             <a class="btn" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-windows-x64.exe">Download MoonTV-2.3.15-windows-x64.exe</a>
             <p class="small">The EXE is not Authenticode-signed, so SmartScreen may ask you to confirm. Updates inside the app are signature and checksum verified.</p>
           </div>
           <div class="dl-card">
             <h3>Android</h3>
-            <p>Android 7.0+ · signed with the MoonTV production key</p>
-            <a class="btn" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64-v8a.apk">Download arm64-v8a APK · 14.3 MB</a>
-            <div class="variant-list">
-              <a class="variant" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-armeabi-v7a.apk"><strong>armeabi-v7a APK</strong><span>older 32-bit phones · 10.45 MB</span></a>
-              <a class="variant" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-universal.apk"><strong>Universal APK</strong><span>arm64-v8a + armeabi-v7a · 22.47 MB</span></a>
-            </div>
-            <p class="small">Allow install from your browser/file manager. All APKs use the same key, so updates install in place without losing data.</p>
+            <p>Android 7.0+ · arm64-v8a / armeabi-v7a / universal</p>
+            <a class="btn" href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64-v8a.apk">Download MoonTV-2.3.15-android-arm64-v8a.apk</a>
+            <p class="small">Signed with the MoonTV production key. Allow install from your browser/file manager, then update in place without losing data.<br />Also available: <a href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-armeabi-v7a.apk" style="color:var(--gold);">armeabi-v7a</a> · <a href="https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-universal.apk" style="color:var(--gold);">Universal</a></p>
           </div>
         </div>
         <p style="margin-top:16px;color:var(--muted);font-size:0.86rem;">
-          <a href="https://github.com/Achmed-prime/MoonTV/releases" style="color:var(--gold);">View all releases &amp; SHA-256 checksums on GitHub →</a>
+          <a href="https://github.com/Achmed-prime/MoonTV/releases" style="color:var(--gold);">View all releases &amp; checksums on GitHub →</a>
         </p>
       </div>
     </section>
@@ -386,7 +317,8 @@
           <a class="doc-link" href="docs/changelog.md"><strong>Release Notes</strong><span>What changed recently</span></a>
           <a class="doc-link" href="docs/releases.md"><strong>Releases</strong><span>Downloads, checksums &amp; history</span></a>
           <a class="doc-link" href="docs/user-guide.md#downloads"><strong>Downloads</strong><span>Save &amp; remove offline titles</span></a>
-          <a class="doc-link" href="assets/README.md"><strong>Press Kit</strong><span>Icons, covers, screenshots</span></a>
+          <a class="doc-link" href="docs/user-guide.md#themes"><strong>Themes</strong><span>All 27 palettes</span></a>
+          <a class="doc-link" href="assets/README.md"><strong>Press Kit</strong><span>Logos, covers, screenshots</span></a>
         </div>
       </div>
     </section>
@@ -394,14 +326,13 @@
     <section class="section" id="support">
       <div class="wrap">
         <div class="support">
-          <img src="assets/branding/kofi-qr.png" alt="Ko-fi QR code for ko-fi.com/moontvapp" loading="lazy" decoding="async" />
+          <img src="assets/branding/kofi-qr.png" alt="Ko-fi QR code for ko-fi.com/moontvapp" loading="lazy" />
           <div>
             <div class="section-label">Support</div>
             <h3>Enjoying MoonTV?</h3>
-            <p>Support helps keep updates, sources, Discord and offline features coming. Scan the QR with your phone or open Ko-fi, or join the community on Discord.</p>
+            <p>Support helps keep updates, sources and offline features coming. Scan the QR with your phone or open the Ko-fi page.</p>
             <div class="btns" style="margin-top:0">
-              <a class="btn" href="https://ko-fi.com/moontvapp">☕ Open Ko-fi</a>
-              <a class="btn discord" href="https://discord.gg/V95V5hQuVZ">💬 Join Discord</a>
+              <a class="btn" href="https://ko-fi.com/moontvapp">Open Ko-fi</a>
             </div>
           </div>
         </div>
@@ -411,8 +342,8 @@
 
   <footer>
     <div class="wrap">
-      <span><img src="assets/branding/icon.svg" alt="" width="18" height="18" />© 2026 MoonTV. All rights reserved. Documentation &amp; assets only — source code is not included.</span>
-      <span><a href="COPYRIGHT.md">Copyright</a> · <a href="https://github.com/Achmed-prime/MoonTV/releases">Releases</a> · <a href="https://ko-fi.com/moontvapp">Ko-fi</a> · <a href="https://discord.gg/V95V5hQuVZ">Discord</a></span>
+      <span>© 2026 MoonTV. All rights reserved. Documentation &amp; assets only — source code is not included.</span>
+      <span><a href="COPYRIGHT.md">Copyright</a> · <a href="https://ko-fi.com/moontvapp">Ko-fi</a></span>
     </div>
   </footer>
 </body>
