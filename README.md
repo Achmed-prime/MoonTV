@@ -130,6 +130,12 @@ MoonTV is independently built and maintained. If it helps you:
 
 ---
 
+## Credits
+
+MoonTV's UI and layout were modeled on [TvMoTo](https://codeberg.org/TvMoTo/TvMoTo) (GitHub: https://github.com/TvMoTo/TvMoTo).
+
+---
+
 ## Copyright
 
 MoonTV and its branding, screenshots and documentation are © 2026 MoonTV. All rights reserved. Source code is not included in this repository. See [COPYRIGHT.md](COPYRIGHT.md).
