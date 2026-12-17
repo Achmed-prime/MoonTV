@@ -8,7 +8,43 @@ Each release includes the Windows EXE, Android APKs (arm64-v8a, armeabi-v7a and 
 
 ---
 
-## v2.3.15 — Latest
+## v2.3.16 — Latest
+
+**Refreshed Home & Details, ambient idle slideshow, cleaner Settings/Player.**
+
+| Platform | File | SHA-256 |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV-2.3.16-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-windows-x64.exe) | `3AA9CCF6C563DB3CDCD27371CCAA9AB2EA90090F66480552B32E4CD60F76BCC0` |
+| Android — arm64-v8a | [MoonTV-2.3.16-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-arm64-v8a.apk) | `4C50FD5D7593C05DA0322FB9CF108F5726E9E5DCA4732B6F2014C3790E3A4A60` |
+| Android — armeabi-v7a | [MoonTV-2.3.16-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-armeabi-v7a.apk) | `A2C85FA797F347BBA9FB6A29CA623DA02CF5AEB7AE45C44BE27B5534E043EFED` |
+| Android — Universal | [MoonTV-2.3.16-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-universal.apk) | `D9ACCF77614CA543A6E2F19837F3B8E1F3C40E7ADA13874F2B22A8D3D947E8D7` |
+
+Android APK sizes: arm64-v8a 14.31 MB · armeabi-v7a 10.46 MB · Universal 22.48 MB (contains both ABIs). All signed with the same MoonTV production key. Also attached: `SHA256SUMS-2.3.16.txt`.
+
+### What's new
+- **Home:** rounded spotlight hero card, quick genre filters and the original horizontal scrolling poster rows restored.
+- **Title details:** actions moved to a horizontal pill row under the title/meta; episodes are full-width below the overview and cast. Phone details content sits lower so backdrop artwork shows above it, keeping the bottom Play / SUB / + List bar.
+- **Ambient idle slideshow (PC & TV only):** disabled on phones; after 5 minutes of inactivity (default, configurable 15s–10m) a 10-second countdown opens a full-screen slideshow of Anime/TV/Movies hero artwork with official title logos. Any input exits; toggle, delay and Test live in Settings → Appearance.
+- **Settings:** PC/TV Settings now fits the window with an independently scrollable sidebar and content pane so System & About and Support are always reachable; sidebar scroll position is preserved when switching tabs.
+- **Player:** desktop title bar is hidden while the full player is open; a single loading card is used during startup (duplicate spinner removed).
+- **Onboarding remote fix:** D-pad/remote focus now targets the onboarding Continue button correctly.
+- **Landing/docs:** classic layout kept with the in-app titlebar icon as site/favicon mark, refreshed 2.3.16 screenshots and dedicated Android APK links including Universal.
+
+### Built with & memory use
+- Tauri 2 + Rust backend + plain HTML/CSS/ES-module frontend; system WebView on Windows (WebView2) and Android (Android System WebView).
+- Download sizes: 16.07 MB Windows EXE; Android arm64-v8a 14.31 MB, armeabi-v7a 10.46 MB, Universal 22.48 MB.
+- Measured memory: Windows `MoonTV.exe` ~31–42 MB working set depending on page; all MoonTV + WebView2 processes ~479 MB working set / ~266 MB private memory with home feed loaded. Android ~120–123 MB total PSS in `dumpsys meminfo` during active use on 2.3.14/2.3.15.
+
+### Notes
+- Windows EXE: `3AA9CCF6…0F76BCC0`
+- Android arm64-v8a APK: `4C50FD5D…790E3A4A60`
+- Android armeabi-v7a APK: `A2C85FA7…4E043EFED`
+- Android Universal APK: `D9ACCF77…D3D947E8D7`
+- Everything from 2.3.15 stays, including the separate Support page, color-named themes, official Discord integration, offline-aware UI, trackers, Wi-Fi Sync, Couch Remote and signed updates.
+
+---
+
+## v2.3.15
 
 **Separate Support settings + color-named themes.**
 

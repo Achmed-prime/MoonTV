@@ -1,6 +1,6 @@
 # Security
 
-MoonTV is a local-first app. This page summarizes the protections in version 2.3.15 and the remaining trade-offs.
+MoonTV is a local-first app. This page summarizes the protections in version 2.3.16 and the remaining trade-offs.
 
 ## Update security
 - Update manifests are **Ed25519-signed**. The public key is embedded in the app; the private signing key is kept offline/outside the app.
