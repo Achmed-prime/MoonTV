@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/branding/icon.svg" alt="MoonTV icon" width="112" />
+  <img src="assets/branding/icon.svg?v=2.3.16" alt="MoonTV icon" width="112" />
 </p>
 
 <h1 align="center">MoonTV</h1>
@@ -57,9 +57,16 @@ Also attached: `SHA256SUMS-2.3.15.txt`. All Android APKs are signed with the sam
 
 ## Screenshots
 
+Screenshots show the refreshed **2.3.16 UI** with a clean demo profile named **MoonTV**. The latest published binary downloads below are **2.3.15**.
+
 <p align="center">
-  <img src="assets/screenshots/home.png" alt="MoonTV home screen" width="49%" />
-  <img src="assets/screenshots/details.png" alt="MoonTV title details and episodes" width="49%" />
+  <img src="assets/screenshots/home.png" alt="MoonTV home screen with rounded spotlight hero" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/details.png" alt="MoonTV title details with horizontal action pills" width="49%" />
+  <img src="assets/screenshots/details-episodes.png" alt="Full-width episodes and cast below the overview" width="49%" />
+  <img src="assets/screenshots/idle-slideshow.png" alt="MoonTV ambient idle slideshow with hero artwork and title logo" width="100%" />
   <img src="assets/screenshots/search.png" alt="MoonTV search" width="49%" />
   <img src="assets/screenshots/profile.png" alt="MoonTV profile" width="49%" />
   <img src="assets/screenshots/themes.png" alt="MoonTV themes" width="49%" />
@@ -67,6 +74,8 @@ Also attached: `SHA256SUMS-2.3.15.txt`. All Android APKs are signed with the sam
 </p>
 
 <p align="center">
+  <img src="assets/screenshots/phone-details.png" alt="MoonTV title details on Android" width="260" />
+  &nbsp;&nbsp;
   <img src="assets/screenshots/phone-profile.png" alt="MoonTV profile on Android" width="260" />
 </p>
 
@@ -74,6 +83,7 @@ Also attached: `SHA256SUMS-2.3.15.txt`. All Android APKs are signed with the sam
 
 ## Features
 
+- **UI refresh (2.3.16 preview, shown in screenshots)** — rounded spotlight Home hero with the original horizontal poster rows; Details action pills under the title and full-width episodes below the overview/cast; lowered phone details content so backdrop artwork stays visible; ambient idle slideshow on PC/TV (5-minute default, 10-second countdown, title logos, any input exits); scrollable PC/TV Settings sidebar; title-bar-free player with a single loading card.
 - **Movies, TV and anime in one library** — hero banners, curated rows, search, filters, genre browsing and rich title pages with cast, seasons and episodes.
 - **27 color-named themes** — dark and light palettes including Amber Black, Neon Pink, Coral Red, Sky Blue and more, with Manual, Auto (sunrise/sunset) and Random modes.
 - **Offline downloads & offline-aware UI** — save movies/episodes from title pages; cached tabs still open without internet, and unavailable feeds show an Offline card with Retry and Open Downloads instead of a blank screen.
