@@ -74,9 +74,11 @@ Screenshots show the refreshed **2.3.16 UI** with a clean demo profile named **M
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/phone-details.png" alt="MoonTV title details on Android" width="260" />
+  <img src="assets/screenshots/phone-home.png" alt="MoonTV home spotlight on Android" width="250" />
   &nbsp;&nbsp;
-  <img src="assets/screenshots/phone-profile.png" alt="MoonTV profile on Android" width="260" />
+  <img src="assets/screenshots/phone-details.png" alt="MoonTV title details on Android" width="250" />
+  &nbsp;&nbsp;
+  <img src="assets/screenshots/phone-profile.png" alt="MoonTV profile on Android" width="250" />
 </p>
 
 ---
