@@ -26,6 +26,7 @@ All images here are ready for the MoonTV documentation site, Ko-fi page, Product
 | `profile.png` | Profile hero, stats and circle friends strip |
 | `themes.png` | Theme engine and palette picker |
 | `support.png` | Separate Support page with MoonTV Discord and Ko-fi QR |
+| `phone-home.png` | Android home spotlight: 1:1 artwork, bottom play/1-of-10/arrow row, progress line, new nav icons |
 | `phone-details.png` | Android title details with lowered content and bottom Play / SUB / List bar |
 | `phone-profile.png` | Android profile layout |
 
