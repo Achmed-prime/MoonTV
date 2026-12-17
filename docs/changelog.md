@@ -1,12 +1,13 @@
 # Release Notes
 
 ## 2.3.16 — Refreshed Home & Details, ambient idle slideshow, cleaner Settings/Player
-- **Home:** rounded spotlight hero card, quick genre filters and the original horizontal scrolling poster rows restored.
+- **Home:** rounded spotlight hero card, quick genre filters and the original horizontal scrolling poster rows restored. Phone spotlight uses 1:1 square artwork with side spacing, left-aligned logo/metadata/Play, a full-width progress line at the bottom edge, centered `1 / 10`, right-grouped arrows, a fully visible Your Next Episode Countdowns card, and Continue Watching below the bottom nav. Windows uses the same bottom control layout with the hero slightly smaller and moved up so the countdown card is fully visible on the first screen.
+- **Section icons:** Movies uses a clapperboard, TV uses a screen with play and stand, and Anime uses a torii gate in desktop/rail and mobile navigation.
 - **Title details:** actions moved to a horizontal pill row under the title/meta; episodes are full-width below the overview and cast. Phone details content sits lower so backdrop artwork shows above it, keeping the bottom Play / SUB / + List bar.
 - **Ambient idle slideshow (PC & TV only):** disabled on phones; after 5 minutes of inactivity (default, configurable 15s–10m) a 10-second countdown opens a full-screen slideshow of Anime/TV/Movies hero artwork with official title logos. Any input exits; toggle, delay and Test live in Settings → Appearance.
 - **Settings:** PC/TV Settings now fits the window with an independently scrollable sidebar and content pane, so System & About and Support at the bottom are always reachable; sidebar scroll position is kept when switching tabs.
 - **Player:** desktop title bar is hidden while the full player is open; a single loading card is used during startup (no duplicate spinner).
-- **Onboarding / remote:** D-pad focus now targets the onboarding Continue button correctly.
+- **Onboarding / TV remote:** the initially focused Continue button now has a visible focus ring, and Enter, Select, Accept, OK and DPAD_CENTER remote keys activate the focused control (D-pad focus still starts on Continue; gamepad A works).
 - Landing page keeps the classic layout, now with the in-app titlebar crescent/play mark as the site/favicon icon and dedicated Android **arm64-v8a**, **armeabi-v7a** and **Universal** APK downloads.
 
 ## 2.3.15 — Separate Support + color theme names

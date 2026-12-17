@@ -14,15 +14,17 @@ Each release includes the Windows EXE, Android APKs (arm64-v8a, armeabi-v7a and 
 
 | Platform | File | SHA-256 |
 |---|---|---|
-| Windows 10/11 (x64) | [MoonTV-2.3.16-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-windows-x64.exe) | `3AA9CCF6C563DB3CDCD27371CCAA9AB2EA90090F66480552B32E4CD60F76BCC0` |
-| Android — arm64-v8a | [MoonTV-2.3.16-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-arm64-v8a.apk) | `4C50FD5D7593C05DA0322FB9CF108F5726E9E5DCA4732B6F2014C3790E3A4A60` |
-| Android — armeabi-v7a | [MoonTV-2.3.16-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-armeabi-v7a.apk) | `A2C85FA797F347BBA9FB6A29CA623DA02CF5AEB7AE45C44BE27B5534E043EFED` |
-| Android — Universal | [MoonTV-2.3.16-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-universal.apk) | `D9ACCF77614CA543A6E2F19837F3B8E1F3C40E7ADA13874F2B22A8D3D947E8D7` |
+| Windows 10/11 (x64) | [MoonTV-2.3.16-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-windows-x64.exe) | `AD35B5827EC19D357AB296AE49E7D377E0589EB744BF3F37075DAB4A57DD8B55` |
+| Android — arm64-v8a | [MoonTV-2.3.16-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-arm64-v8a.apk) | `E9C04CDA3D1168362E5F9A3896D71D1B244521450B95F50808F8031415A5CE98` |
+| Android — armeabi-v7a | [MoonTV-2.3.16-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-armeabi-v7a.apk) | `95C6C3E2653C62B884627C3B38DD6BA915640A7189FB2DF3D9A28EE1ECDC29E8` |
+| Android — Universal | [MoonTV-2.3.16-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-universal.apk) | `8E95DEF7E05F222638C6460EDF8EAC8EE60C6DED5BB75E2C754562169B26ADC8` |
 
 Android APK sizes: arm64-v8a 14.31 MB · armeabi-v7a 10.46 MB · Universal 22.48 MB (contains both ABIs). All signed with the same MoonTV production key. Also attached: `SHA256SUMS-2.3.16.txt`.
 
 ### What's new
-- **Home:** rounded spotlight hero card, quick genre filters and the original horizontal scrolling poster rows restored.
+- **Home:** rounded spotlight hero card, quick genre filters and the original horizontal scrolling poster rows restored. Phone spotlight uses 1:1 square artwork with side spacing, left logo/metadata/Play, full-width bottom progress line, centered `1 / 10`, right-grouped arrows, fully visible Your Next Episode Countdowns card and Continue Watching below the bottom nav. Windows uses the same bottom control layout, slightly smaller/moved up so the Black Clover countdown card is fully visible.
+- **Icons:** Movies clapperboard, TV screen with play + stand, Anime torii gate in desktop/rail and mobile nav.
+- **TV/remote onboarding:** focused Continue button now shows a visible focus ring and Enter/Select/Accept/OK/DPAD_CENTER remote keys activate the focused control (gamepad A works).
 - **Title details:** actions moved to a horizontal pill row under the title/meta; episodes are full-width below the overview and cast. Phone details content sits lower so backdrop artwork shows above it, keeping the bottom Play / SUB / + List bar.
 - **Ambient idle slideshow (PC & TV only):** disabled on phones; after 5 minutes of inactivity (default, configurable 15s–10m) a 10-second countdown opens a full-screen slideshow of Anime/TV/Movies hero artwork with official title logos. Any input exits; toggle, delay and Test live in Settings → Appearance.
 - **Settings:** PC/TV Settings now fits the window with an independently scrollable sidebar and content pane so System & About and Support are always reachable; sidebar scroll position is preserved when switching tabs.
@@ -32,14 +34,14 @@ Android APK sizes: arm64-v8a 14.31 MB · armeabi-v7a 10.46 MB · Universal 22.48
 
 ### Built with & memory use
 - Tauri 2 + Rust backend + plain HTML/CSS/ES-module frontend; system WebView on Windows (WebView2) and Android (Android System WebView).
-- Download sizes: 16.07 MB Windows EXE; Android arm64-v8a 14.31 MB, armeabi-v7a 10.46 MB, Universal 22.48 MB.
+- Download sizes: 16.08 MB Windows EXE; Android arm64-v8a 14.31 MB, armeabi-v7a 10.46 MB, Universal 22.48 MB.
 - Measured memory: Windows `MoonTV.exe` ~31–42 MB working set depending on page; all MoonTV + WebView2 processes ~479 MB working set / ~266 MB private memory with home feed loaded. Android ~120–123 MB total PSS in `dumpsys meminfo` during active use on 2.3.14/2.3.15.
 
 ### Notes
-- Windows EXE: `3AA9CCF6…0F76BCC0`
-- Android arm64-v8a APK: `4C50FD5D…790E3A4A60`
-- Android armeabi-v7a APK: `A2C85FA7…4E043EFED`
-- Android Universal APK: `D9ACCF77…D3D947E8D7`
+- Windows EXE: `AD35B582…57DD8B55`
+- Android arm64-v8a APK: `E9C04CDA…1415A5CE98`
+- Android armeabi-v7a APK: `95C6C3E2…1ECDC29E8`
+- Android Universal APK: `8E95DEF7…169B26ADC8`
 - Everything from 2.3.15 stays, including the separate Support page, color-named themes, official Discord integration, offline-aware UI, trackers, Wi-Fi Sync, Couch Remote and signed updates.
 
 ---

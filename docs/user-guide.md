@@ -10,6 +10,8 @@ MoonTV brings movies, TV and anime together in a single app for Windows and Andr
 - The rounded spotlight card highlights a featured title with its hero artwork and logo; use the arrows or **Play** / **+ My List**.
 - Quick genre filters sit under the spotlight card, followed by **Continue Watching**, **Pick For Me**, and the original horizontal poster rows.
 - **Pick For Me** shuffles through your My List so you can choose something quickly.
+- On phones the spotlight artwork uses a 1:1 square frame; logo, metadata and Play sit left, `1 / 10` is centered, prev/next arrows are grouped right, and the progress line runs along the bottom edge of the artwork. On Windows the same bottom-row layout is used.
+- TV and remote setup: the onboarding **Continue** button is focused on load with a visible focus ring; use the remote D-pad to move and **OK / Select / Enter** (or gamepad A) to activate.
 
 ## Search
 
