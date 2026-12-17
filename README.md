@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.3.15-D9A441?style=for-the-badge" />
+  <img alt="Version" src="https://img.shields.io/badge/version-2.3.16-D9A441?style=for-the-badge" />
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20Android-4A6FA5?style=for-the-badge" />
   <img alt="Server" src="https://img.shields.io/badge/server-none-2E7D5B?style=for-the-badge" />
   <img alt="Themes" src="https://img.shields.io/badge/themes-27-B57EDC?style=for-the-badge" />
@@ -37,16 +37,16 @@
 
 ## Download
 
-**Latest:** [MoonTV 2.3.15](https://github.com/Achmed-prime/MoonTV/releases/tag/v2.3.15)
+**Latest:** [MoonTV 2.3.16](https://github.com/Achmed-prime/MoonTV/releases/tag/v2.3.16)
 
 | Platform | File | Size |
 |---|---|---|
-| Windows 10/11 (x64) | [MoonTV-2.3.15-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-windows-x64.exe) | 16.05 MB |
-| Android — arm64-v8a (64-bit) | [MoonTV-2.3.15-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-arm64-v8a.apk) | 14.3 MB |
-| Android — armeabi-v7a (32-bit) | [MoonTV-2.3.15-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-armeabi-v7a.apk) | 10.45 MB |
-| Android — Universal (both ABIs) | [MoonTV-2.3.15-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.15/MoonTV-2.3.15-android-universal.apk) | 22.47 MB |
+| Windows 10/11 (x64) | [MoonTV-2.3.16-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-windows-x64.exe) | 16.07 MB |
+| Android — arm64-v8a (64-bit) | [MoonTV-2.3.16-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-arm64-v8a.apk) | 14.31 MB |
+| Android — armeabi-v7a (32-bit) | [MoonTV-2.3.16-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-armeabi-v7a.apk) | 10.46 MB |
+| Android — Universal (both ABIs) | [MoonTV-2.3.16-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.3.16/MoonTV-2.3.16-android-universal.apk) | 22.48 MB |
 
-Also attached: `SHA256SUMS-2.3.15.txt`. All Android APKs are signed with the same MoonTV production key, so updates install in place and keep your data.
+Also attached: `SHA256SUMS-2.3.16.txt`. All Android APKs are signed with the same MoonTV production key, so updates install in place and keep your data.
 
 **Install**
 - **Windows:** run the EXE. SmartScreen may warn because it is not Authenticode-signed — choose **More info → Run anyway** from the official link.
@@ -57,7 +57,7 @@ Also attached: `SHA256SUMS-2.3.15.txt`. All Android APKs are signed with the sam
 
 ## Screenshots
 
-Screenshots show the refreshed **2.3.16 UI** with a clean demo profile named **MoonTV**. The latest published binary downloads below are **2.3.15**.
+Screenshots show the refreshed **2.3.16 UI** with a clean demo profile named **MoonTV**.
 
 <p align="center">
   <img src="assets/screenshots/home.png" alt="MoonTV home screen with rounded spotlight hero" width="100%" />
@@ -83,7 +83,7 @@ Screenshots show the refreshed **2.3.16 UI** with a clean demo profile named **M
 
 ## Features
 
-- **UI refresh (2.3.16 preview, shown in screenshots)** — rounded spotlight Home hero with the original horizontal poster rows; Details action pills under the title and full-width episodes below the overview/cast; lowered phone details content so backdrop artwork stays visible; ambient idle slideshow on PC/TV (5-minute default, 10-second countdown, title logos, any input exits); scrollable PC/TV Settings sidebar; title-bar-free player with a single loading card.
+- **UI refresh in 2.3.16** — rounded spotlight Home hero with the original horizontal poster rows; Details action pills under the title and full-width episodes below the overview/cast; lowered phone details content so backdrop artwork stays visible; ambient idle slideshow on PC/TV (5-minute default, 10-second countdown, title logos, any input exits); scrollable PC/TV Settings sidebar; title-bar-free player with a single loading card.
 - **Movies, TV and anime in one library** — hero banners, curated rows, search, filters, genre browsing and rich title pages with cast, seasons and episodes.
 - **27 color-named themes** — dark and light palettes including Amber Black, Neon Pink, Coral Red, Sky Blue and more, with Manual, Auto (sunrise/sunset) and Random modes.
 - **Offline downloads & offline-aware UI** — save movies/episodes from title pages; cached tabs still open without internet, and unavailable feeds show an Offline card with Retry and Open Downloads instead of a blank screen.
