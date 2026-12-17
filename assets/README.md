@@ -6,9 +6,9 @@ All images here are ready for the MoonTV documentation site, Ko-fi page, Product
 
 | File | Size | Use |
 |---|---|---|
-| `icon.svg` | vector 1024×1024 | Primary app icon, favicon and site brand mark |
-| `mark.svg` | vector 1024×1024 | MoonTV moon/play mark |
-| `icon.png` | 800×800 | Raster fallback / profile picture / store icon (circle-safe) |
+| `icon.svg` | vector 1024×1024 | Site brand mark and favicon matching the in-app titlebar crescent/play icon |
+| `mark.svg` | vector 1024×1024 | Transparent gold crescent/play/dots mark |
+| `icon.png` | 800×800 | Raster fallback for the site icon / profile picture (full-bleed dark) |
 | `cover.png` | 1200×400 | Ko-fi / page cover |
 | `logo-horizontal.png` | 1600×400 | Transparent horizontal lockup |
 | `social-preview.png` | 600×300 | Link/social preview |
@@ -18,15 +18,18 @@ All images here are ready for the MoonTV documentation site, Ko-fi page, Product
 
 | File | Screen |
 |---|---|
-| `home.png` | Home hero and navigation |
-| `details.png` | Title details, seasons and episodes |
+| `home.png` | Home spotlight hero, quick filters and horizontal poster rows (2.3.16 layout) |
+| `details.png` | Title details with backdrop artwork and horizontal action pills under the title |
+| `details-episodes.png` | Cast and full-width episode list below the overview |
+| `idle-slideshow.png` | Ambient idle slideshow with full-screen hero artwork and title logo (PC/TV) |
 | `search.png` | Search results with keyboard and filters |
 | `profile.png` | Profile hero, stats and circle friends strip |
 | `themes.png` | Theme engine and palette picker |
-| `support.png` | Support MoonTV on Ko-fi with QR (Settings → Support) |
+| `support.png` | Separate Support page with MoonTV Discord and Ko-fi QR |
+| `phone-details.png` | Android title details with lowered content and bottom Play / SUB / List bar |
 | `phone-profile.png` | Android profile layout |
 
-The screenshots use a clean demo profile named **MoonTV**; no real user account or personal viewing history is included.
+The screenshots show the refreshed **2.3.16** UI with a clean demo profile named **MoonTV**; no real user account or personal viewing history is included.
 
 ## Notes for directory listings
 - Short description: “MoonTV — movies, TV and anime in one clean app for Windows and Android. No PC server, no account required.”
