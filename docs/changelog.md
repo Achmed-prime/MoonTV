@@ -1,5 +1,14 @@
 # Release Notes
 
+## 2.3.16 — UI refinement preview (screenshots updated)
+- **Home:** rounded spotlight hero card, quick genre filters and the original horizontal scrolling poster rows restored.
+- **Title details:** actions moved to a horizontal pill row under the title/meta; episodes are full-width below the overview and cast. Phone details content sits lower so backdrop artwork shows above it, keeping the bottom Play / SUB / + List bar.
+- **Ambient idle slideshow (PC & TV only):** disabled on phones; after 5 minutes of inactivity (default, configurable 15s–10m) a 10-second countdown opens a full-screen slideshow of Anime/TV/Movies hero artwork with official title logos. Any input exits; toggle, delay and Test live in Settings → Appearance.
+- **Settings:** PC/TV Settings now fits the window with an independently scrollable sidebar and content pane, so System & About and Support at the bottom are always reachable; sidebar scroll position is kept when switching tabs.
+- **Player:** desktop title bar is hidden while the full player is open; a single loading card is used during startup (no duplicate spinner).
+- Landing page keeps the classic layout, now with the in-app titlebar crescent/play mark as the site/favicon icon and dedicated Android **arm64-v8a**, **armeabi-v7a** and **Universal** APK downloads.
+- Note: **2.3.15** remains the latest published binary release until the 2.3.16 builds are published.
+
 ## 2.3.15 — Separate Support + color theme names
 - **Android APK variants:** release now includes **arm64-v8a** (14.3 MB), **armeabi-v7a** (10.45 MB) and **Universal** (arm64-v8a + armeabi-v7a, 22.47 MB), all signed with the production key. `SHA256SUMS-2.3.15.txt` lists all four files.
 - **Support** is now its own Settings page: MoonTV Discord (Join, Report a bug, Suggest an idea, live member/online count) and Ko-fi support with QR on Windows. **System & About** no longer mixes support links into app/system settings.

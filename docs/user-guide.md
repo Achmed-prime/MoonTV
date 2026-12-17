@@ -7,8 +7,8 @@ MoonTV brings movies, TV and anime together in a single app for Windows and Andr
 ## Home
 
 - Switch between **Movies**, **TV** and **Anime** from the top navigation.
-- The hero banner highlights a featured title; use the arrows or **Play** / **+ My List**.
-- Rows below the hero include **Continue Watching**, **Pick For Me**, and curated sections.
+- The rounded spotlight card highlights a featured title with its hero artwork and logo; use the arrows or **Play** / **+ My List**.
+- Quick genre filters sit under the spotlight card, followed by **Continue Watching**, **Pick For Me**, and the original horizontal poster rows.
 - **Pick For Me** shuffles through your My List so you can choose something quickly.
 
 ## Search
@@ -26,12 +26,17 @@ MoonTV brings movies, TV and anime together in a single app for Windows and Andr
 ![MoonTV title details](../assets/screenshots/details.png)
 
 - Artwork banner, logo, metadata, genres, synopsis and cast.
+- **Play**, **Trailer**, **My List**, season, **OP/ED**, **SUB/DUB** and source controls sit in a horizontal pill row under the title and metadata.
 - **Play** starts the best available source; use **Trailer** when available.
 - **My List** saves the title to your watchlist.
-- Series show a season selector, episode list with stills, and per-episode **download** buttons.
+- Series show a full-width **Episodes** section below the overview and cast, with stills and per-episode **download** buttons.
 - **Batch Save** can queue the whole season or the next 3/5 unwatched episodes.
 - Anime titles include **OP/ED** themes and **SUB/DUB** / source controls.
 - Community ratings and reviews appear lower on the page.
+
+On phones, the content starts lower so the backdrop artwork stays visible above the title and synopsis, while **Play / SUB / + List** remain in the bottom bar.
+
+![MoonTV title details on Android](../assets/screenshots/phone-details.png)
 
 ## Player
 
@@ -106,7 +111,8 @@ Theme mode can be **Manual**, **Auto** (sunrise/sunset) or **Random** (new pick 
 
 ## Settings
 
-- **Appearance** — layout, navigation, profile layout, fonts, text size, title language.
+- On PC and TV, the Settings page fits the window and the sidebar scrolls independently, so **System & About** and **Support** are always reachable.
+- **Appearance** — layout, navigation, profile layout, fonts, text size, title language, and the PC/TV **Ambient idle slideshow** (On/Off, 15s–10m delay with 5 minutes default, and **Test**). After the idle delay a 10-second countdown opens a full-screen slideshow of Anime/TV/Movies hero artwork with title logos; any input exits. Hidden on phones.
 - **Themes** — 27 palettes and theme mode.
 - **Playback / Subtitles / Sources** — player preferences and sources.
 - **Network / Rust & Memory** — DNS and cache controls (desktop).
