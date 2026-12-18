@@ -34,7 +34,7 @@ No. MoonTV is server-free. AniList messages are one-to-one chat with AniList fri
 
 ### Which platforms are supported?
 - Windows 10/11 (x64)
-- Android 7.0+ (arm64)
+- Android 7.0+ (arm64-v8a / armeabi-v7a / Universal)
 
 ### Can I use MoonTV on multiple profiles?
 Yes. Create/switch profiles from the Profile screen. Each profile has its own watch history, My List, downloads and settings on that device.

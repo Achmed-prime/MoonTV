@@ -8,7 +8,49 @@ Each release includes the Windows EXE, Android APKs (arm64-v8a, armeabi-v7a and 
 
 ---
 
-## v2.3.16 — Latest
+## v2.4.0 - Latest
+
+**Refreshed player, seamless next episode, floating PiP, live download progress and Offline shortcut.**
+
+| Platform | File | SHA-256 |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV-2.4.0-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.4.0/MoonTV-2.4.0-windows-x64.exe) | `D23A8F7BDF92807C71B90F60862C7C49FDF940EBCF4D5690BF979D5CCB7F90C3` |
+| Android - arm64-v8a | [MoonTV-2.4.0-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.4.0/MoonTV-2.4.0-android-arm64-v8a.apk) | `F619692FC5347194EFC8352C5777DBF37D1A86AC680392C582B2EEEDF7724CEA` |
+| Android - armeabi-v7a | [MoonTV-2.4.0-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.4.0/MoonTV-2.4.0-android-armeabi-v7a.apk) | `8DEB08FA21FDACFF8112CDC9FDF379CA63272C0CABB24269B934901C34E44729` |
+| Android - Universal | [MoonTV-2.4.0-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.4.0/MoonTV-2.4.0-android-universal.apk) | `CD9802C25D3C9E79826144B5181C35DAEB5AB19ECFF005C1C88F193E6654AC88` |
+
+Windows EXE: 15.72 MB single-file MSVC build (no separate `WebView2Loader.dll` needed). Android APK sizes: arm64-v8a 14.14 MB · armeabi-v7a 10.34 MB · Universal 22.17 MB (contains both ABIs). All APKs are signed with the same MoonTV production key (cert SHA-256 `330fa860...daf25`). Also attached: `SHA256SUMS-2.4.0.txt`.
+
+### What's new
+- **Home spotlight fixes:** phone Play button stays above the animated hero and responds immediately; Home no longer jumps when artwork rotates; phone title logos are capped to 56px high / 240px wide.
+- **Details & Offline downloads:** title logos load in a fixed slot so metadata and actions no longer shift; live download % refreshes on episode and movie details pages (not only Downloads); pressing **Offline** from an open details/trailer view closes it and lands directly on **Profile → Downloads**.
+- **TV / Android remote & keyboard onboarding:** D-pad, OK/Enter/Select, Space and Back keyCode-only events (`key="Unidentified"`) navigate and activate controls; Left/Right changes selects, OK opens pickers and focuses the name field for the on-screen keyboard.
+- **Seamless next-episode playback:** the next episode preloads in an off-screen video (HLS/direct) and swaps in ready to play with no loading screen; fast Back/close stops audio/video immediately and cancels in-flight stream resolutions.
+- **Refreshed player & nav icons:** new SVG gesture trigger, gesture guide and HUD icons, SVG player controls (hold-speed pill, Up Next Play, mini-player, skip cancel), and consistent main nav icons for Search, Movies, TV, Profile and Settings with the original Anime torii kept.
+- **Gesture guide & swipe-to-seek:** first-run guide includes a screen map (edge brightness/volume, seek anywhere, double-tap sides, centre play/pause, pinch zoom); horizontal swipes seek edge to edge and edge strips only take over for vertical swipes.
+- **Android floating PiP:** PiP renders live 16:9 video without player chrome, enters automatically on Home/leave, adds a native Play/Pause action with icon state, and Mini Player opens PiP directly (in-app Now Playing fallback).
+- **PC mini-player:** compact SVG bar, expanded live 16:9 preview, timestamped draggable seek bar and aligned Rewind 10s / Play-Pause / Forward 10s controls.
+- **Watch Party & episode sheet:** near-instant live relay sync, Profile Watch Party shortcuts/modal, direct **Go to Episode**, live modal refresh, hidden bottom Episodes sheet with image cards, season tabs and swipe controls; Skip Intro/Outro follows the controller bar height.
+- **Easier Wi-Fi Sync & Couch Remote:** local UDP discovery, auto-filled and remembered host, auto-connect/sync at the 6-digit PIN, 6-cell PIN field and copy host/PIN buttons.
+- **Cleaner app:** removed in-app episode comments, star ratings, reactions, likes and Episode Discussions/reviews; Community Profiles, Tracker Friends, Discord, Watch Party, 27 themes, trackers and signed updates remain.
+- **Landing/docs:** refreshed 2.4.0 screenshots including new player gesture guide, PC mini-player, live download progress, Offline Downloads and Android profile images; all three Android APK variants listed on GitHub, the site and the R2 bundle.
+
+### Built with & memory use
+- Tauri 2 + Rust backend + plain HTML/CSS/ES-module frontend; system WebView on Windows (WebView2) and Android (Android System WebView).
+- Download sizes: 15.72 MB Windows EXE; Android arm64-v8a 14.14 MB, armeabi-v7a 10.34 MB, Universal 22.17 MB.
+- Memory readings from 2.3.15/2.3.16: Windows `MoonTV.exe` ~31–42 MB working set; all MoonTV + WebView2 processes ~479 MB working set / ~266 MB private with home feed loaded; Android (Samsung SM-A236B) ~120–123 MB total PSS in `dumpsys meminfo`.
+
+### Notes
+- Windows EXE: `D23A8F7B...CCB7F90C3`
+- Android arm64-v8a APK: `F619692F...EDF7724CEA`
+- Android armeabi-v7a APK: `8DEB08FA...1C34E44729`
+- Android Universal APK: `CD9802C2...E6654AC88`
+- In-app updates from 2.3.16 were tested end-to-end on Windows and Android (Samsung A23); installed data was preserved and the Android APK matches the official arm64-v8a asset.
+- Everything from 2.3.15/2.3.16 stays, including Support page, 27 color-named themes, Discord integration, offline-aware UI, trackers, Wi-Fi Sync, Couch Remote and signed updates.
+
+---
+
+## v2.3.16
 
 **Refreshed Home & Details, ambient idle slideshow, cleaner Settings/Player.**
 
