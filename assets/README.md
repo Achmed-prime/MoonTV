@@ -18,19 +18,23 @@ All images here are ready for the MoonTV documentation site, Ko-fi page, Product
 
 | File | Screen |
 |---|---|
-| `home.png` | Home spotlight hero, quick filters and horizontal poster rows (2.3.16 layout) |
-| `details.png` | Title details with backdrop artwork and horizontal action pills under the title |
-| `details-episodes.png` | Cast and full-width episode list below the overview |
+| `home.png` | Home spotlight hero, quick filters, Continue Watching and horizontal poster rows (2.4.0 layout) |
+| `details.png` | Title details with backdrop artwork, stable title-logo slot and horizontal action pills under the title |
+| `details-episodes.png` | Cast and full-width episode list below the overview with watched progress and download buttons |
+| `downloads-progress.png` | Episode details page with live download % shown directly beside the episode (2.4.0) |
+| `downloads.png` | Profile → Offline Downloads reached from the Offline shortcut, with a saved episode (2.4.0) |
+| `gesture-guide.png` | Player gesture guide with screen map (seek anywhere, edge brightness/volume, double-tap, pinch) and refreshed SVG icons (2.4.0) |
+| `mini-player.png` | PC mini-player expanded with live 16:9 preview, draggable seek bar and Rewind 10s / Play / Forward 10s controls (2.4.0) |
 | `idle-slideshow.png` | Ambient idle slideshow with full-screen hero artwork and title logo (PC/TV) |
 | `search.png` | Search results with keyboard and filters |
-| `profile.png` | Profile hero, stats and circle friends strip |
+| `profile.png` | Profile hero, stats, Watch Party shortcuts and circle friends strip (2.4.0) |
 | `themes.png` | Theme engine and palette picker |
 | `support.png` | Separate Support page with MoonTV Discord and Ko-fi QR |
-| `phone-home.png` | Android home spotlight: 1:1 artwork, bottom play/1-of-10/arrow row, progress line, new nav icons |
-| `phone-details.png` | Android title details with lowered content and bottom Play / SUB / List bar |
-| `phone-profile.png` | Android profile layout |
+| `phone-home.png` | Android home spotlight: 1:1 artwork, Play button fixed on top, Continue Watching, refreshed 2.4.0 nav icons |
+| `phone-details.png` | Android title details with lowered content, stable title-logo slot and bottom Resume / SUB / Saved bar (2.4.0) |
+| `phone-profile.png` | Android 2.4.0 profile with watch stats, Watch Party / Couch Remote shortcuts and bottom nav |
 
-The screenshots show the refreshed **2.3.16** UI with a clean demo profile named **MoonTV**; no real user account or personal viewing history is included.
+The screenshots show the refreshed **2.4.0** UI with a clean demo profile named **MoonTV**; no real user account or personal viewing history is included.
 
 ## Notes for directory listings
 - Short description: “MoonTV — movies, TV and anime in one clean app for Windows and Android. No PC server, no account required.”
