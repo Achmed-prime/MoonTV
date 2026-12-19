@@ -37,21 +37,14 @@
 
 ## Download
 
-**Latest:** [MoonTV 2.4.0](https://github.com/Achmed-prime/MoonTV/releases/tag/v2.4.0)
+Get the latest Windows and Android builds from the **[GitHub Releases page](https://github.com/Achmed-prime/MoonTV/releases/latest)**.
 
-| Platform | File | Size |
-|---|---|---|
-| Windows 10/11 (x64) | [MoonTV-2.4.0-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v2.4.0/MoonTV-2.4.0-windows-x64.exe) | 15.72 MB |
-| Android — arm64-v8a (64-bit) | [MoonTV-2.4.0-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.4.0/MoonTV-2.4.0-android-arm64-v8a.apk) | 14.14 MB |
-| Android — armeabi-v7a (32-bit) | [MoonTV-2.4.0-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.4.0/MoonTV-2.4.0-android-armeabi-v7a.apk) | 10.34 MB |
-| Android — Universal (both ABIs) | [MoonTV-2.4.0-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v2.4.0/MoonTV-2.4.0-android-universal.apk) | 22.17 MB |
+Each release includes the Windows EXE, Android APKs (arm64-v8a, armeabi-v7a and universal), SHA-256 checksums and release notes. All three Android APKs are signed with the same MoonTV production key, so updates install in place and keep your data.
 
-Also attached: `SHA256SUMS-2.4.0.txt`. All three Android APKs are signed with the same MoonTV production key, so updates install in place and keep your data.
-
-**Already on 2.3.16?** MoonTV's built-in updater delivers 2.4.0 through the signed manifest — open **Settings → System & About → Check for updates**. Downloads are checksum-verified before installation.
+**Already on an older version?** MoonTV's built-in updater delivers new releases through the signed manifest — open **Settings → System & About → Check for updates**. Downloads are checksum-verified before installation.
 
 **Install**
-- **Windows:** run the EXE. SmartScreen may warn because it is not Authenticode-signed — choose **More info → Run anyway** from the official link. The 2.4.0 EXE is a single-file MSVC build with no separate `WebView2Loader.dll` needed.
+- **Windows:** run the EXE. SmartScreen may warn because it is not Authenticode-signed — choose **More info → Run anyway** from the official release. The Windows EXE is a single-file MSVC build with no separate `WebView2Loader.dll` needed.
 - **Android:** open the APK and allow installation from your browser/file manager. Choose arm64-v8a for modern phones, armeabi-v7a for older 32-bit phones, or Universal if unsure.
 - **Requirements:** Windows 10/11 with WebView2 · Android 7.0+.
 
@@ -122,8 +115,6 @@ MoonTV is built with **Tauri 2 + Rust** and a plain HTML/CSS/ES-module frontend.
 - **Windows:** Tauri 2 + Rust + Microsoft Edge WebView2 (x64)
 - **Android:** Tauri 2 + Rust + Android System WebView (arm64-v8a / armeabi-v7a)
 
-**2.4.0 downloads:** 15.72 MB Windows EXE; Android arm64-v8a 14.14 MB, armeabi-v7a 10.34 MB, Universal 22.17 MB.
-
 Memory use measured for 2.3.15/2.3.16 (real Task Manager / `dumpsys meminfo` readings — actual use varies by page, images, theme and open downloads):
 
 | Platform | What was measured | Result |
@@ -139,7 +130,7 @@ MoonTV's own Rust process is small; most of the Windows total comes from the sys
 ## Documentation
 
 - [User Guide](docs/user-guide.md) — every screen and feature
-- [Releases](docs/releases.md) — downloads, checksums and release notes
+- [Releases](docs/releases.md) — where to find official downloads and release notes
 - [FAQ](docs/faq.md) — common questions and troubleshooting
 - [Privacy](docs/privacy.md) — what stays local and what is public
 - [Security](docs/security.md) — update signing, backups and LAN features
