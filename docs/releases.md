@@ -1,18 +1,42 @@
-# MoonTV Releases
+# Releases
 
-All official releases, downloads, SHA-256 checksums and release notes are published on the GitHub **Releases** page:
+## MoonTV 3.0.0 — Moonrise (current)
 
-**➡️ [Download the latest MoonTV release](https://github.com/Achmed-prime/MoonTV/releases/latest)**
+**Every kind of story. One quiet place.**
 
-- **All releases:** https://github.com/Achmed-prime/MoonTV/releases
-- **Changelog:** [changelog](changelog.md)
+### Downloads
 
-Each release includes the Windows EXE, Android APKs (arm64-v8a, armeabi-v7a and universal), `SHA256SUMS-<version>.txt` and release notes. All Android APKs are signed with the same MoonTV production key, so updates install in place and keep your data.
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) | Older devices |
 
-**Already on an older version?** Open **Settings → System & About → Check for updates** inside MoonTV. Updates are delivered through the signed manifest and verified before installation.
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
+
+Checksums are listed in the release's `SHA256SUMS-3.0.0.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json). All APKs use the same production signing key as previous MoonTV releases, so updates install in place and keep profiles, My List, downloads and settings.
+
+### Highlights
+
+- Moonrise design language, Sora / Manrope / JetBrains Mono typography and 28 themes.
+- Movies, TV and Anime only: Music and Manga hubs removed.
+- Phone bottom bar reduced to five tabs: Search, Movies, TV, Anime, Profile.
+- Current hero design preserved; no algorithmically personalised rows.
+- TV remote fixes from 2.5.2–2.5.5 protected and tested.
+- HLS playback support loads after the app shell for a lighter startup.
+- Rebuilt website and documentation.
 
 ### Install
 
-- **Windows:** download the EXE from the latest GitHub release and run it. SmartScreen may warn because it is not Authenticode-signed — choose **More info → Run anyway** from the official release. The Windows EXE is a single-file MSVC build with no separate `WebView2Loader.dll` needed.
-- **Android:** download an APK from the latest GitHub release and allow installation from your browser/file manager. Choose arm64-v8a for modern phones, armeabi-v7a for older 32-bit phones, or Universal if unsure.
-- **Requirements:** Windows 10/11 with WebView2 · Android 7.0+.
+- **Windows:** run the EXE. SmartScreen may warn because the EXE is not Authenticode-signed; choose **More info → Run anyway** if you downloaded it from this page or the official GitHub release. No separate WebView2 runtime download is needed on Windows 10/11.
+- **Android:** open the APK and allow install from your browser/file manager. Update over the existing MoonTV install to keep your data. The universal APK is recommended on TV and when unsure.
+- **Requirements:** Windows 10/11 with WebView2; Android 7.0+.
+
+### Updating from 2.5.5
+
+Install the 3.0 APK or EXE as above. Your profiles, Continue Watching, My List, downloads, tracker connections and settings stay in place. Music and Manga tabs disappear; previously saved files are not deleted automatically.
+
+## Release cleanup policy
+
+Starting with 3.0, only the current release is kept publicly on GitHub and in Discord #releases. Older release posts, tags and assets are removed when a new major version ships, while the website keeps this concise release history.

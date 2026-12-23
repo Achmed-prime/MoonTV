@@ -1,46 +1,57 @@
 # MoonTV FAQ
 
-### Do I need a MoonTV account?
-No. MoonTV has no MoonTV login and no PC server. Optional tracker connections (AniList, MyAnimeList, Trakt.tv) go directly from your device to those services.
+## Is MoonTV free? Do I need an account?
 
-### Is MoonTV free?
-MoonTV is independently built and supported by optional tips on [Ko-fi](https://ko-fi.com/moontvapp). There is no subscription.
+MoonTV is free and has no MoonTV account. Profiles, watch history, My List, downloads and settings stay on your device. AniList, MyAnimeList and Trakt.tv are optional tracker connections you control.
 
-### Where is my data stored?
-Profiles, watch history, My List, downloads, settings and tracker tokens are stored locally on your device in MoonTV’s app data folder. See [Privacy](privacy.md).
+## Does MoonTV need a PC server?
 
-### Why does Windows warn when I run MoonTV.exe?
-The EXE is not Authenticode-signed, so Windows SmartScreen may show “Unknown publisher”. Download only from the official link on the [README](../README.md) or your own R2 bucket, then choose **More info → Run anyway**. In-app updates are signed and checksum-verified.
+No. MoonTV is server-free. Tracker connections go directly to the tracker APIs, and Wi-Fi Sync / Couch Remote work directly between devices on your home network. There is no email/Google login, in-app chat or cloud progress sync.
 
-### How do I update?
-MoonTV checks its signed update manifest automatically and from **Settings → System & About → Check Updates**. On Android the APK is signed with the production key; updates install over the existing app and keep your data.
+## Does MoonTV show ads or track users?
 
-### Why is a poster blank or showing a title tile?
-Some catalog providers return dead artwork URLs. MoonTV filters results with no artwork and shows a themed title tile with a play icon for dead posters, so the grid never shows an empty hole.
+MoonTV itself has no ads, sponsored placements, analytics or trackers. Some playback sources are third-party embedded players with their own controls and behaviour. Choosing a direct HLS/MP4 source plays inside MoonTV's native player instead.
 
-### How do I delete a download?
-Open **Profile → Offline Downloads** and tap the trash button on the download card, or open the downloaded title’s offline details and tap the trash button in the action bar. The download’s files are removed and queued batch downloads for that title are cleared.
+## What happened to Music and Manga?
 
-### My tracker friends are not showing on Profile.
-1. Connect your tracker in **Settings → AniList / MyAnimeList / Trakt.tv**.
-2. Open **Profile → Friends & Watch Party** and tap **Refresh**.
-3. Friends come from your tracker account. Use **Find** to browse MoonTV community profiles instead.
+They were removed in MoonTV 3.0 so the app stays focused on Movies, TV and Anime. Existing profiles and backups still load; removed hubs no longer appear in navigation. Music and Manga files already on disk are not deleted automatically.
 
-### How does Watch Party work?
-Open a title in the player → Player tools → **Watch Party** → create a room code, or join a friend’s code. From Profile you can tap the party badge on a friend’s circle to generate a room code and copy an invite. Everyone must open the same title and enter the same code. The room code is the only secret; do not share it publicly.
+## Does MoonTV still have "For You" or "Because you watched…" rows?
 
-### Is there a private group chat?
-No. MoonTV is server-free. AniList messages are one-to-one chat with AniList friends. The Community Lounge is a public discussion area, and Watch Party syncs playback via room code.
+No. MoonTV 3.0 deliberately uses curated editorial rows, Continue Watching and your own My List. It does not build behavioural recommendation shelves.
 
-### Which platforms are supported?
-- Windows 10/11 (x64)
-- Android 7.0+ (arm64-v8a / armeabi-v7a / Universal)
+## Why does the hero look familiar in 3.0?
 
-### Can I use MoonTV on multiple profiles?
-Yes. Create/switch profiles from the Profile screen. Each profile has its own watch history, My List, downloads and settings on that device.
+Because it was kept on purpose. The artwork-led spotlight — logo/title, metadata, synopsis, Play + My List, carousel arrows and progress line — is unchanged in structure. 3.0 only updates its typography, spacing and theme colours.
 
-### Where is the source code?
-MoonTV’s source code is not published. This repository contains the public documentation, screenshots and branding assets only.
+## Which Android file should I install?
 
-### How can I support MoonTV?
-Visit [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp) or scan the Ko-fi QR code in **Settings → Support** on Windows.
+- **Universal APK** — recommended when unsure; works on 64-bit phones, older 32-bit devices, Android TV, Google TV and Fire TV.
+- **arm64-v8a** — smaller download for modern 64-bit phones.
+- **armeabi-v7a** — for older 32-bit devices.
+
+All use the same production signing key, so updates install in place and keep your data.
+
+## Why does Windows SmartScreen warn me?
+
+The EXE is not Authenticode-signed. Download it only from the official GitHub release or R2 link, choose **More info → Run anyway** if prompted. In-app updates verify a signed manifest and SHA-256 hash before installing.
+
+## How do I update?
+
+On Windows, download and run the new EXE. On Android, install the new APK over the existing app or use **Settings → System & About → Check for updates**. Existing profiles and downloads stay on the device.
+
+## The TV remote doesn't select some cards on my Android TV box
+
+MoonTV 2.5.2–2.5.5 added a native Android TV remote bridge so D-pad, OK/Enter, DPAD_CENTER, Space and gamepad A reach the app. In 2.5.5 short OK opens the focused card, Up moves row by row, the top bar returns only at the top, and the on-screen keyboard opens for search on OK. Please make sure you are on 3.0 and report the exact TV model and Android version if a key still fails.
+
+## Where does the content come from?
+
+MoonTV does not host or store media. Catalog and artwork come from public metadata services such as AniList, Jikan, Cinemeta, TVMaze and TMDB. Playback comes from independent third-party sources. Availability and regional access vary; use only sources you may legally access.
+
+## How do I back up or move my data?
+
+Open **Settings → System & About → Backup & Restore**. Backups include local profiles, lists, progress, settings and downloads (portable data mode), while tracker/API tokens are redacted from exported backups.
+
+## How do I report a bug or suggest something?
+
+Use the links in **Settings → Support** (Discord bug-reports / suggestions) or join the MoonTV Discord: <https://discord.gg/V95V5hQuVZ>.

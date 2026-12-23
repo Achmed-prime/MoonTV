@@ -1,135 +1,88 @@
 # MoonTV User Guide
 
-MoonTV brings movies, TV and anime together in a single app for Windows and Android. This guide covers the main screens and features.
-
-![MoonTV home screen](../assets/screenshots/home.png)
+MoonTV brings movies, TV and anime together for Windows, Android and Android TV. This guide covers the main screens.
 
 ## Home
 
-- Switch between **Movies**, **TV** and **Anime** from the top navigation.
-- The rounded spotlight card highlights a featured title with its hero artwork and logo; use the arrows or **Play** / **+ My List**.
-- Quick genre filters sit under the spotlight card, followed by **Continue Watching**, **Pick For Me**, and the original horizontal poster rows.
-- **Pick For Me** shuffles through your My List so you can choose something quickly.
-- On phones the spotlight artwork uses a 1:1 square frame; logo, metadata and Play sit left, `1 / 10` is centered, prev/next arrows are grouped right, and the progress line runs along the bottom edge of the artwork. On Windows the same bottom-row layout is used.
-- TV and remote setup: the onboarding **Continue** button is focused on load with a visible focus ring; use the remote D-pad to move and **OK / Select / Enter** (or gamepad A) to activate.
+- Switch between **Movies**, **TV** and **Anime** from the top bar on desktop/TV or the bottom bar on phones.
+- The artwork-led spotlight hero shows a title logo (when available), metadata, synopsis, **Play**, **+ My List**, carousel arrows and a progress line. Use the arrows or swipe to move through featured titles.
+- Below the hero: **Continue Watching** when you have progress, your next-episode countdowns, **Recently Aired / Recently Released**, **Trending**, **My List** and an **Airing Schedule** on Anime.
+- The genre bar starts compact: **Pick For Me**, **All**, five popular genres and **More**. Expand it in place to see every genre.
+- MoonTV does not add algorithmic "For You" or "Because you watched…" shelves. The rows are curated and predictable.
+
+## Navigation
+
+- **Phone:** Search, Movies, TV, Anime and Profile. Settings opens from Profile.
+- **Desktop / TV:** Movies, TV and Anime tabs, plus Search, Settings and Profile in the top bar. TV mode can use a slim left rail.
+- Sections can be hidden in **Welcome** or **Settings → Appearance**; at least one video section always stays visible.
 
 ## Search
 
-![MoonTV search](../assets/screenshots/search.png)
-
-- Type a title, person, studio or keyword.
-- On desktop you can use the on-screen keyboard (or switch to a normal text bar in Settings → Appearance).
-- Filter by type (**All / Movies / TV / Anime**), sort order, grouping and advanced filters.
-- Recent searches appear as chips so you can repeat a search with one tap.
-- Results include anime, movies and series, with source badges.
+- Search across Movies, TV and Anime with type, genre, sort and grouping controls.
+- Results include source badges and a People & Studios band for filmography and studio catalogs.
+- Empty, offline and error states have a clear message and an action (Clear filters, Retry or Open Downloads).
+- On phones, the keyboard closes when you open a result.
 
 ## Title details
 
-![MoonTV title details](../assets/screenshots/details.png)
-
-- Artwork banner, logo, metadata, genres, synopsis and cast.
-- **Play**, **Trailer**, **My List**, season, **OP/ED**, **SUB/DUB** and source controls sit in a horizontal pill row under the title and metadata.
-- **Play** starts the best available source; use **Trailer** when available.
-- **My List** saves the title to your watchlist.
-- Series show a full-width **Episodes** section below the overview and cast, with stills and per-episode **download** buttons.
-- **Batch Save** can queue the whole season or the next 3/5 unwatched episodes.
-- Anime titles include **OP/ED** themes and **SUB/DUB** / source controls.
-- Community ratings and reviews appear lower on the page.
-
-On phones, the content starts lower so the backdrop artwork stays visible above the title and synopsis, while **Play / SUB / + List** remain in the bottom bar.
-
-![MoonTV title details on Android](../assets/screenshots/phone-details.png)
+- Backdrop artwork, title logo or title, status, metadata, genres and synopsis.
+- A compact action row: **Play**, **Trailer** (when available), **My List**, season and audio/subtitle controls.
+- Full-width **Episodes** with stills, watched progress and per-episode download buttons; **Batch Save** queues a whole season or a chosen number of unwatched episodes.
+- Cast & Voice Actors, More Like This, OP/ED themes (anime) and collection shortcuts appear below.
+- On phones, **Play / SUB / + List** sits in a sticky bottom bar so the primary action is always in reach.
 
 ## Player
 
-- Playback controls include play/pause, seek, volume, speed, subtitle selection, fullscreen and PiP.
-- Gestures work on phones and tablets.
-- **Watch Party** (Player tools → Watch Party): create a room code or join one. Everyone opens the same title and enters the same code to sync play, pause and seek.
-- **Cast** can send a local stream to a DLNA/UPnP TV on the same Wi-Fi.
-- Some providers are embedded third-party players; their controls and ads are outside MoonTV’s control.
+- Playback supports HLS and MP4 through MoonTV's localhost proxy, automatic source fallback, quality selection, audio tracks, subtitles, subtitle delay and translation.
+- **Desktop:** mouse + keyboard controls, mini-player, PiP where available, episode sheet, More Tools drawer.
+- **Phone:** touch gestures — swipe in the center to seek, swipe vertically in the left/right quarters for brightness and volume, double-tap the sides to skip, pinch to zoom. Player Gestures opens on first use.
+- **TV / remote:** D-pad moves focus; short OK/Enter opens the focused card, long OK opens quick actions. Left/Right seeks with accelerated steps when held. Back closes sheets/drawers/player in order. Search inputs open the Android TV keyboard on OK.
+- TV hold-to-seek, native remote key forwarding, five-card TV rows and the Up-navigation rules from 2.5.2–2.5.5 are preserved in 3.0.
 
-## Profile
+## Profile & Library
 
-![MoonTV profile](../assets/screenshots/profile.png)
+- Cover and avatar (device photos or artwork), name, stats and multiple local profiles.
+- Tabs and shortcuts for **Continue Watching**, **My List** (All, Watching, Plan to Watch, Completed, Favorites), **Saved Moments**, **History**, **Your Stats** and **Offline Downloads**.
+- **Friends & Watch Party**, tracker friends, AniList messages and **MoonTV Community**.
+- **Couch Remote** turns your phone into a remote for MoonTV on your PC over local Wi-Fi.
 
-- **Cover photo**: defaults to your most recently watched title; tap **Change cover** to search artwork by title, pick a recent title or choose a cover photo from your device storage.
-- **Avatar**: edit your display name, choose a profile photo from device storage, use your tracker photo, or pick an avatar icon (moon, stars, fox, panda and more) and color.
-- **Watch stats**: watch time, episodes, finished titles and rewatches.
-- **Friends & Watch Party**: a circle strip with **Find**, tracker friends and quick party buttons.
-  - Tap **Find** to open the Community and find profiles.
-  - Tap a friend’s circle to open their profile, or the small party badge to create a watch-party room code.
-  - **Lounge** opens the public MoonTV Community.
-- **Offline Downloads**: every saved title appears here; use the trash button on a card to remove the download and its files.
-- **Saved Moments**, **History** and **Your Stats** are available from the profile tabs.
-- Per-profile data is stored locally; use **Switch profile** for family members.
+## Offline downloads
 
-### Profile layouts
-Settings → Appearance → Profile layout offers **Dashboard**, **Library** (tab list) and **Story** views.
+- Save movies and episodes from details pages. Progress appears on the title page and under **Profile → Offline Downloads**.
+- Downloaded artwork keeps posters and episode stills visible without internet.
+- Remove a download from its card or from the title page. Removing a download deletes only that title's local files.
 
-## Downloads
+## Trackers
 
-- Save a movie or episode from its details page with the download icon.
-- Downloads continue in the background; progress is shown on the Profile → Downloads cards.
-- Remove a download with the trash button on the card, or from an offline title’s details page. This removes the downloaded files and any queued batch job for that title.
-- Offline artwork is cached so downloaded titles still show posters without internet.
-
-## MoonTV Discord
-
-- Open **Profile → MoonTV Community** or the separate **Settings → Support** page to see the official **MoonTV Discord** card.
-- It shows live **members / online** counts from Discord’s public invite API, with a safe fallback if you are offline.
-- Buttons open in your browser:
-  - **Join Discord** — join the server.
-  - **Report a bug** — opens the `#bug-reports` channel invite.
-  - **Suggest an idea** — opens the `#suggestions` channel invite.
-- The server also has a read-only **`#releases`** channel for version notes and download links: [MoonTV Releases on Discord](https://discord.gg/CNvv6KwWet).
-- MoonTV does not ask for your Discord login or run a Discord bot/chat inside the app.
-- Direct links: [Join MoonTV Discord](https://discord.gg/V95V5hQuVZ) · [Report a bug](https://discord.gg/mynpM4vYTC) · [Suggest an idea](https://discord.gg/cNDvaG2Krv)
-
-## Trackers and friends
-
-Open **Settings → AniList / MyAnimeList / Trakt.tv** to connect:
-
-- **AniList** — username and optional access token for private lists, progress push, friends and AniList messages.
-- **MyAnimeList** — public username; imports your anime list and stats.
-- **Trakt.tv** — optional movie/TV scrobbling and watchlist sync.
-
-Tracker friends appear in the Profile friends strip and in **Community → Friends**.
+- Open **Settings → AniList / MyAnimeList / Trakt.tv** to connect accounts.
+- AniList supports username + optional token, progress push/pull, list sync, friends and messages.
+- MyAnimeList supports public list/stats import. Trakt supports scrobbling and watchlist sync via device login.
 
 ## Wi-Fi Sync and Couch Remote
 
-- **Wi-Fi Sync** (Settings → Wi-Fi Sync): one device shows a 6-digit PIN; the other enters the Host IP:Port and PIN to merge Continue Watching, My List, history and settings over local Wi-Fi. No cloud login.
-- **Couch Remote** (Profile → Couch Remote): enable the receiver on the PC, then enter the PC IP:Port and 6-digit PIN on your phone to control playback.
+- **Wi-Fi Sync:** one device hosts with a 6-digit PIN; the other enters host + PIN. Devices find each other on local Wi-Fi and merge progress, My List and history.
+- **Couch Remote:** open the receiver on your PC, then enter its address and PIN on your phone. Both features stay on your local network.
 
 ## Themes
 
-![MoonTV themes](../assets/screenshots/themes.png)
+Open **Settings → Themes**:
 
-MoonTV includes **27 color-named themes** with dark and light palettes:
-
-- Dark: Amber Black, Amber Navy, Teal Black, Purple Black, Blue Steel, Green Moss, Neon Pink, Burnt Orange, Neon Cyan, Lime Green, Crimson Red, Olive Green, Navy Red, Charcoal Red, Gold Navy, Violet Purple, Coral Red.
-- Light: Cream Brown, Cool Blue, Sea Green, Leaf Green, Snow Blue, Desert Orange, Spring Green, Autumn Orange, Wine Red, Sky Blue.
-
-Theme mode can be **Manual**, **Auto** (sunrise/sunset) or **Random** (new pick on relaunch).
+- **28 palettes** — Moonrise (default for new installs) plus 27 existing dark and light themes.
+- **Manual**, **Auto** (follows sunrise/sunset) or **Random** (one pick per app launch).
+- Theme choice, interface font, text size, zoom, layout and reduced motion live in Settings → Appearance.
 
 ## Settings
 
-- On PC and TV, the Settings page fits the window and the sidebar scrolls independently, so **System & About** and **Support** are always reachable.
-- **Appearance** — layout, navigation, profile layout, fonts, text size, title language, and the PC/TV **Ambient idle slideshow** (On/Off, 15s–10m delay with 5 minutes default, and **Test**). After the idle delay a 10-second countdown opens a full-screen slideshow of Anime/TV/Movies hero artwork with title logos; any input exits. Hidden on phones.
-- **Themes** — 27 palettes and theme mode.
-- **Playback / Subtitles / Sources** — player preferences and sources.
-- **Network / Rust & Memory** — DNS and cache controls (desktop).
-- **AniList / MyAnimeList / Trakt.tv** — tracker accounts.
-- **Wi-Fi Sync** — local device-to-device sync.
-- **System & About** — check for updates, diagnostics, backups, reset settings and keyboard shortcuts.
-- **Support** — separate support page with **MoonTV Discord** links (Join Discord, Report a bug, Suggest an idea) and **Support MoonTV on Ko-fi** with a QR code on Windows.
+- **Appearance:** layout, navigation, theme, font, text size, visible sections, ambient idle slideshow (PC/TV).
+- **Themes:** palette picker and theme mode.
+- **Playback / Subtitles / Sources:** player preferences, subtitle style, source priority and health.
+- **Network / Rust & Memory:** DNS, cache, downloads and diagnostics.
+- **AniList / MyAnimeList / Trakt.tv:** tracker connections.
+- **Wi-Fi Sync / Couch Remote:** local device pairing.
+- **System & About / Support:** updates, backups, restore, diagnostics, Discord links and Ko-fi.
 
-## Copy a title
+## Updates
 
-- **Long-press** (hold) a poster, title, history row or details title to copy its name to the clipboard.
-- On desktop, right-click a title also copies it.
-- A toast confirms the copied title.
-
-## Support
-
-- Open **Settings → Support → Support MoonTV on Ko-fi**, or visit [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp).
-- On Windows, scan the QR code with your phone camera.
+- Windows: download the new EXE from the official release and run it.
+- Android: install the new APK over the existing app, or use in-app update. Both keep profiles, downloads and settings.
+- Update manifests and packages are signed/checksummed and verified before installing.

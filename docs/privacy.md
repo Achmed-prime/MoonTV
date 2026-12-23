@@ -1,29 +1,40 @@
 # Privacy
 
-MoonTV is designed to work without a MoonTV server or MoonTV account.
+MoonTV is local-first. There is no MoonTV server, account system, cloud database, analytics SDK or crash reporter.
 
 ## What stays on your device
-- Profiles, names, avatars, watch history, Continue Watching, My List, Saved Moments, downloads and settings.
-- Tracker credentials and API keys you enter in Settings (stored in the local profile data file).
-- Offline download files and cached artwork.
+
+- Profiles, names, avatars and cover choices.
+- Continue Watching, My List, collections, history, stats, bookmarks and preferences.
+- Offline downloads, artwork, local backups and app settings.
+- Tracker tokens and API keys, stored in local app storage.
 
 ## What leaves your device
-- **Catalog and metadata requests** to the providers MoonTV uses for search, artwork, episodes and streams (for example AniList, TMDB/Cinemeta, Trakt, MyAnimeList, OpenSubtitles and configured stream providers).
-- **Tracker requests** directly from your device to AniList, MyAnimeList or Trakt.tv when you connect or use those features.
-- **Community & Lounge**: public posts, reviews, comments and public profile fields are relayed through public `ntfy.sh` topics. Anyone who knows or guesses a topic can read or post. Do not share private information there.
-- **Watch Party**: room state is relayed through a public `ntfy.sh` topic named from the room code. The room code is the only access control.
-- **AniList chat**: private messages use your AniList account/token.
-- **Embedded video providers**: third-party player pages are loaded in iframes and can see your IP address and set their own cookies/storage under their own privacy policies.
 
-## Backups
-**Settings → System & About → Back up now** exports profile data to a JSON file. Exported backups redact tracker tokens and API keys. Keep backups private anyway — they contain your watch history and preferences.
+MoonTV must contact third-party services to work:
+
+- **Catalog and artwork:** AniList, Jikan, Cinemeta, TVMaze, TMDB and Kitsu.
+- **Playback:** the third-party source you choose, usually through MoonTV's localhost proxy. The source, subtitle and artwork servers see your IP address as any website would.
+- **Trackers (optional):** AniList, MyAnimeList and Trakt.tv only when you connect an account or trigger a sync.
+- **Subtitles:** OpenSubtitles, SubDL or translation providers when you use those features.
+- **Discord (optional):** MoonTV reads a public invite's member counts when you open the Support/Community card. Joining Discord happens in your browser.
+- **Updates:** GitHub Releases / the MoonTV R2 bucket are contacted to check for updates.
+
+Those services receive your connection like any other website. MoonTV does not upload your profile, watch history or identifiers to a MoonTV-operated server.
 
 ## Local network features
-- **Wi-Fi Sync / Couch Remote** run temporary HTTP servers on your local Wi-Fi only while you enable them. They use a 6-digit PIN with a lockout after repeated failures. Traffic is not encrypted on the LAN.
-- **Downloads proxy** runs on `127.0.0.1` only and serves files from MoonTV’s downloads folder.
 
-## No tracking or ads by MoonTV
-MoonTV does not include analytics, advertising SDKs, or a MoonTV account system. Third-party sites you open in the embedded player or external browser have their own policies.
+- **Wi-Fi Sync** and **Couch Remote** listen on your local network only while enabled. Pairing uses a 6-digit PIN with a lockout after repeated wrong attempts.
+- **Watch Party** uses a public ntfy.sh relay when you create or join a room; the app shows a clear public-relay warning in the room dialog.
+- **MoonTV Community** profile sharing is opt-in and off by default. Nothing is published to the public relay unless you enable community sharing or post there yourself.
 
-## Children / Kids mode
-Kids mode and profile PINs are convenience controls for shared devices; they are not a security boundary against someone with access to your device’s files.
+## Removed Music and Manga data
+
+MoonTV 3.0 no longer includes the Music and Manga hubs. Existing profile files load safely and the removed hubs disappear from the UI. Previously saved music or manga offline files are not deleted automatically; you can remove them from the app's data folder if you no longer need them.
+
+## Your choices
+
+- Disconnect trackers at any time in Settings.
+- Disable Wi-Fi Sync / Couch Remote / community sharing.
+- Use **Clear cache** or export/delete profiles from Settings.
+- Uninstalling MoonTV removes its local app data according to your platform's normal behaviour; export a backup first if you want to keep a copy.
