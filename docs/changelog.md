@@ -1,5 +1,14 @@
 # MoonTV Changelog
 
+## 3.0.1 — TV follow-up fixes
+
+- **TV keyboard stays open:** Android remote forwarding now lets the system keyboard consume D-pad/OK while it is visible, and the keyboard request is re-asserted after focus settles if Android TV dismisses it during the OK key-up transition.
+- **Player seek stays seek:** when the TV controller has auto-hidden, stale focus is cleared before Left/Right seeking, so repeated forward/back presses keep seeking instead of jumping to Full-screen/Subtitles.
+- **First Up/Down only wakes controls:** when the player controller is hidden, Up/Down reveals it without changing volume. OK/Enter while hidden always pauses/resumes while watching.
+- **Subtitle settings keep focus:** changing font weight, edge style or colour re-renders the panel without losing focus; the controller stays awake while adjusting subtitle options.
+- **TV sliders work:** Left/Right explicitly steps Font size, opacity, background, position and timing sliders on Android TV synthetic remote events.
+- Version **3.0.1** (Android versionCode 3000001).
+
 ## 3.0.0 — Moonrise
 
 **A calmer MoonTV, focused on Movies, TV and Anime.**

@@ -1,8 +1,8 @@
 # Releases
 
-## MoonTV 3.0.0 — Moonrise (current)
+## MoonTV 3.0.1 — Moonrise (current)
 
-**Every kind of story. One quiet place.**
+**Every kind of story. One quiet place.** TV follow-up patch: fixes the Android TV keyboard dismissing itself, player seek/focus when controls are hidden, first Up/Down volume jumps, subtitle-settings focus loss and TV slider stepping. All 3.0.0 changes are included. Android versionCode `3000001`.
 
 ### Downloads
 
