@@ -1,8 +1,12 @@
 # Releases
 
-## MoonTV 3.1.0 - Moonrise (current)
+## MoonTV 3.1.1 - Moonrise (current)
 
-**Every kind of story. One quiet place.** Upcoming series episodes now show their **AIRS MON DD** release date and stay locked like anime episodes, so unreleased episodes cannot be played or downloaded. The player seek bar can also be focused with the TV remote and moved with Left/Right for easy scrubbing. Includes the 3.0.1 TV remote/keyboard/seek/subtitle-settings fixes and all 3.0.0 Moonrise changes. Android versionCode `3001000`. Previous releases 3.0.1 and 3.0.0 remain available on GitHub.
+**Every kind of story. One quiet place.** TV remote patch: repeated forward/back seeking no longer traps the controller, **Skip Intro / Skip Outro** and **Play Next Episode** take focus as soon as they appear, and voice search now uses Android's native speech recognizer with microphone-permission handling and a system voice-input fallback. Includes all 3.1.0 upcoming episode **AIRS** dates/locks, the movable TV seek bar, the 3.0.1 TV fixes and all 3.0.0 Moonrise changes. Android versionCode `3001001`. Previous releases 3.1.0, 3.0.1 and 3.0.0 remain available on GitHub.
+
+## MoonTV 3.1.0 - Upcoming episode dates & TV timeline scrubbing
+
+Future series episodes show **AIRS MON DD** and stay locked like anime; the player seek bar can be focused with the TV remote and moved with Left/Right. Android versionCode `3001000`.
 
 ## MoonTV 3.0.1 — TV follow-up fixes
 

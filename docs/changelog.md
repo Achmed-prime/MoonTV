@@ -1,5 +1,13 @@
 # MoonTV Changelog
 
+## 3.1.1 - TV seek lock, CTA focus & native voice search
+
+- **Repeated forward/back seek no longer locks the TV controller:** synthetic TV seek keys stay with the player and never walk focus onto the seek bar or hidden buttons; leaving seek stops held seek acceleration and hidden controls always wake again.
+- **Skip Intro / Skip Outro take focus when they appear:** one OK skips immediately, and focus restores cleanly when the prompt hides.
+- **Play Next Episode takes focus when it appears:** the Play Now button on the Up Next card is focused automatically, so no scrolling up is needed.
+- **Native Android TV voice search:** the search mic uses Android's `SpeechRecognizer` with microphone-permission handling, partial/final results, retry and a system voice-input fallback when no on-device recognition service exists.
+- Version **3.1.1** (Android versionCode 3001001). Earlier 3.1.0, 3.0.1 and 3.0.0 releases stay available.
+
 ## 3.1.0 - Upcoming episode dates & TV timeline scrubbing
 
 - **Release dates on upcoming series episodes:** Cinemeta/TMDB and TVMaze episode dates are compared with today; future episodes show `AIRS MON DD` (for example `AIRS DEC 25`) and stay locked. Unaired rows cannot play or download, so tapping an unreleased episode no longer opens the player and hits a 404.
