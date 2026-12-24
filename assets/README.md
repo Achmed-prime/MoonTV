@@ -6,12 +6,12 @@ All images here are ready for the MoonTV website, Ko-fi page, release posts and 
 
 | File | Use |
 |---|---|
-| `icon.svg` | MoonTV brand mark and favicon |
+| `icon.png` | MoonTV app icon, favicon and Apple touch icon (from the android-tv/tv_banner mark) |
+| `icon.svg` | Legacy Moonrise vector icon (kept for old links) |
 | `mark.svg` | Transparent crescent / play mark |
-| `icon.png` | Raster app icon |
-| `cover.png` | README / Ko-fi cover |
+| `cover.png` | README / Ko-fi cover (android-tv/tv_banner) |
 | `logo-horizontal.png` | Horizontal lockup |
-| `social-preview.png` | Link/social preview |
+| `social-preview.png` | Link/social preview (1200×630) |
 | `kofi-qr.png` | Ko-fi QR code for `ko-fi.com/moontvapp` |
 
 ## Fonts (`fonts/`)
