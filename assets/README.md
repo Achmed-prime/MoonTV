@@ -1,18 +1,13 @@
 # Assets & Press Kit
 
-All images here are ready for the MoonTV website, Ko-fi page, release posts and social previews.
+Images and fonts used by the MoonTV website and README.
 
 ## Branding (`branding/`)
 
 | File | Use |
 |---|---|
-| `icon.png` | MoonTV app icon, favicon and Apple touch icon (from the android-tv/tv_banner mark) |
-| `icon.svg` | Legacy Moonrise vector icon (kept for old links) |
-| `mark.svg` | Transparent crescent / play mark |
-| `cover.png` | README / Ko-fi cover (android-tv/tv_banner) |
-| `logo-horizontal.png` | Horizontal lockup |
-| `social-preview.png` | Link/social preview (1200×630) |
-| `kofi-qr.png` | Ko-fi QR code for `ko-fi.com/moontvapp` |
+| `icon.png` | App icon, README/website favicon and Apple touch icon |
+| `social-preview.jpg` | README hero and link/social preview card (1200×630) — MoonTV branding with the desktop app |
 
 ## Fonts (`fonts/`)
 
@@ -20,18 +15,18 @@ Bundled for the website: **Sora**, **Manrope** and **JetBrains Mono**, all under
 
 ## Screenshots (`screenshots/`)
 
-MoonTV 3.0 “Moonrise” screenshots are taken from the release build with a local demo profile; no real account or personal viewing history is included.
+Captured from MoonTV 3.1.x with a local demo profile; no real account or personal viewing history is included.
 
 | File | Screen |
 |---|---|
-| `home.png` | Desktop home: Moonrise theme, artwork hero kept, compact genre bar, curated rows |
+| `home.png` | Desktop home: artwork hero, Moonrise theme, curated rows |
 | `details.png` | Desktop title details with Play, seasons, episodes and cast |
-| `phone-home.png` | Android home: 5-tab bar, 1:1 hero card, poster rows |
+| `search.png` | Desktop search across movies, TV and anime |
+| `themes.png` | Settings → Themes with dark and light palettes |
+| `profile.png` | Desktop profile: watch stats, trackers, Wi-Fi Sync and Couch Remote |
+| `phone-home.png` | Android home: five-tab bar and artwork hero |
 | `phone-details.png` | Android title details with sticky Play bar |
-| `search.png` | Search results |
-| `profile.png` | Profile overview |
-| `themes.png` | Moonrise and the 28-theme picker |
-| `support.png` | Support / Discord / Ko-fi |
+| `phone-profile.png` | Android profile: stats, watch party and downloads |
 
 ## Listing copy
 
