@@ -1,5 +1,11 @@
 # MoonTV Changelog
 
+## 3.1.3 - Open Cinema removed
+
+- **Open Cinema removed** from Movies, search, details and stream resolution: no Tears of Steel, Sintel or Big Buck Bunny filler rows or `OPEN` source labels. Movies uses only real catalog rows.
+- Includes the 3.1.2 original `android-tv/tv_banner.png` brand (icon, Android TV banner, README, website, social preview), 3.1.1 TV seek lock / CTA focus / native voice search, 3.1.0 upcoming episode dates and movable seek bar, 3.0.1 TV fixes and MoonTV 3.0 Moonrise.
+- Version **3.1.3** (Android versionCode 3001003). Only the current release is kept on GitHub and Discord #releases.
+
 ## 3.1.2 - Original MoonTV brand restored
 
 - **App icon + Android TV banner:** the launcher icons on Windows, Android, Android TV and iOS now use the gold crescent, play triangle and sparkle from `android-tv/tv_banner.png` on its warm-black background; the Android TV banner is that exact original artwork.
