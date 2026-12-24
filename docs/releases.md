@@ -1,6 +1,26 @@
 # Releases
 
-## MoonTV 3.1.5 - Clean artwork, TMDB rows & search fix (current)
+## MoonTV 3.1.6 - No image reload + Arabic source (current)
+
+- **No poster reload when switching Movies / TV / Anime:** each tab keeps its rendered feed DOM and scroll position; returning reuses the same loaded poster images.
+- **MyCima Arabic Direct source:** searches MyCima by title, selects the matching season/episode page (tested live on حالة خاصة episode 10) and resolves the direct MP4 stream. Helps Egyptian/Arabic and Turkish drama titles play.
+- Includes all 3.1.5 fixes (dead-poster cleanup, TMDB API key rows for Upcoming + Egyptian/Turkish series, search contrast) and 3.1.4 RedotPay/Discord/playback/TV fixes.
+- Android versionCode `3001006` / versionName `3.1.6`. Older releases stay available alongside 3.1.6.
+
+### Downloads
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) | Older devices |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
+
+Checksums are listed in the release's `SHA256SUMS-3.1.6.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+
+## MoonTV 3.1.5 - Clean artwork, TMDB rows & search fix (previous)
 
 **Every kind of story. One quiet place.** Artwork and catalog update:
 
