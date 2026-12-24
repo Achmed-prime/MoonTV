@@ -79,7 +79,7 @@ Open **Settings → Themes**:
 - **Network / Rust & Memory:** DNS, cache, downloads and diagnostics.
 - **AniList / MyAnimeList / Trakt.tv:** tracker connections.
 - **Wi-Fi Sync / Couch Remote:** local device pairing.
-- **System & About / Support:** updates, backups, restore, diagnostics, Discord links and Ko-fi.
+- **System & About / Support:** updates, backups, restore, diagnostics, Discord links and RedotPay support.
 
 ## Updates
 
