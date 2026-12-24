@@ -1,8 +1,12 @@
 # Releases
 
-## MoonTV 3.0.1 — Moonrise (current)
+## MoonTV 3.1.0 - Moonrise (current)
 
-**Every kind of story. One quiet place.** TV follow-up patch: fixes the Android TV keyboard dismissing itself, player seek/focus when controls are hidden, first Up/Down volume jumps, subtitle-settings focus loss and TV slider stepping. All 3.0.0 changes are included. Android versionCode `3000001`.
+**Every kind of story. One quiet place.** Upcoming series episodes now show their **AIRS MON DD** release date and stay locked like anime episodes, so unreleased episodes cannot be played or downloaded. The player seek bar can also be focused with the TV remote and moved with Left/Right for easy scrubbing. Includes the 3.0.1 TV remote/keyboard/seek/subtitle-settings fixes and all 3.0.0 Moonrise changes. Android versionCode `3001000`. Previous releases 3.0.1 and 3.0.0 remain available on GitHub.
+
+## MoonTV 3.0.1 — TV follow-up fixes
+
+Fixes for the Android TV keyboard dismissing itself, player seek/focus when controls are hidden, first Up/Down volume jumps, subtitle-settings focus loss and TV slider stepping. Android versionCode `3000001`.
 
 ### Downloads
 

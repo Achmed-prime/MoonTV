@@ -1,5 +1,13 @@
 # MoonTV Changelog
 
+## 3.1.0 - Upcoming episode dates & TV timeline scrubbing
+
+- **Release dates on upcoming series episodes:** Cinemeta/TMDB and TVMaze episode dates are compared with today; future episodes show `AIRS MON DD` (for example `AIRS DEC 25`) and stay locked. Unaired rows cannot play or download, so tapping an unreleased episode no longer opens the player and hits a 404.
+- The existing **Show Upcoming / Hide Unaired** setting now applies to live-action series as well as anime.
+- **TV timeline scrubbing:** focus the player's seek bar with the remote and use Left/Right to move the line (with hold-to-seek acceleration). The focused bar highlights in the accent colour, OK toggles play/pause, and focus stays on the timeline while scrubbing.
+- Reported with Dexter: Resurrection episodes 9–10 and the TV seek-bar request.
+- Version **3.1.0** (Android versionCode 3001000). Earlier 3.0.1 and 3.0.0 releases stay available.
+
 ## 3.0.1 — TV follow-up fixes
 
 - **TV keyboard stays open:** Android remote forwarding now lets the system keyboard consume D-pad/OK while it is visible, and the keyboard request is re-asserted after focus settles if Android TV dismisses it during the OK key-up transition.
