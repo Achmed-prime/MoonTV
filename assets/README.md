@@ -33,5 +33,5 @@ Captured from MoonTV 3.1.x with a local demo profile; no real account or persona
 - **Tagline:** Every kind of story. One quiet place.
 - **Short:** MoonTV brings movies, TV and anime together on Windows, Android and Android TV — no account, server, ads or trackers.
 - **Platforms:** Windows 10/11 (x64), Android 7.0+, Android TV / Google TV (universal APK recommended).
-- **Links:** Website https://achmed-prime.github.io/MoonTV/ · Support https://ko-fi.com/moontvapp · Discord https://discord.gg/V95V5hQuVZ
+- **Links:** Website https://achmed-prime.github.io/MoonTV/ · Support https://p.redotpay.com/m/kcXxuorVTp · Discord https://discord.gg/V95V5hQuVZ
 - Link downloads to the official GitHub Releases page or R2 URLs; do not mirror APKs as the primary download.
