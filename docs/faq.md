@@ -52,6 +52,6 @@ MoonTV does not host or store media. Catalog and artwork come from public metada
 
 Open **Settings → System & About → Backup & Restore**. Backups include local profiles, lists, progress, settings and downloads (portable data mode), while tracker/API tokens are redacted from exported backups.
 
-## How do I report a bug or suggest something?
+## How do I get support, send feedback or suggest something?
 
-Use the links in **Settings → Support** (Discord bug-reports / suggestions) or join the MoonTV Discord: <https://discord.gg/V95V5hQuVZ>.
+Use the buttons in **Settings → Support** or the Community Discord card: **Support** (<https://discord.gg/mynpM4vYTC>), **Feedback** (<https://discord.gg/Dp8w946pxg>) and **Suggest an idea** (<https://discord.gg/cNDvaG2Krv>), or join the MoonTV Discord: <https://discord.gg/V95V5hQuVZ>.
