@@ -52,6 +52,10 @@ MoonTV does not host or store media. Catalog and artwork come from public metada
 
 Open **Settings → System & About → Backup & Restore**. Backups include local profiles, lists, progress, settings and downloads (portable data mode), while tracker/API tokens are redacted from exported backups.
 
+## Why do some search results disappear or use a different poster?
+
+Cinemeta sometimes lists obscure titles whose artwork URL is dead (404). MoonTV checks artwork before showing results and drops dead entries instead of showing blank tiles. If you save a free **TMDB API key** in **Settings → Sources**, MoonTV can fetch a real TMDB poster fallback, and also unlocks **Upcoming** release dates plus **Egyptian** and **Turkish** series rows. Keep your key private and stored only on your device.
+
 ## How do I get support, send feedback or suggest something?
 
 Use the buttons in **Settings → Support** or the Community Discord card: **Support** (<https://discord.gg/mynpM4vYTC>), **Feedback** (<https://discord.gg/Dp8w946pxg>) and **Suggest an idea** (<https://discord.gg/cNDvaG2Krv>), or join the MoonTV Discord: <https://discord.gg/V95V5hQuVZ>.
