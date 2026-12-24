@@ -11,4 +11,4 @@ MoonTV, the MoonTV name, logo, app icon, cover artwork, screenshots and document
 
 Third-party names, titles, artwork and trademarks shown in screenshots belong to their respective owners and are used for identification and demonstration only.
 
-For permissions or questions, contact the developer through [Ko-fi](https://ko-fi.com/moontvapp).
+For permissions or questions, contact the developer through [Discord](https://discord.gg/V95V5hQuVZ) or support MoonTV via [RedotPay](https://p.redotpay.com/m/kcXxuorVTp).

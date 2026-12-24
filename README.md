@@ -9,28 +9,30 @@
   Movies, TV and anime for Windows, Android and Android TV.</p>
 
   <p>
-    <img alt="Version 3.1.3" src="https://img.shields.io/badge/version-3.1.3-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="Version 3.1.4" src="https://img.shields.io/badge/version-3.1.4-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20Android%20%C2%B7%20Android%20TV-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="No account required" src="https://img.shields.io/badge/account-not%20required-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Free" src="https://img.shields.io/badge/price-free-f2c66d?style=flat-square&labelColor=111829" />
   </p>
 
   <p>
-    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.3" src="https://img.shields.io/badge/Download-3.1.3-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
+    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.4" src="https://img.shields.io/badge/Download-3.1.4-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
     <a href="https://achmed-prime.github.io/MoonTV/"><img alt="Website" src="https://img.shields.io/badge/Website-MoonTV-111829?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
     <a href="https://discord.gg/V95V5hQuVZ"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join-111829?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
-    <a href="https://ko-fi.com/moontvapp"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support-111829?style=for-the-badge&labelColor=0b0805" /></a>
+    <a href="https://p.redotpay.com/m/kcXxuorVTp"><img alt="RedotPay" src="https://img.shields.io/badge/RedotPay-Support-111829?style=for-the-badge&labelColor=0b0805" /></a>
   </p>
 </div>
 
 > **Public showcase & documentation.** This repository contains the website, screenshots, branding and guides. Application source code is not published here.
 
+**New in 3.1.4:** Support now uses RedotPay instead of Ko-fi, with the uploaded QR code and [p.redotpay.com/m/kcXxuorVTp](https://p.redotpay.com/m/kcXxuorVTp) in Settings → Support. Discord buttons are now **Join Discord**, **Support**, **Feedback** and **Suggest an idea**, and the MoonTV Discord has a refreshed channel layout. Playback/TV fixes include posterless title details, strict Arabic subtitles (never Persian), a sticky TV timeline, TV volume controls and no silent fallback to blank embedded servers.
+
 ## Preview
 
-<img src="assets/screenshots/home.png" alt="MoonTV 3.1.3 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
+<img src="assets/screenshots/home.png" alt="MoonTV 3.1.4 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
 
 <table>
   <tr>
@@ -82,18 +84,18 @@
 - **Small, fast, quiet** — built with Tauri 2 and Rust on your system WebView. HLS playback loads on demand.
 - **No account, no cloud, no server** — no login, no subscription, no MoonTV ads or trackers.
 
-## Download · Version 3.1.3
+## Download · Version 3.1.4
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 (x64) | [MoonTV-3.1.3-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/MoonTV-3.1.3-windows-x64.exe) | Single-file app · uses WebView2 |
-| Android — universal (recommended) | [MoonTV-3.1.3-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/MoonTV-3.1.3-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
-| Android — arm64-v8a | [MoonTV-3.1.3-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/MoonTV-3.1.3-android-arm64-v8a.apk) | Modern 64-bit phones |
-| Android — armeabi-v7a | [MoonTV-3.1.3-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/MoonTV-3.1.3-android-armeabi-v7a.apk) | Older 32-bit devices |
-| Checksums | [SHA256SUMS-3.1.3.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/SHA256SUMS-3.1.3.txt) | SHA-256 for every file |
+| Windows 10/11 (x64) | [MoonTV-3.1.4-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/MoonTV-3.1.4-windows-x64.exe) | Single-file app · uses WebView2 |
+| Android — universal (recommended) | [MoonTV-3.1.4-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/MoonTV-3.1.4-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
+| Android — arm64-v8a | [MoonTV-3.1.4-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/MoonTV-3.1.4-android-arm64-v8a.apk) | Modern 64-bit phones |
+| Android — armeabi-v7a | [MoonTV-3.1.4-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/MoonTV-3.1.4-android-armeabi-v7a.apk) | Older 32-bit devices |
+| Checksums | [SHA256SUMS-3.1.4.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/SHA256SUMS-3.1.4.txt) | SHA-256 for every file |
 
 - **Windows:** run the EXE. SmartScreen may warn because the EXE is not Authenticode-signed — choose **More info → Run anyway** for official downloads. Requires Windows 10/11 with WebView2.
-- **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3001003`), so updates install in place and keep profiles, My List, downloads and settings.
+- **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3001004`), so updates install in place and keep profiles, My List, downloads and settings.
 - **Verify or mirror:** the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json) lists the current version and checksums; full notes are in [Releases](docs/releases.md).
 
 ## Documentation
@@ -109,9 +111,10 @@
 
 ## Support
 
-- **Ko-fi:** [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp)
+- **RedotPay:** [p.redotpay.com/m/kcXxuorVTp](https://p.redotpay.com/m/kcXxuorVTp) — also available as a QR code in Settings → Support.
 - **Discord:** [discord.gg/V95V5hQuVZ](https://discord.gg/V95V5hQuVZ)
-- **Report a bug:** [discord.gg/mynpM4vYTC](https://discord.gg/mynpM4vYTC)
+- **Support:** [discord.gg/mynpM4vYTC](https://discord.gg/mynpM4vYTC)
+- **Feedback:** [discord.gg/Dp8w946pxg](https://discord.gg/Dp8w946pxg)
 - **Suggest an idea:** [discord.gg/cNDvaG2Krv](https://discord.gg/cNDvaG2Krv)
 
 ## Disclaimer
