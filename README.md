@@ -23,7 +23,8 @@
 
 ## MoonTV 3.0 — Moonrise
 
-- **3.0.1 TV follow-up patch** — from real-device reports on a MiTV (Google TV / Android TV 11): the TV keyboard stays open, repeated Left/Right seeks keep seeking after the controller hides, the first Up/Down press only reveals the controller, OK while controls are hidden pauses/resumes, subtitle settings keep focus after changes, and TV sliders step again.
+- **3.1.0 release** - upcoming series episodes show their **AIRS MON DD** release date and stay locked like anime (no more opening a source 404), and the player seek bar can be focused with the TV remote and moved with Left/Right for easy scrubbing.
+- **3.0.1 TV follow-up patch** - from real-device reports on a MiTV (Google TV / Android TV 11): the TV keyboard stays open, repeated Left/Right seeks keep seeking after the controller hides, the first Up/Down press only reveals the controller, OK while controls are hidden pauses/resumes, subtitle settings keep focus after changes, and TV sliders step again.
 - **A quieter design system**: Moonrise default palette (midnight indigo + moon gold), Sora / Manrope / JetBrains Mono and one set of surfaces, controls and focus states.
 - **Your hero, kept**: the artwork-led spotlight with title logo, metadata, synopsis, Play / My List, arrows and progress line.
 - **Focused on video**: Movies, TV and Anime only. Music and Manga were removed in 3.0.
