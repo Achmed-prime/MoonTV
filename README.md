@@ -1,68 +1,118 @@
-<p align="center">
-  <img src="assets/branding/icon.png" alt="MoonTV icon" width="96" />
-</p>
+<div align="center">
+  <a href="https://achmed-prime.github.io/MoonTV/">
+    <img src="assets/branding/social-preview.jpg" alt="MoonTV — Every kind of story. One quiet place." width="860" />
+  </a>
 
-<h1 align="center">MoonTV</h1>
+  <h1>MoonTV</h1>
 
-<p align="center">
-  <strong>Every kind of story. One quiet place.</strong><br/>
-  Movies, TV and anime for Windows, Android and Android TV — no MoonTV account, no PC server.
-</p>
+  <p><strong>Every kind of story. One quiet place.</strong><br/>
+  Movies, TV and anime for Windows, Android and Android TV.</p>
 
-<p align="center">
-  <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><strong>Download MoonTV 3.0</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://achmed-prime.github.io/MoonTV/">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://discord.gg/V95V5hQuVZ">Discord</a>
-  &nbsp;·&nbsp;
-  <a href="https://ko-fi.com/moontvapp">Ko-fi</a>
-</p>
+  <p>
+    <img alt="Version 3.1.3" src="https://img.shields.io/badge/version-3.1.3-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20Android%20%C2%B7%20Android%20TV-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="No account required" src="https://img.shields.io/badge/account-not%20required-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="Free" src="https://img.shields.io/badge/price-free-f2c66d?style=flat-square&labelColor=111829" />
+  </p>
 
-> Public showcase and documentation only — this repository contains the website, screenshots, branding and guides. Application source code is not published here.
+  <p>
+    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.3" src="https://img.shields.io/badge/Download-3.1.3-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
+    &nbsp;
+    <a href="https://achmed-prime.github.io/MoonTV/"><img alt="Website" src="https://img.shields.io/badge/Website-MoonTV-111829?style=for-the-badge&labelColor=0b0805" /></a>
+    &nbsp;
+    <a href="https://discord.gg/V95V5hQuVZ"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join-111829?style=for-the-badge&labelColor=0b0805" /></a>
+    &nbsp;
+    <a href="https://ko-fi.com/moontvapp"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support-111829?style=for-the-badge&labelColor=0b0805" /></a>
+  </p>
+</div>
 
-## MoonTV 3.0 — Moonrise
+> **Public showcase & documentation.** This repository contains the website, screenshots, branding and guides. Application source code is not published here.
 
-- **3.1.3 cleanup** - **Open Cinema removed** from Movies and search; only real catalog rows remain (no Tears of Steel, Sintel or Big Buck Bunny filler).
-- **3.1.2 brand update** - the app icon, Android TV banner, README cover, website icon and social preview now use the original gold crescent-and-play mark from `android-tv/tv_banner.png`.
-- **3.1.1 patch** - TV seeking no longer locks the controller after repeated forward presses, **Skip Intro / Skip Outro** and **Play Next Episode** receive focus automatically when they appear, and voice search now uses Android's native speech recognizer.
-- **3.1.0 release** - upcoming series episodes show their **AIRS MON DD** release date and stay locked like anime (no more opening a source 404), and the player seek bar can be focused with the TV remote and moved with Left/Right for easy scrubbing.
-- **3.0.1 TV follow-up patch** - from real-device reports on a MiTV (Google TV / Android TV 11): the TV keyboard stays open, repeated Left/Right seeks keep seeking after the controller hides, the first Up/Down press only reveals the controller, OK while controls are hidden pauses/resumes, subtitle settings keep focus after changes, and TV sliders step again.
-- **A quieter design system**: Moonrise default palette (midnight indigo + moon gold), Sora / Manrope / JetBrains Mono and one set of surfaces, controls and focus states.
-- **Your hero, kept**: the artwork-led spotlight with title logo, metadata, synopsis, Play / My List, arrows and progress line.
-- **Focused on video**: Movies, TV and Anime only. Music and Manga were removed in 3.0.
-- **Calmer home**: six genre pills with More, no "For You" or "Because you watched…" rows.
-- **Five phone tabs**: Search, Movies, TV, Anime, Profile.
-- **TV remote fixes kept**: OK opens the focused card, top bar only at the top, Up moves row-by-row then reveals the nav, five-card TV rows, native D-pad forwarding, hold-to-seek and the TV keyboard bridge.
-- **Lighter startup**: HLS playback support loads on demand; the app shell paints first.
-- **28 themes**: Moonrise plus the 27 existing dark and light palettes.
+## Preview
 
-## Download
+<img src="assets/screenshots/home.png" alt="MoonTV 3.1.3 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
 
-| Platform | File |
-|---|---|
-| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) |
-| Android universal (phone + TV) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) |
-| Android arm64-v8a | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) |
-| Android armeabi-v7a | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/details.png" alt="MoonTV title details with synopsis, seasons, episodes and cast" /><br/>
+      <sub><b>Title details</b> · synopsis, seasons, episodes and cast</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/search.png" alt="MoonTV search across movies, TV and anime" /><br/>
+      <sub><b>Search</b> · movies, TV and anime in one place</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/themes.png" alt="MoonTV themes settings with 28 dark and light palettes" /><br/>
+      <sub><b>28 themes</b> · Moonrise plus handcrafted dark and light palettes</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/profile.png" alt="MoonTV profile with watch stats, trackers, Wi-Fi Sync and Couch Remote" /><br/>
+      <sub><b>Profile</b> · watch stats, trackers, Wi-Fi Sync and Couch Remote</sub>
+    </td>
+  </tr>
+</table>
 
-All Android APKs share the MoonTV production key and update in place. Full notes and checksums: [docs/releases.md](docs/releases.md).
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/phone-home.png" alt="MoonTV on Android — home screen" width="230" /><br/>
+      <sub><b>Phone home</b> · five tabs, artwork hero</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/phone-details.png" alt="MoonTV on Android — title details" width="230" /><br/>
+      <sub><b>Phone details</b> · sticky Play bar</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/phone-profile.png" alt="MoonTV on Android — profile" width="230" /><br/>
+      <sub><b>Phone profile</b> · stats, watch party and downloads</sub>
+    </td>
+  </tr>
+</table>
+
+## Why MoonTV
+
+- **Focused on what you watch** — Movies, TV and Anime only. A clean catalog, a calm artwork-led hero, curated rows and zero filler. No ads, no sponsored placements, no algorithmic shelves.
+- **Made for the couch** — native TV remote support with clear focus rings, a focusable seek bar, Left/Right scrubbing, auto-focus on **Skip Intro / Skip Outro / Play Next Episode**, five-card TV rows and native Android voice search.
+- **Upcoming episodes, clearly marked** — future series episodes show **AIRS MON DD** and stay locked until release day.
+- **Everything stays yours** — profiles, My List, watch history, offline downloads and settings live on your device. Optional AniList, MyAnimeList and Trakt sync; Wi-Fi Sync and Couch Remote work directly on your home network.
+- **28 handcrafted themes** — Moonrise default plus dark and light palettes. Pick manually, follow sunrise and sunset, or let MoonTV choose.
+- **Small, fast, quiet** — built with Tauri 2 and Rust on your system WebView. HLS playback loads on demand.
+- **No account, no cloud, no server** — no login, no subscription, no MoonTV ads or trackers.
+
+## Download · Version 3.1.3
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV-3.1.3-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/MoonTV-3.1.3-windows-x64.exe) | Single-file app · uses WebView2 |
+| Android — universal (recommended) | [MoonTV-3.1.3-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/MoonTV-3.1.3-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
+| Android — arm64-v8a | [MoonTV-3.1.3-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/MoonTV-3.1.3-android-arm64-v8a.apk) | Modern 64-bit phones |
+| Android — armeabi-v7a | [MoonTV-3.1.3-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/MoonTV-3.1.3-android-armeabi-v7a.apk) | Older 32-bit devices |
+| Checksums | [SHA256SUMS-3.1.3.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.3/SHA256SUMS-3.1.3.txt) | SHA-256 for every file |
+
+- **Windows:** run the EXE. SmartScreen may warn because the EXE is not Authenticode-signed — choose **More info → Run anyway** for official downloads. Requires Windows 10/11 with WebView2.
+- **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3001003`), so updates install in place and keep profiles, My List, downloads and settings.
+- **Verify or mirror:** the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json) lists the current version and checksums; full notes are in [Releases](docs/releases.md).
 
 ## Documentation
 
-- [User guide](docs/user-guide.md)
-- [FAQ](docs/faq.md)
-- [Releases](docs/releases.md)
-- [Changelog](docs/changelog.md)
-- [Privacy](docs/privacy.md)
-- [Security](docs/security.md)
+| Guide | What it covers |
+|---|---|
+| [User guide](docs/user-guide.md) | Getting started, playback, downloads, TV setup and shortcuts |
+| [FAQ](docs/faq.md) | Accounts, privacy, updates, platforms and content sources |
+| [Releases](docs/releases.md) | Current release, downloads and install notes |
+| [Changelog](docs/changelog.md) | Version history |
+| [Privacy](docs/privacy.md) | What stays on your device and what leaves it |
+| [Security](docs/security.md) | Signing, update verification and reporting |
 
 ## Support
 
-- Ko-fi: [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp)
-- Discord: [discord.gg/V95V5hQuVZ](https://discord.gg/V95V5hQuVZ)
-- Report a bug: [discord.gg/mynpM4vYTC](https://discord.gg/mynpM4vYTC)
-- Suggest an idea: [discord.gg/cNDvaG2Krv](https://discord.gg/cNDvaG2Krv)
+- **Ko-fi:** [ko-fi.com/moontvapp](https://ko-fi.com/moontvapp)
+- **Discord:** [discord.gg/V95V5hQuVZ](https://discord.gg/V95V5hQuVZ)
+- **Report a bug:** [discord.gg/mynpM4vYTC](https://discord.gg/mynpM4vYTC)
+- **Suggest an idea:** [discord.gg/cNDvaG2Krv](https://discord.gg/cNDvaG2Krv)
 
 ## Disclaimer
 
