@@ -9,14 +9,14 @@
   Movies, TV and anime for Windows, Android and Android TV.</p>
 
   <p>
-    <img alt="Version 3.1.4" src="https://img.shields.io/badge/version-3.1.4-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="Version 3.1.5" src="https://img.shields.io/badge/version-3.1.5-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20Android%20%C2%B7%20Android%20TV-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="No account required" src="https://img.shields.io/badge/account-not%20required-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Free" src="https://img.shields.io/badge/price-free-f2c66d?style=flat-square&labelColor=111829" />
   </p>
 
   <p>
-    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.4" src="https://img.shields.io/badge/Download-3.1.4-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
+    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.5" src="https://img.shields.io/badge/Download-3.1.5-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
     <a href="https://achmed-prime.github.io/MoonTV/"><img alt="Website" src="https://img.shields.io/badge/Website-MoonTV-111829?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
@@ -28,11 +28,11 @@
 
 > **Public showcase & documentation.** This repository contains the website, screenshots, branding and guides. Application source code is not published here.
 
-**New in 3.1.4:** Support now uses RedotPay instead of Ko-fi, with the uploaded QR code and [p.redotpay.com/m/kcXxuorVTp](https://p.redotpay.com/m/kcXxuorVTp) in Settings → Support. Discord buttons are now **Join Discord**, **Support**, **Feedback** and **Suggest an idea**, and the MoonTV Discord has a refreshed channel layout. Playback/TV fixes include posterless title details, strict Arabic subtitles (never Persian), a sticky TV timeline, TV volume controls and no silent fallback to blank embedded servers.
+**New in 3.1.5:** Search no longer shows blank poster cards — dead Cinemeta/Metahub artwork is dropped, or replaced with a real TMDB poster when a free **TMDB API key** is saved in **Settings → Sources**. The same key unlocks **Upcoming** rows with release dates and **Egyptian** / **Turkish** series rows. The search field/selection contrast is fixed too. Includes 3.1.4's RedotPay support ([p.redotpay.com/m/kcXxuorVTp](https://p.redotpay.com/m/kcXxuorVTp)), Discord buttons (Join Discord · Support · Feedback · Suggest an idea), refreshed Discord layout, posterless title details, strict Arabic subtitles (never Persian), sticky TV timeline, TV volume controls and no silent fallback to blank embedded servers.
 
 ## Preview
 
-<img src="assets/screenshots/home.png" alt="MoonTV 3.1.4 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
+<img src="assets/screenshots/home.png" alt="MoonTV 3.1.5 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
 
 <table>
   <tr>
@@ -84,15 +84,15 @@
 - **Small, fast, quiet** — built with Tauri 2 and Rust on your system WebView. HLS playback loads on demand.
 - **No account, no cloud, no server** — no login, no subscription, no MoonTV ads or trackers.
 
-## Download · Version 3.1.4
+## Download · Version 3.1.5
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 (x64) | [MoonTV-3.1.4-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/MoonTV-3.1.4-windows-x64.exe) | Single-file app · uses WebView2 |
-| Android — universal (recommended) | [MoonTV-3.1.4-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/MoonTV-3.1.4-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
-| Android — arm64-v8a | [MoonTV-3.1.4-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/MoonTV-3.1.4-android-arm64-v8a.apk) | Modern 64-bit phones |
-| Android — armeabi-v7a | [MoonTV-3.1.4-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/MoonTV-3.1.4-android-armeabi-v7a.apk) | Older 32-bit devices |
-| Checksums | [SHA256SUMS-3.1.4.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.4/SHA256SUMS-3.1.4.txt) | SHA-256 for every file |
+| Windows 10/11 (x64) | [MoonTV-3.1.5-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.5/MoonTV-3.1.5-windows-x64.exe) | Single-file app · uses WebView2 |
+| Android — universal (recommended) | [MoonTV-3.1.5-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.5/MoonTV-3.1.5-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
+| Android — arm64-v8a | [MoonTV-3.1.5-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.5/MoonTV-3.1.5-android-arm64-v8a.apk) | Modern 64-bit phones |
+| Android — armeabi-v7a | [MoonTV-3.1.5-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.5/MoonTV-3.1.5-android-armeabi-v7a.apk) | Older 32-bit devices |
+| Checksums | [SHA256SUMS-3.1.5.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.5/SHA256SUMS-3.1.5.txt) | SHA-256 for every file |
 
 - **Windows:** run the EXE. SmartScreen may warn because the EXE is not Authenticode-signed — choose **More info → Run anyway** for official downloads. Requires Windows 10/11 with WebView2.
 - **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3001004`), so updates install in place and keep profiles, My List, downloads and settings.
