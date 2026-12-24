@@ -1,5 +1,13 @@
 # MoonTV Changelog
 
+## 3.1.5 - Clean artwork, TMDB rows & search fix
+
+- **No more blank poster cards in search:** dead Cinemeta/Metahub artwork (such as the posterless Dexter entries) is checked server-side and removed, or replaced with a real TMDB poster when a TMDB API key is saved.
+- **TMDB API key in Settings → Sources:** paste a free TMDB v3 API key locally to enable **UPCOMING** rows with release dates (e.g. `JAN 15, 2027`) and **EGYPTIAN SERIES** / **TURKISH SERIES** rows on Home and the Movies/TV feeds. The key is stored only on the device.
+- **Search field contrast fixed:** the search input stays transparent/dark and uses a theme-colored selection highlight, so selecting “dexter” no longer turns white-on-white.
+- Includes all 3.1.4 updates: RedotPay support, Discord buttons (Join Discord · Support · Feedback · Suggest an idea), refreshed Discord layout, posterless title details, strict Arabic subtitles (never Persian), TV timeline focus/volume fixes, and no silent fallback to blank embedded servers.
+- Version **3.1.5** (Android versionCode 3001005). Older releases, tags and Discord #releases posts stay available alongside 3.1.5.
+
 ## 3.1.4 - RedotPay support + refreshed Discord
 
 - **Support now uses RedotPay instead of Ko-fi** (PayPal-backed Ko-fi is unavailable in Tunisia). The Support pane shows the uploaded RedotPay QR code, **Open RedotPay**, and **Copy link** for <https://p.redotpay.com/m/kcXxuorVTp>.
