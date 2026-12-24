@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/branding/icon.svg" alt="MoonTV icon" width="96" />
+  <img src="assets/branding/icon.png" alt="MoonTV icon" width="96" />
 </p>
 
 <h1 align="center">MoonTV</h1>
@@ -23,6 +23,7 @@
 
 ## MoonTV 3.0 — Moonrise
 
+- **3.1.2 brand update** - the app icon, Android TV banner, README cover, website icon and social preview now use the original gold crescent-and-play mark from `android-tv/tv_banner.png`.
 - **3.1.1 patch** - TV seeking no longer locks the controller after repeated forward presses, **Skip Intro / Skip Outro** and **Play Next Episode** receive focus automatically when they appear, and voice search now uses Android's native speech recognizer.
 - **3.1.0 release** - upcoming series episodes show their **AIRS MON DD** release date and stay locked like anime (no more opening a source 404), and the player seek bar can be focused with the TV remote and moved with Left/Right for easy scrubbing.
 - **3.0.1 TV follow-up patch** - from real-device reports on a MiTV (Google TV / Android TV 11): the TV keyboard stays open, repeated Left/Right seeks keep seeking after the controller hides, the first Up/Down press only reveals the controller, OK while controls are hidden pauses/resumes, subtitle settings keep focus after changes, and TV sliders step again.
