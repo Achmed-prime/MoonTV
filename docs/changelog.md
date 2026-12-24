@@ -1,5 +1,12 @@
 # MoonTV Changelog
 
+## 3.1.6 - No image reload + MyCima Arabic source
+
+- Movies, TV, Anime and Home keep their rendered feed DOM and scroll position per tab, so switching tabs reuses loaded poster `<img>` nodes instead of repainting/reloading them.
+- Added **MyCima Arabic Direct** resolver: searches MyCima by title, picks the matching season/episode page (live-tested on حالة خاصة), follows the `secure_stream` redirect and returns the direct MP4 source.
+- TMDB Egyptian/Turkish rows use localized Arabic/Turkish titles so Arabic source search matching works.
+- Includes all 3.1.5 and 3.1.4 fixes. Version **3.1.6** (Android versionCode 3001006). Older releases stay available.
+
 ## 3.1.5 - Clean artwork, TMDB rows & search fix
 
 - **No more blank poster cards in search:** dead Cinemeta/Metahub artwork (such as the posterless Dexter entries) is checked server-side and removed, or replaced with a real TMDB poster when a TMDB API key is saved.
