@@ -1,15 +1,14 @@
 # Releases
 
-## MoonTV 3.1.4 - RedotPay support (current)
+## MoonTV 3.1.5 - Clean artwork, TMDB rows & search fix (current)
 
-**Every kind of story. One quiet place.** Support update:
+**Every kind of story. One quiet place.** Artwork and catalog update:
 
-- **RedotPay support replaces Ko-fi** (PayPal-backed Ko-fi is unavailable in Tunisia). The Support pane keeps the Discord and community rows and adds the uploaded RedotPay QR code, **Open RedotPay**, and **Copy link** for <https://p.redotpay.com/m/kcXxuorVTp>.
-- **Discord buttons:** Settings → Support and the Community Discord card now offer **Join Discord**, **Support**, **Feedback** and **Suggest an idea** (Discord bug reports renamed to Support, and the feedback forum added to the app).
-- **MoonTV Discord refreshed:** Splash Screen (#welcome, #rules), Information & Chats (#announcements, #releases, #feedback, #suggestions, #general, #support, #anime-talk, #off-topic) and VC (General, Radio).
-- **Playback & TV fixes:** posterless titles open details instead of “Title not found”; Arabic subtitles never fall back to Persian/Farsi; the TV timeline keeps focus after seeking; TV volume adjusts with the remote; auto-fallback skips embedded servers instead of switching silently to a blank one.
-- Includes the 3.1.3 Open Cinema removal, original `android-tv/tv_banner.png` branding, 3.1.1 TV seek and voice-search fixes, 3.1.0 upcoming episode dates and seek bar, 3.0.1 TV fixes and MoonTV 3.0 Moonrise.
-- Android versionCode `3001004` / versionName `3.1.4`. Older releases, tags, assets and Discord #releases posts stay available alongside 3.1.4.
+- **Blank poster cards removed from search:** dead Cinemeta/Metahub artwork (like the posterless Dexter results) is verified server-side and dropped, or replaced with a real TMDB poster when a TMDB API key is saved.
+- **Settings → Sources → TMDB API key (optional):** paste a free TMDB v3 API key locally to unlock **UPCOMING** rows with release dates (e.g. `JAN 15, 2027`) and **EGYPTIAN SERIES** / **TURKISH SERIES** rows on Home and the Movies/TV feeds. The key stays on your device.
+- **Search field contrast fixed:** selecting text like “dexter” no longer turns the search box white-on-white; the input stays dark/transparent with a theme-colored selection highlight.
+- Includes all 3.1.4 updates: RedotPay support (uploaded QR + `https://p.redotpay.com/m/kcXxuorVTp`), Discord buttons **Join Discord · Support · Feedback · Suggest an idea**, refreshed MoonTV Discord layout, posterless title details, strict Arabic subtitles (never Persian), TV timeline focus and volume controls, and no silent fallback to blank embedded servers.
+- Android versionCode `3001005` / versionName `3.1.5`. Older releases, tags, assets and Discord #releases posts stay available alongside 3.1.5.
 
 ### Downloads
 
@@ -22,13 +21,15 @@
 
 GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
 
-Checksums are listed in the release's `SHA256SUMS-3.1.4.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json). All APKs use the same production signing key, so updates install in place and keep profiles, My List, downloads and settings.
+Checksums are listed in the release's `SHA256SUMS-3.1.5.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json). All APKs use the same production signing key, so updates install in place and keep profiles, My List, downloads and settings.
 
 ### Highlights
 
+- Dead posters removed from search; optional TMDB poster fallback.
+- Upcoming release dates + Egyptian and Turkish series rows when a TMDB API key is saved in Settings → Sources.
+- Search box/selection stays dark and readable.
 - RedotPay support QR and exact decoded link in Settings → Support.
 - Join Discord, Support, Feedback and Suggest an idea buttons in Settings → Support and the Community Discord card.
-- Fixed posterless title details, Arabic/Persian subtitle mix-ups, TV timeline focus and volume controls, and silent fallback to blank embedded servers.
 - Moonrise design language, Sora / Manrope / JetBrains Mono typography and 28 themes.
 - Movies, TV and Anime only: Music, Manga and Open Cinema filler removed.
 - Phone bottom bar reduced to five tabs: Search, Movies, TV, Anime, Profile.
@@ -41,6 +42,13 @@ Checksums are listed in the release's `SHA256SUMS-3.1.4.txt` and in the live [ve
 - **Windows:** run the EXE. SmartScreen may warn because the EXE is not Authenticode-signed; choose **More info → Run anyway** if you downloaded it from this page or the official GitHub release. No separate WebView2 runtime download is needed on Windows 10/11.
 - **Android:** open the APK and allow install from your browser/file manager. Update over the existing MoonTV install to keep your data. The universal APK is recommended on TV and when unsure.
 - **Requirements:** Windows 10/11 with WebView2; Android 7.0+.
+
+## MoonTV 3.1.4 - RedotPay support + Discord refresh (previous)
+
+- Replaced Ko-fi with RedotPay using the uploaded QR code, **Open RedotPay** and **Copy link** for <https://p.redotpay.com/m/kcXxuorVTp>.
+- Discord buttons became **Join Discord**, **Support**, **Feedback** and **Suggest an idea**; MoonTV Discord refreshed with Splash Screen, Information & Chats and VC categories.
+- Fixed posterless title details, Arabic/Persian subtitle mix-ups, TV timeline focus and volume controls, and silent fallback to blank embedded servers.
+- Android versionCode `3001004` / versionName `3.1.4`.
 
 ## Release history
 
