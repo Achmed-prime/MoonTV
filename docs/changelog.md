@@ -1,10 +1,19 @@
 # MoonTV Changelog
 
+## 3.1.4 - RedotPay support + refreshed Discord
+
+- **Support now uses RedotPay instead of Ko-fi** (PayPal-backed Ko-fi is unavailable in Tunisia). The Support pane shows the uploaded RedotPay QR code, **Open RedotPay**, and **Copy link** for <https://p.redotpay.com/m/kcXxuorVTp>.
+- **Discord buttons:** Settings → Support and the Community Discord card now show **Join Discord**, **Support**, **Feedback** and **Suggest an idea**. Discord bug reports were renamed to Support, and the feedback forum was added to the app.
+- **MoonTV Discord refreshed:** Splash Screen (#welcome, #rules), Information & Chats (#announcements, #releases, #feedback, #suggestions, #general, #support, #anime-talk, #off-topic) and VC (General, Radio).
+- **Playback & TV fixes:** posterless Cinemeta titles open details instead of “Title not found”; Arabic subtitles never fall back to Persian/Farsi; the TV timeline keeps focus after seeking; TV volume adjusts with the remote when the volume control is focused; auto-fallback only switches between direct sources and never silently lands on a blank embedded server.
+- Includes 3.1.3 Open Cinema removal, 3.1.2 original brand restoration, 3.1.1 TV seek lock / CTA focus / native voice search, 3.1.0 upcoming episode dates and movable seek bar, 3.0.1 TV fixes and MoonTV 3.0 Moonrise.
+- Version **3.1.4** (Android versionCode 3001004). Older releases, tags and Discord #releases posts stay available alongside 3.1.4.
+
 ## 3.1.3 - Open Cinema removed
 
 - **Open Cinema removed** from Movies, search, details and stream resolution: no Tears of Steel, Sintel or Big Buck Bunny filler rows or `OPEN` source labels. Movies uses only real catalog rows.
 - Includes the 3.1.2 original `android-tv/tv_banner.png` brand (icon, Android TV banner, README, website, social preview), 3.1.1 TV seek lock / CTA focus / native voice search, 3.1.0 upcoming episode dates and movable seek bar, 3.0.1 TV fixes and MoonTV 3.0 Moonrise.
-- Version **3.1.3** (Android versionCode 3001003). Only the current release is kept on GitHub and Discord #releases.
+- Version **3.1.3** (Android versionCode 3001003).
 
 ## 3.1.2 - Original MoonTV brand restored
 
