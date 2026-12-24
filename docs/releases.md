@@ -1,8 +1,12 @@
 # Releases
 
-## MoonTV 3.1.1 - Moonrise (current)
+## MoonTV 3.1.2 - Moonrise (current)
 
-**Every kind of story. One quiet place.** TV remote patch: repeated forward/back seeking no longer traps the controller, **Skip Intro / Skip Outro** and **Play Next Episode** take focus as soon as they appear, and voice search now uses Android's native speech recognizer with microphone-permission handling and a system voice-input fallback. Includes all 3.1.0 upcoming episode **AIRS** dates/locks, the movable TV seek bar, the 3.0.1 TV fixes and all 3.0.0 Moonrise changes. Android versionCode `3001001`. Previous releases 3.1.0, 3.0.1 and 3.0.0 remain available on GitHub.
+**Every kind of story. One quiet place.** Brand update: the app icon, Android TV banner, README cover, website icon and social preview now use the original gold crescent-and-play mark from `android-tv/tv_banner.png`. Includes all 3.1.1 TV remote fixes (seek lock-up, auto-focus for Skip Intro / Skip Outro / Play Next Episode, native voice search), all 3.1.0 upcoming episode AIRS dates/locks and the movable TV seek bar, the 3.0.1 fixes and all 3.0.0 Moonrise changes. Android versionCode `3001002`. Previous releases 3.1.1, 3.1.0, 3.0.1 and 3.0.0 remain available on GitHub.
+
+## MoonTV 3.1.1 - TV seek lock, CTA focus & native voice search
+
+Repeated forward/back seeking no longer traps the TV controller, **Skip Intro / Skip Outro** and **Play Next Episode** take focus as soon as they appear, and voice search uses Android's native speech recognizer with permission handling and a system voice-input fallback. Android versionCode `3001001`.
 
 ## MoonTV 3.1.0 - Upcoming episode dates & TV timeline scrubbing
 

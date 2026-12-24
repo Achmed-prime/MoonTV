@@ -1,5 +1,12 @@
 # MoonTV Changelog
 
+## 3.1.2 - Original MoonTV brand restored
+
+- **App icon + Android TV banner:** the launcher icons on Windows, Android, Android TV and iOS now use the gold crescent, play triangle and sparkle from `android-tv/tv_banner.png` on its warm-black background; the Android TV banner is that exact original artwork.
+- **GitHub / website branding:** README cover, site icon/favicon, logo lockup and social preview now use the same mark and banner.
+- Includes all 3.1.1 TV seek lock, CTA auto-focus and native voice-search fixes, plus 3.1.0 dates/seek bar, 3.0.1 fixes and MoonTV 3.0 Moonrise.
+- Version **3.1.2** (Android versionCode 3001002). Earlier 3.1.1, 3.1.0, 3.0.1 and 3.0.0 releases stay available.
+
 ## 3.1.1 - TV seek lock, CTA focus & native voice search
 
 - **Repeated forward/back seek no longer locks the TV controller:** synthetic TV seek keys stay with the player and never walk focus onto the seek bar or hidden buttons; leaving seek stops held seek acceleration and hidden controls always wake again.
