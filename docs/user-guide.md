@@ -80,6 +80,7 @@ Open **Settings → Themes**:
 - **AniList / MyAnimeList / Trakt.tv:** tracker connections.
 - **Wi-Fi Sync / Couch Remote:** local device pairing.
 - **System & About / Support:** updates, backups, restore, diagnostics, Discord links and RedotPay support.
+- **Sources → TMDB API key (optional):** paste a free TMDB v3 API key (stored only on this device) to enable real poster fallback for missing artwork, Upcoming rows with release dates, and Egyptian/Turkish series rows.
 
 ## Updates
 
