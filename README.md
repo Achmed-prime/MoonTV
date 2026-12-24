@@ -23,6 +23,7 @@
 
 ## MoonTV 3.0 — Moonrise
 
+- **3.1.3 cleanup** - **Open Cinema removed** from Movies and search; only real catalog rows remain (no Tears of Steel, Sintel or Big Buck Bunny filler).
 - **3.1.2 brand update** - the app icon, Android TV banner, README cover, website icon and social preview now use the original gold crescent-and-play mark from `android-tv/tv_banner.png`.
 - **3.1.1 patch** - TV seeking no longer locks the controller after repeated forward presses, **Skip Intro / Skip Outro** and **Play Next Episode** receive focus automatically when they appear, and voice search now uses Android's native speech recognizer.
 - **3.1.0 release** - upcoming series episodes show their **AIRS MON DD** release date and stay locked like anime (no more opening a source 404), and the player seek bar can be focused with the TV remote and moved with Left/Right for easy scrubbing.
