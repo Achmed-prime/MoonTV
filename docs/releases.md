@@ -1,8 +1,28 @@
 # Releases
 
-## MoonTV 3.1.7 - Egyptian/Turkish source fix + Subtitles scroll fix (current)
+## MoonTV 3.1.8 - New premieres on TV (TMDB episodes & rows) + Clear Watch History (current)
 
-- **Egyptian and Turkish playback fixed:** MyCima Arabic Direct now outranks western backup servers for Arabic/Turkish titles (priority 128), is validated with a `Range: bytes=0-0` request before listing and retries once from a fresh page fetch, so playback no longer starts on a dead 404 embed.
+- **New premieres unlock on release day:** with a valid TMDB API key in Settings -> Sources, TV details read TMDB season episodes and air dates, so the new **Harry Potter** series shows its two December 25 episodes (`The Boy Who Lived`, `The Sorting Hat`) as available while later episodes stay locked as `AIRS ...` (same rule as TvMoTo). Without a key, Cinemeta episodes now unlock at their air time instead of staying locked for the whole UTC date.
+- **Real Recently Released / Trending Today rows:** TV and Movies use TMDB `discover` (newest first-air dates up to today) and `/trending/day` when a valid TMDB key is saved, so brand-new shows appear at the top of RECENTLY RELEASED on release day. Cinemeta rows remain the fallback without a key.
+- **Clear Watch History:** new Settings -> System & About button (tap twice to confirm) removes Continue Watching, watched history, watched/skipped episode marks and the watch-day streak on that device while keeping My List, bookmarks, downloads, recent searches, profile and settings.
+- Includes all 3.1.7 fixes (Egyptian/Turkish MyCima direct source, Wikidata Arabic titles without a TMDB key, no-source notice, Subtitles settings dropdown/scroll fix). Android versionCode `3001008` / versionName `3.1.8`. Older releases stay available alongside 3.1.8.
+
+### Downloads
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) | Older devices |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
+
+Checksums are listed in the release's `SHA256SUMS-3.1.8.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+
+## MoonTV 3.1.7 - Egyptian/Turkish source fix + Subtitles scroll fix (previous)
+
+- **Egyptian and Turkish playback fixed:** MyCima Arabic Direct outranks western backup servers for Arabic/Turkish titles (priority 128), is validated with a `Range: bytes=0-0` request before listing and retries once from a fresh page fetch, so playback no longer starts on a dead 404 embed.
 - **Arabic titles even without a TMDB key:** English-titled Arabic/Turkish cards are recognised from Cinemeta language/country metadata, and MyCima resolution also searches the Arabic title looked up on Wikidata from the IMDb id (`Special Case` -> `حالة خاصة`, `Golden Boy` / Yalı Çapkını -> `الطائر الرفراف`). A saved TMDB key adds TMDB alternative titles too.
 - **Clear source notice:** when no direct Arabic/Turkish source is found, the player, embed hint and Source drawer say so instead of silently leaving a 404 backup.
 - **Subtitles settings no longer scroll by themselves:** the subtitle dropdown owns remote/keyboard navigation, keeps focus, ignores background D-pad movement while open, throttles held repeats, debounces focus reveal, and Back closes the open dropdown first. Phone Settings keeps its scroll position while changing subtitle options; weight and translation-engine buttons update in place.
