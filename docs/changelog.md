@@ -5,6 +5,8 @@
 - **TMDB TV episodes and air dates:** when a TMDB API key is saved in Settings -> Sources, TV details overlay TMDB season episodes (names, overviews, stills, runtime, `air_date`). An episode dated today is unlocked immediately (TvMoTo's rule), so the new **Harry Potter** series (tt13918446) shows its two December 25 episodes (`The Boy Who Lived`, `The Sorting Hat`) as available while the January episodes stay locked as `AIRS ...`. Without a key the Cinemeta episode list stays, now with a time-aware air-time lock instead of a whole-date UTC check.
 - **Real Recently Released / Trending Today rows:** TV and Movies feeds use TMDB `discover` (`first_air_date.desc` / `primary_release_date.desc`, up to today, `vote_count.gte=50`, anime excluded) and `/trending/day` when a valid TMDB key is saved, with load-more pagination; Cinemeta rows remain the fallback without a key and for genre filters.
 - **Clear Watch History:** new Settings -> System & About button (tap twice to confirm) clears Continue Watching, watched history, watched/skipped episode marks and the watch-day streak on the active profile while keeping My List, bookmarks, downloads, recent searches, profile and settings.
+- **Recent searches removable:** every Recent chip on Search has an `x` remove button, plus a `Clear all` button next to the RECENT heading.
+- **Android external links fixed:** Discord buttons (Join / Support / Feedback / Suggest an idea), RedotPay and tracker links now open through a native Android `Intent.ACTION_VIEW` bridge instead of the `am start` shell command that fails inside the app sandbox.
 - Includes all 3.1.7 fixes. Version **3.1.8** (Android versionCode 3001008). Older releases stay available.
 
 ## 3.1.7 - Egyptian/Turkish source fix + Subtitles scroll fix
