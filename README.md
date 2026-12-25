@@ -9,14 +9,14 @@
   Movies, TV and anime for Windows, Android and Android TV.</p>
 
   <p>
-    <img alt="Version 3.1.7" src="https://img.shields.io/badge/version-3.1.7-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="Version 3.1.8" src="https://img.shields.io/badge/version-3.1.8-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20Android%20%C2%B7%20Android%20TV-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="No account required" src="https://img.shields.io/badge/account-not%20required-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Free" src="https://img.shields.io/badge/price-free-f2c66d?style=flat-square&labelColor=111829" />
   </p>
 
   <p>
-    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.7" src="https://img.shields.io/badge/Download-3.1.7-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
+    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.8" src="https://img.shields.io/badge/Download-3.1.8-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
     <a href="https://achmed-prime.github.io/MoonTV/"><img alt="Website" src="https://img.shields.io/badge/Website-MoonTV-111829?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
@@ -28,13 +28,15 @@
 
 > **Public showcase & documentation.** This repository contains the website, screenshots, branding and guides. Application source code is not published here.
 
-**New in 3.1.7:** Egyptian and Turkish titles now resolve to a validated direct MyCima MP4 ahead of western backup servers (a `Range: bytes=0-0` check plus one retry). English-titled Arabic/Turkish cards are recognised from Cinemeta's language/country metadata and their Arabic title is looked up on Wikidata (`Special Case` -> `حالة خاصة`, `Golden Boy` -> `الطائر الرفراف`), so they resolve even without a TMDB API key; a saved TMDB key adds Arabic alternative titles too. If no direct source exists, a clear notice appears instead of a 404 backup. The Subtitles settings dropdown now owns remote/keyboard navigation, keeps focus, throttles held D-pad repeats and stops the phone Settings page from scrolling by itself. Includes all 3.1.6 fixes.
+**New in 3.1.8:** With a valid TMDB API key saved in Settings -> Sources, TV details now read TMDB season episodes and air dates, so a show that premieres today (for example the new **Harry Potter** series, December 25) shows its available episodes unlocked while later episodes stay locked as `AIRS ...`. TV and Movies also gain real TMDB **RECENTLY RELEASED** and **TRENDING TODAY** rows, so brand-new premieres appear at the top on release day instead of waiting for Cinemeta's popular list. A new **Clear Watch History** button (Settings -> System & About) removes Continue Watching, watched history, episode marks and the watch-day streak on that device while keeping My List, bookmarks, downloads, profile and settings. Includes all 3.1.7 fixes.
+
+**Also in 3.1.7:** Egyptian and Turkish titles resolve to a validated direct MyCima MP4 ahead of western backup servers (a `Range: bytes=0-0` check plus one retry). English-titled Arabic/Turkish cards are recognised from Cinemeta's language/country metadata and their Arabic title is looked up on Wikidata (`Special Case` -> `حالة خاصة`, `Golden Boy` -> `الطائر الرفراف`), so they resolve even without a TMDB API key; a saved TMDB key adds Arabic alternative titles too. If no direct source exists, a clear notice appears instead of a 404 backup. The Subtitles settings dropdown owns remote/keyboard navigation, keeps focus, throttles held D-pad repeats and stops the phone Settings page from scrolling by itself.
 
 **Also in 3.1.6:** Movies / TV / Anime tabs keep their rendered feed alive, so switching tabs no longer reloads poster images and each tab restores its scroll position. Added **MyCima Arabic Direct**, a direct MP4 source for Arabic/Egyptian and Turkish drama (e.g. حالة خاصة). Includes 3.1.5's search artwork cleanup + TMDB poster fallback, **TMDB API key** rows (Upcoming dates, Egyptian/Turkish series), search-field contrast fix, and 3.1.4's RedotPay support ([p.redotpay.com/m/kcXxuorVTp](https://p.redotpay.com/m/kcXxuorVTp)), Discord buttons, posterless details, strict Arabic subtitles, TV fixes and no silent dead-server fallback.
 
 ## Preview
 
-<img src="assets/screenshots/home.png" alt="MoonTV 3.1.7 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
+<img src="assets/screenshots/home.png" alt="MoonTV 3.1.8 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
 
 <table>
   <tr>
@@ -86,15 +88,15 @@
 - **Small, fast, quiet** — built with Tauri 2 and Rust on your system WebView. HLS playback loads on demand.
 - **No account, no cloud, no server** — no login, no subscription, no MoonTV ads or trackers.
 
-## Download · Version 3.1.7
+## Download · Version 3.1.8
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 (x64) | [MoonTV-3.1.7-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.7/MoonTV-3.1.7-windows-x64.exe) | Single-file app · uses WebView2 |
-| Android — universal (recommended) | [MoonTV-3.1.7-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.7/MoonTV-3.1.7-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
-| Android — arm64-v8a | [MoonTV-3.1.7-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.7/MoonTV-3.1.7-android-arm64-v8a.apk) | Modern 64-bit phones |
-| Android — armeabi-v7a | [MoonTV-3.1.7-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.7/MoonTV-3.1.7-android-armeabi-v7a.apk) | Older 32-bit devices |
-| Checksums | [SHA256SUMS-3.1.7.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.7/SHA256SUMS-3.1.7.txt) | SHA-256 for every file |
+| Windows 10/11 (x64) | [MoonTV-3.1.8-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/MoonTV-3.1.8-windows-x64.exe) | Single-file app · uses WebView2 |
+| Android — universal (recommended) | [MoonTV-3.1.8-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/MoonTV-3.1.8-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
+| Android — arm64-v8a | [MoonTV-3.1.8-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/MoonTV-3.1.8-android-arm64-v8a.apk) | Modern 64-bit phones |
+| Android — armeabi-v7a | [MoonTV-3.1.8-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/MoonTV-3.1.8-android-armeabi-v7a.apk) | Older 32-bit devices |
+| Checksums | [SHA256SUMS-3.1.8.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/SHA256SUMS-3.1.8.txt) | SHA-256 for every file |
 
 - **Windows:** run the EXE. SmartScreen may warn because the EXE is not Authenticode-signed — choose **More info → Run anyway** for official downloads. Requires Windows 10/11 with WebView2.
 - **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3001007`), so updates install in place and keep profiles, My List, downloads and settings.
