@@ -1,11 +1,12 @@
 # Releases
 
-## MoonTV 3.1.6 - No image reload + Arabic source (current)
+## MoonTV 3.1.7 - Egyptian/Turkish source fix + Subtitles scroll fix (current)
 
-- **No poster reload when switching Movies / TV / Anime:** each tab keeps its rendered feed DOM and scroll position; returning reuses the same loaded poster images.
-- **MyCima Arabic Direct source:** searches MyCima by title, selects the matching season/episode page (tested live on حالة خاصة episode 10) and resolves the direct MP4 stream. Helps Egyptian/Arabic and Turkish drama titles play.
-- Includes all 3.1.5 fixes (dead-poster cleanup, TMDB API key rows for Upcoming + Egyptian/Turkish series, search contrast) and 3.1.4 RedotPay/Discord/playback/TV fixes.
-- Android versionCode `3001006` / versionName `3.1.6`. Older releases stay available alongside 3.1.6.
+- **Egyptian and Turkish playback fixed:** MyCima Arabic Direct now outranks western backup servers for Arabic/Turkish titles (priority 128), is validated with a `Range: bytes=0-0` request before listing and retries once from a fresh page fetch, so playback no longer starts on a dead eventual 404 embed.
+- **Turkish drama title fallback:** with a TMDB API key and TMDB id, MyCima resolution also searches TMDB Arabic alternative and translated titles in parallel (e.g. Yali Capkini -> Arabic MyCima page).
+- **Clear source notice:** when no direct Arabic/Turkish source is found, the player, embed hint and Source drawer say so instead of silently leaving a 404 backup.
+- **Subtitles settings no longer scroll by themselves:** the subtitle dropdown owns remote/keyboard navigation, keeps focus, ignores background D-pad movement while open, throttles held repeats, debounces focus reveal, and Back closes the open dropdown first. Phone Settings keeps its scroll position while changing subtitle options; weight and translation-engine buttons update in place.
+- Includes all 3.1.6 and 3.1.5 fixes. Android versionCode `3001007` / versionName `3.1.7`. Older releases stay available alongside 3.1.7.
 
 ### Downloads
 
@@ -18,7 +19,13 @@
 
 GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
 
-Checksums are listed in the release's `SHA256SUMS-3.1.6.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+Checksums are listed in the release's `SHA256SUMS-3.1.7.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+
+## MoonTV 3.1.6 - No image reload + Arabic source (previous)
+
+- Keeps one rendered feed DOM per tab (Movies / TV / Anime / Home) so switching tabs reuses loaded poster images and restores scroll.
+- Added MyCima Arabic Direct (Arabic/Egyptian and Turkish drama direct MP4 resolution).
+- Includes 3.1.5 and 3.1.4 fixes. Android versionCode `3001006` / versionName `3.1.6`. Older releases stay available.
 
 ## MoonTV 3.1.5 - Clean artwork, TMDB rows & search fix (previous)
 
