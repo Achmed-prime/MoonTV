@@ -1,5 +1,13 @@
 # MoonTV Changelog
 
+## 3.1.7 - Egyptian/Turkish source fix + Subtitles scroll fix
+
+- **Egyptian and Turkish direct source:** MyCima Arabic Direct now gets priority `128` for Arabic/Turkish titles (ahead of VixSrc Direct at up to `110` and every embedded backup), validates the direct MP4 with `Range: bytes=0-0` before listing it, and retries once from a fresh page fetch.
+- **Turkish title fallback:** when a TMDB API key and TMDB id are available, MyCima resolution fetches Arabic alternative and translated titles from TMDB and searches them in parallel with the card title (for example Yali Capkini -> Arabic MyCima page).
+- **Clear no-source notice:** if no direct Arabic/Turkish source is found, a notice appears as a toast, in the empty player state, on the embedded-player hint and in the Source drawer instead of silently leaving you on a 404 backup.
+- **Subtitles settings scroll fix:** the subtitle dropdown handles Up/Down/OK/Back itself, keeps focus on its trigger without auto-focusing the filter input, ignores background D-pad navigation while open, throttles held repeats to 130 ms, debounces focus reveal, and hardware/gesture Back closes the open dropdown first. Phone Settings keeps its scroll position while changing subtitle options, and weight / translation-engine buttons update in place.
+- Includes all 3.1.6 and 3.1.5 fixes. Version **3.1.7** (Android versionCode 3001007). Older releases stay available.
+
 ## 3.1.6 - No image reload + MyCima Arabic source
 
 - Movies, TV, Anime and Home keep their rendered feed DOM and scroll position per tab, so switching tabs reuses loaded poster `<img>` nodes instead of repainting/reloading them.
