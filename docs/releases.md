@@ -2,8 +2,8 @@
 
 ## MoonTV 3.1.7 - Egyptian/Turkish source fix + Subtitles scroll fix (current)
 
-- **Egyptian and Turkish playback fixed:** MyCima Arabic Direct now outranks western backup servers for Arabic/Turkish titles (priority 128), is validated with a `Range: bytes=0-0` request before listing and retries once from a fresh page fetch, so playback no longer starts on a dead eventual 404 embed.
-- **Turkish drama title fallback:** with a TMDB API key and TMDB id, MyCima resolution also searches TMDB Arabic alternative and translated titles in parallel (e.g. Yali Capkini -> Arabic MyCima page).
+- **Egyptian and Turkish playback fixed:** MyCima Arabic Direct now outranks western backup servers for Arabic/Turkish titles (priority 128), is validated with a `Range: bytes=0-0` request before listing and retries once from a fresh page fetch, so playback no longer starts on a dead 404 embed.
+- **Arabic titles even without a TMDB key:** English-titled Arabic/Turkish cards are recognised from Cinemeta language/country metadata, and MyCima resolution also searches the Arabic title looked up on Wikidata from the IMDb id (`Special Case` -> `حالة خاصة`, `Golden Boy` / Yalı Çapkını -> `الطائر الرفراف`). A saved TMDB key adds TMDB alternative titles too.
 - **Clear source notice:** when no direct Arabic/Turkish source is found, the player, embed hint and Source drawer say so instead of silently leaving a 404 backup.
 - **Subtitles settings no longer scroll by themselves:** the subtitle dropdown owns remote/keyboard navigation, keeps focus, ignores background D-pad movement while open, throttles held repeats, debounces focus reveal, and Back closes the open dropdown first. Phone Settings keeps its scroll position while changing subtitle options; weight and translation-engine buttons update in place.
 - Includes all 3.1.6 and 3.1.5 fixes. Android versionCode `3001007` / versionName `3.1.7`. Older releases stay available alongside 3.1.7.
