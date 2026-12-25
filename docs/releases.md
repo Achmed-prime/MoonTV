@@ -2,7 +2,7 @@
 
 ## MoonTV 3.1.8 - New premieres on TV (TMDB episodes & rows) + Clear Watch History (current)
 
-- **New premieres unlock on release day:** with a valid TMDB API key in Settings -> Sources, TV details read TMDB season episodes and air dates, so the new **Harry Potter** series shows its two December 25 episodes (`The Boy Who Lived`, `The Sorting Hat`) as available while later episodes stay locked as `AIRS ...` (same rule as TvMoTo). Without a key, Cinemeta episodes now unlock at their air time instead of staying locked for the whole UTC date.
+- **New premieres unlock on release day:** TV air dates use the US calendar premiere date, so the new **Harry Potter** series unlocks `The Boy Who Lived` and `The Sorting Hat` (December 25 US) immediately and plays through VixSrc Direct HLS while later episodes stay locked as `AIRS ...` - even without a TMDB key. With a valid TMDB API key in Settings -> Sources, TV details also read TMDB season episodes and air dates (names, overviews, stills, runtime) like TvMoTo.
 - **Real Recently Released / Trending Today rows:** TV and Movies use TMDB `discover` (newest first-air dates up to today) and `/trending/day` when a valid TMDB key is saved, so brand-new shows appear at the top of RECENTLY RELEASED on release day. Cinemeta rows remain the fallback without a key.
 - **Clear Watch History:** new Settings -> System & About button (tap twice to confirm) removes Continue Watching, watched history, watched/skipped episode marks and the watch-day streak on that device while keeping My List, bookmarks, downloads, recent searches, profile and settings.
 - **Recent searches removable:** each Recent search chip has its own `x` remove button and there is a `Clear all` button next to the RECENT heading.
