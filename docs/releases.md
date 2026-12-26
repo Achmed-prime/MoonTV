@@ -1,6 +1,25 @@
 # Releases
 
-## MoonTV 3.1.9 - Settings audit fixes, real exports, native anime titles, PC icon matches phone (current)
+## MoonTV 3.2.0 - Next Episode autoplay fix (current)
+
+- **Next Episode starts automatically:** pressing **Next Episode** while an episode is playing now starts the next episode instead of staying on the loading screen until you press Play. The player's own pause of the old stream while switching was being treated as a viewer pause, so the new stream loaded paused; switch pauses are now tracked separately.
+- **Fixed for every episode or stream switch:** picking another episode from the in-player episode list, switching anime SUB/DUB when streams are re-resolved, and Watch Party guests changing episode while the host is playing now autoplay. Real pauses still keep the next source paused.
+- Includes all 3.1.9 fixes (Settings audit, real exports, native anime titles, PC icon matches phone). Android versionCode `3002000` / versionName `3.2.0`. Older releases stay available alongside 3.2.0.
+
+### Downloads
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) | Older devices |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
+
+Checksums are listed in the release's `SHA256SUMS-3.2.0.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+
+## MoonTV 3.1.9 - Settings audit fixes, real exports, native anime titles, PC icon matches phone (previous)
 
 - **Reduce motion / Instant UI is complete:** also pauses hero auto-rotation, makes feed row arrows jump instantly and skips the profile-switch delay.
 - **Feed changes apply immediately:** Recently Aired / Trending / Top Rated / Schedule toggles, row ordering, title logos, Continue Watching and My List update without restarting. The Profile -> Library layout crash is fixed.

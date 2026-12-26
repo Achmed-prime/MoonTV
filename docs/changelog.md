@@ -1,5 +1,11 @@
 # MoonTV Changelog
 
+## 3.2.0 - Next Episode autoplay fix
+
+- **Next Episode starts on its own:** pressing **Next Episode** while an episode is playing no longer leaves the new episode paused behind the loading screen until you press Play. The player pauses the old stream to switch, and that programmatic pause was treated as a viewer pause so the newly resolved stream skipped `play()`; switch pauses are now marked and ignored by the pause handler.
+- **Fixed for every switch path:** picking another episode from the in-player episode list, switching anime SUB/DUB when streams are re-resolved, and Watch Party guests following a host episode change while playing now autoplay. Genuine pauses (Play/Pause, media key, sleep timer, frame-step, cast, paused Watch Party rooms) still stay paused on the next source.
+- Version **3.2.0** (Android versionCode 3002000). Includes all 3.1.9 fixes. Older releases stay available.
+
 ## 3.1.9 - Settings audit fixes, real exports, native anime titles, PC icon matches phone
 
 - **Reduce motion / Instant UI:** now also pauses hero auto-rotation, makes feed row paddle arrows jump instantly and skips the 220 ms profile-PIN switch delay.
