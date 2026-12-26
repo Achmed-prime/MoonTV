@@ -1,5 +1,20 @@
 # MoonTV Changelog
 
+## 3.2.2 - Subtitle sync for every language, PC Skip fix, larger PC logo
+
+- **Collapsible language rows:** Subtitles -> Tracks now shows only language rows (translate icon + chevron-down); click the language name for its best-synced version, or expand the chevron to see every version for that language.
+- **Provider-timeline subtitle sync:** VixSrc streams add a ~15s intro ident (and small mid-episode edits), which made every external subtitle run 14-16s out of sync. MoonTV now lists the provider's own official captions first (e.g. `English · VixSrc Stream`) and piecewise-maps every other subtitle version onto the exact stream timeline automatically.
+- **Multiple subtitle versions per language (TV & Movies):** every language now lists several release-labelled tracks (e.g. `English · WEBRip Netflix`, `Arabic · 720p BluRay`, `English · DVDRip`, `Arabic · FLUX WEB-DL`) instead of one arbitrary version. Modern WEB/BluRay releases are ranked first, and Granite variants are kept too.
+- **Auto-pick synced to the episode:** versions are scored against the episode's IntroDB recap / opening-title / credits anchors (few cues during the dialogue-free title gap, dialogue resuming after it, last cue near the credits), with a constant auto-shift when it clearly helps. Old mis-timed versions are skipped automatically.
+- **Line-level timing refinement:** non-English versions are aligned to the best-synced English release's cue grid, correcting constant offsets (e.g. ~1s early WEBRip tracks) for that version only.
+- **FPS drift correction:** the player estimates the real video frame rate and time-scales subtitle versions authored for 23.976 / 25 / 29.97 fps so they do not drift.
+- **Remembered version and per-title timing:** the chosen release is saved per show for later episodes, and the `-0.5s / 0 / +0.5s` timing sync now sits at the bottom of Subtitles -> Tracks and is stored for that title only.
+- **Preferred quality on the player:** the Quality & Video drawer now starts with a persistent Preferred quality section (Auto, 4K, 1080p, 720p, 480p, 360p). Playback starts on a source matching the preferred tier when available, adaptive HLS is capped to it, and Settings -> Playback exposes the same tiers.
+- **Compact Subtitle chip:** the player chip now shows only the language (`Subtitle English`, `Subtitle English → AR` when translated); the full release name stays in the tooltip and tracks list.
+- **PC Skip button fixed:** clicking Skip Intro / Recap / Outro with a mouse no longer pauses playback after skipping; the Cancel X has the same guard.
+- **PC icon mark bigger:** the Windows icon mark is about 28% larger (~50% of the icon width); the Android/phone icon is unchanged.
+- Version **3.2.2** (Android versionCode 3002002). Includes all 3.2.1 and 3.2.0 fixes. Older releases stay available.
+
 ## 3.2.1 - Fire TV / Fire Stick video fix
 
 - **TV defaults to the Compatible video layer:** Fire TV, Fire Stick and Android TV now use the software-safe Compatible display mode by default, fixing the hardware-composited layer that rendered black screens or played only audio. Picking Performance explicitly in Settings -> Playback (or Player Settings -> Video display mode) still overrides it on that device.

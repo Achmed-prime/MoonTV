@@ -1,6 +1,30 @@
 # Releases
 
-## MoonTV 3.2.1 - Fire TV / Fire Stick video fix (current)
+## MoonTV 3.2.2 - Subtitle sync for every language, PC Skip fix, larger PC logo (current)
+
+- **Collapsible language rows:** Subtitles -> Tracks shows language rows only; click a language for its best-synced version or expand the chevron to see all versions.
+- **Provider-timeline subtitle sync:** VixSrc's ~15s intro ident made all external subtitles 14-16s off; MoonTV now uses the provider's official captions as timing ground truth (e.g. `English · VixSrc Stream`) and maps every other version onto the stream timeline automatically.
+- **Subtitles match the scene on every TV & Movie:** each language lists several release-labelled versions (WEBRip/WEB-DL/BluRay/HDTV/DVDRip) instead of one arbitrary track; auto-pick scores them against the episode's IntroDB recap/title/credits anchors, auto-shifts constant offsets and corrects 23.976/25/29.97 FPS drift. The chosen release is remembered per show.
+- **Per-title timing sync:** `-0.5s / 0 / +0.5s` controls at the bottom of Subtitles -> Tracks are saved for that title only.
+- **Preferred quality on the player:** persistent Auto / 4K / 1080p / 720p / 480p / 360p control in Quality & Video; playback starts on a matching source and HLS is capped to that tier.
+- **PC Skip button fixed:** Skip Intro / Recap / Outro no longer pauses playback after skipping on Windows; Cancel X has the same guard.
+- **PC icon logo about 28% larger** (~50% of the icon width), phone icon unchanged.
+- Includes all 3.2.1 fixes (Fire TV / Fire Stick Compatible default, audio-only auto-recovery, diagnostics). Android versionCode `3002002` / versionName `3.2.2`. Older releases stay available alongside 3.2.2.
+
+### Downloads
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) | Older devices |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
+
+Checksums are listed in the release's `SHA256SUMS-3.2.2.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+
+## MoonTV 3.2.1 - Fire TV / Fire Stick video fix (previous)
 
 - **TV / Fire TV defaults to Compatible:** Fire TV, Fire Stick and Android TV use the software-safe Compatible video layer by default, removing the hardware-composited layer that caused black screens and audio-only playback. Choose Performance explicitly on the device if you want the GPU layer.
 - **Audio-only streams recover automatically:** when a stream plays sound but decodes no video frames, MoonTV forces the best H.264 HLS level, then switches to the next direct server automatically (and pauses instead of showing a black screen if no backup exists). TV HLS caps levels to the player size.
