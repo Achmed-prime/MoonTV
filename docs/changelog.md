@@ -1,5 +1,19 @@
 # MoonTV Changelog
 
+## 3.1.9 - Settings audit fixes, real exports, native anime titles, PC icon matches phone
+
+- **Reduce motion / Instant UI:** now also pauses hero auto-rotation, makes feed row paddle arrows jump instantly and skips the 220 ms profile-PIN switch delay.
+- **Feed settings repaint immediately:** saving settings clears the per-tab feed DOM cache, so Recently Aired / Trending / Top Rated / Anime Schedule toggles, row ordering, title logos, Continue Watching and Pin My List update as soon as you return to a feed.
+- **Profile - Library layout:** fixed the `mountProfileEmbeddedHub()` TypeError; Library, Dashboard, Story and all profile sub-tabs render.
+- **No-op settings gated:** Navigation bar, Side rail animation (only shown for Left Spine Rail), Search layout and shortcut legend are hidden on phones/Phone layout; Desktop launch window and PC Remote Receiver are hidden on Android (Open Couch Remote stays available); auto-rotate landscape and auto PiP are hidden on Windows.
+- **Working exports:** Back up now and Export Diagnostics use native saves - `Downloads/MoonTV` on Android via MediaStore (`AndroidBridge.saveTextFile`) and the Downloads folder on Windows (`save_text_export`) - with the real saved path in the toast instead of silent WebView2/Android download failures.
+- **Safer Reset Settings:** two-tap confirmation, accurate description (clears saved API keys/tracker logins), restores hidden navigation sections immediately.
+- **Honest settings:** MyAnimeList requires verified profile data before showing Connected; DoH is labelled as a diagnostic DNS probe only and dead `dnsCustomUrl` was removed; favorite-source head-start wait now gives Slot #1 extra seconds before auto-fallback; Anime title language "Native" renders AniList native titles; AnimeTV.mx has its own on/off toggle.
+- **Polish:** TMDB key description includes season/episode overlay + Recently Released/Trending rows; HLS buffer labels match real 45/90/180/300s values; "Interface zoom" label; dynamic About build row; nav sound highlights Off by default.
+- **PC icon matches phone:** Windows icons regenerated from the Android adaptive launcher art (flat `#0B0805` squircle with centered gold crescent/play mark).
+- **Cleanup:** old local release binaries (2.5.5-3.1.7), old SHA256SUMS, workspace release copies/previews, leftover WebView2Loader.dll, retired TTFs and unused Android vector launcher drawables removed.
+- Version **3.1.9** (Android versionCode 3001009). Older releases stay available.
+
 ## 3.1.8 - New premieres on TV (TMDB episodes & rows) + Clear Watch History
 
 - **TMDB TV episodes and air dates:** when a TMDB API key is saved in Settings -> Sources, TV details overlay TMDB season episodes (names, overviews, stills, runtime, `air_date`). An episode dated today is unlocked immediately (TvMoTo's rule), so the new **Harry Potter** series (tt13918446) shows its two December 25 episodes (`The Boy Who Lived`, `The Sorting Hat`) as available while the January episodes stay locked as `AIRS ...`. Without a key the Cinemeta episode list stays and now converts each air timestamp to its US Eastern calendar air date (`2026-12-26T04:00Z` = Dec 25 US) compared with today's US date, so the same two Harry Potter episodes unlock and play through `VixSrc Direct` HLS even without a TMDB key; future episodes show their US air date (e.g. `AIRS JAN 03`).

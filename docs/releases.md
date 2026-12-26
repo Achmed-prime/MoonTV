@@ -1,6 +1,29 @@
 # Releases
 
-## MoonTV 3.1.8 - New premieres on TV (TMDB episodes & rows) + Clear Watch History (current)
+## MoonTV 3.1.9 - Settings audit fixes, real exports, native anime titles, PC icon matches phone (current)
+
+- **Reduce motion / Instant UI is complete:** also pauses hero auto-rotation, makes feed row arrows jump instantly and skips the profile-switch delay.
+- **Feed changes apply immediately:** Recently Aired / Trending / Top Rated / Schedule toggles, row ordering, title logos, Continue Watching and My List update without restarting. The Profile -> Library layout crash is fixed.
+- **Settings only show what works:** desktop nav/side-rail/launch-window/PC receiver/search-layout rows are hidden on phones; Android-only auto-landscape and auto-PiP are hidden on Windows; Side rail animation appears only with Left Spine Rail.
+- **Exports that really save:** Back up now and Export Diagnostics save to `Downloads/MoonTV` on Android (MediaStore) and `Downloads` on Windows, showing the real saved path.
+- **Safer resets and honest trackers:** Reset Settings asks for two-tap confirmation and restores hidden nav sections; MAL no longer claims Connected after a failed import; DoH is labelled diagnostic-only; Anime Native titles, AnimeTV.mx on/off toggle and favorite-source head-start wait now work.
+- **PC icon matches the phone icon:** Windows EXE/installer/taskbar icons rebuilt from the Android adaptive launcher icon. Old local build artifacts, retired fonts and unused files cleaned up.
+- Includes all 3.1.8 fixes (TMDB episodes/rows, US premiere dates, Clear Watch History, removable recent searches, Android external links). Android versionCode `3001009` / versionName `3.1.9`. Older releases stay available alongside 3.1.9.
+
+### Downloads
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) | Older devices |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
+
+Checksums are listed in the release's `SHA256SUMS-3.1.9.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+
+## MoonTV 3.1.8 - New premieres on TV (TMDB episodes & rows) + Clear Watch History (previous)
 
 - **New premieres unlock on release day:** TV air dates use the US calendar premiere date, so the new **Harry Potter** series unlocks `The Boy Who Lived` and `The Sorting Hat` (December 25 US) immediately and plays through VixSrc Direct HLS while later episodes stay locked as `AIRS ...` - even without a TMDB key. With a valid TMDB API key in Settings -> Sources, TV details also read TMDB season episodes and air dates (names, overviews, stills, runtime) like TvMoTo.
 - **Real Recently Released / Trending Today rows:** TV and Movies use TMDB `discover` (newest first-air dates up to today) and `/trending/day` when a valid TMDB key is saved, so brand-new shows appear at the top of RECENTLY RELEASED on release day. Cinemeta rows remain the fallback without a key.
