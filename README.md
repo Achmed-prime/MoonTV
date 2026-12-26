@@ -9,14 +9,14 @@
   Movies, TV and anime for Windows, Android and Android TV.</p>
 
   <p>
-    <img alt="Version 3.2.1" src="https://img.shields.io/badge/version-3.2.1-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="Version 3.2.2" src="https://img.shields.io/badge/version-3.2.2-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20Android%20%C2%B7%20Android%20TV-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="No account required" src="https://img.shields.io/badge/account-not%20required-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Free" src="https://img.shields.io/badge/price-free-f2c66d?style=flat-square&labelColor=111829" />
   </p>
 
   <p>
-    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.2.1" src="https://img.shields.io/badge/Download-3.2.1-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
+    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.2.2" src="https://img.shields.io/badge/Download-3.2.2-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
     <a href="https://achmed-prime.github.io/MoonTV/"><img alt="Website" src="https://img.shields.io/badge/Website-MoonTV-111829?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
@@ -28,7 +28,9 @@
 
 > **Public showcase & documentation.** This repository contains the website, screenshots, branding and guides. Application source code is not published here.
 
-**New in 3.2.1:** Fire TV / Fire Stick video fix - TV devices now default to the **Compatible** video layer (fixes black screens and audio-only playback), audio-only streams automatically retry an H.264 HLS level or switch to the next direct server, and Export Diagnostics now includes display, codec and decoded-frame details. Includes all 3.2.0 fixes.
+**New in 3.2.2:** Subtitle, Skip, Quality and PC polish - subtitles now sync to the provider's exact stream timeline (fixing VixSrc's ~15s pre-roll offset that made every language look 14-16s out of sync; the provider's official caption track is listed first as `<Language> · VixSrc Stream`); TV & Movies now list several release-labelled subtitle versions per language, auto-pick the one synced to the episode (IntroDB recap/title/credits anchor scoring plus FPS correction), remember the chosen version and keep timing sync per title; the player's **Quality & Video** drawer adds a persistent **Preferred quality** section (Auto / 4K / 1080p / 720p / 480p / 360p) that also starts playback on a matching source; the **PC Skip button** no longer pauses playback after skipping; the **PC app icon** mark is slightly larger. Includes all 3.2.1 fixes.
+
+**Also in 3.2.1:** Fire TV / Fire Stick video fix - TV devices now default to the **Compatible** video layer (fixes black screens and audio-only playback), audio-only streams automatically retry an H.264 HLS level or switch to the next direct server, and Export Diagnostics now includes display, codec and decoded-frame details. Includes all 3.2.0 fixes.
 
 **Also in 3.2.0:** Next Episode autoplay fix - pressing **Next Episode**, choosing another episode from the in-player episode list, or switching anime SUB/DUB while a video is playing now starts the new stream automatically instead of staying on the loading screen until you press Play. Watch Party guests also autoplay when the host changes episode while playing; real pauses still keep the next source paused. Includes all 3.1.9 fixes.
 
@@ -42,7 +44,7 @@
 
 ## Preview
 
-<img src="assets/screenshots/home.png" alt="MoonTV 3.2.1 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
+<img src="assets/screenshots/home.png" alt="MoonTV 3.2.2 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
 
 <table>
   <tr>
@@ -94,18 +96,18 @@
 - **Small, fast, quiet** — built with Tauri 2 and Rust on your system WebView. HLS playback loads on demand.
 - **No account, no cloud, no server** — no login, no subscription, no MoonTV ads or trackers.
 
-## Download · Version 3.2.1
+## Download · Version 3.2.2
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 (x64) | [MoonTV-3.2.1-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.1/MoonTV-3.2.1-windows-x64.exe) | Single-file app · uses WebView2 |
-| Android — universal (recommended) | [MoonTV-3.2.1-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.1/MoonTV-3.2.1-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
-| Android — arm64-v8a | [MoonTV-3.2.1-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.1/MoonTV-3.2.1-android-arm64-v8a.apk) | Modern 64-bit phones |
-| Android — armeabi-v7a | [MoonTV-3.2.1-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.1/MoonTV-3.2.1-android-armeabi-v7a.apk) | Older 32-bit devices |
-| Checksums | [SHA256SUMS-3.2.1.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.1/SHA256SUMS-3.2.1.txt) | SHA-256 for every file |
+| Windows 10/11 (x64) | [MoonTV-3.2.2-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.2/MoonTV-3.2.2-windows-x64.exe) | Single-file app · uses WebView2 |
+| Android — universal (recommended) | [MoonTV-3.2.2-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.2/MoonTV-3.2.2-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
+| Android — arm64-v8a | [MoonTV-3.2.2-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.2/MoonTV-3.2.2-android-arm64-v8a.apk) | Modern 64-bit phones |
+| Android — armeabi-v7a | [MoonTV-3.2.2-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.2/MoonTV-3.2.2-android-armeabi-v7a.apk) | Older 32-bit devices |
+| Checksums | [SHA256SUMS-3.2.2.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.2/SHA256SUMS-3.2.2.txt) | SHA-256 for every file |
 
 - **Windows:** run the EXE. SmartScreen may warn because the EXE is not Authenticode-signed — choose **More info → Run anyway** for official downloads. Requires Windows 10/11 with WebView2.
-- **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3002001`), so updates install in place and keep profiles, My List, downloads and settings.
+- **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3002002`), so updates install in place and keep profiles, My List, downloads and settings.
 - **Verify or mirror:** the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json) lists the current version and checksums; full notes are in [Releases](docs/releases.md).
 
 ## Documentation
