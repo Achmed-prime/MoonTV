@@ -9,14 +9,14 @@
   Movies, TV and anime for Windows, Android and Android TV.</p>
 
   <p>
-    <img alt="Version 3.1.8" src="https://img.shields.io/badge/version-3.1.8-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="Version 3.1.9" src="https://img.shields.io/badge/version-3.1.9-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20Android%20%C2%B7%20Android%20TV-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="No account required" src="https://img.shields.io/badge/account-not%20required-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Free" src="https://img.shields.io/badge/price-free-f2c66d?style=flat-square&labelColor=111829" />
   </p>
 
   <p>
-    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.8" src="https://img.shields.io/badge/Download-3.1.8-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
+    <a href="https://github.com/Achmed-prime/MoonTV/releases/latest"><img alt="Download MoonTV 3.1.9" src="https://img.shields.io/badge/Download-3.1.9-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
     <a href="https://achmed-prime.github.io/MoonTV/"><img alt="Website" src="https://img.shields.io/badge/Website-MoonTV-111829?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
@@ -28,7 +28,9 @@
 
 > **Public showcase & documentation.** This repository contains the website, screenshots, branding and guides. Application source code is not published here.
 
-**New in 3.1.8:** New US premieres unlock on their US air date - even without a TMDB key - so the new **Harry Potter** series shows its two December 25 episodes (`The Boy Who Lived`, `The Sorting Hat`) as available and playable (through VixSrc Direct HLS) while later episodes stay locked as `AIRS ...`. With a valid TMDB API key saved in Settings -> Sources, TV details also read TMDB season episodes and air dates (names, overviews, stills, runtime) like TvMoTo. TV and Movies also gain real TMDB **RECENTLY RELEASED** and **TRENDING TODAY** rows, so brand-new premieres appear at the top on release day instead of waiting for Cinemeta's popular list. A new **Clear Watch History** button (Settings -> System & About) removes Continue Watching, watched history, episode marks and the watch-day streak on that device while keeping My List, bookmarks, downloads, profile and settings; recent searches can be removed one by one (`x`) or with `Clear all` on Search. Android external links (Discord, RedotPay, trackers) now open through a native Android intent bridge instead of a shell command that failed in the app sandbox. Includes all 3.1.7 fixes.
+**New in 3.1.9:** Settings audit update - **Reduce motion / Instant UI** now also pauses hero auto-rotation, makes row arrows jump instantly and skips the profile-switch delay; feed changes (rows, ordering, title logos, Continue Watching, My List) apply immediately instead of after a restart; the **Profile -> Library layout** crash is fixed. Desktop-only Settings rows (Navigation bar, Side rail animation, Desktop launch window, PC Remote Receiver, Search layout, keyboard legend) are hidden on phones, and Android-only rows are hidden on Windows. **Back up now / Export Diagnostics** save real files (`Downloads/MoonTV` on Android, `Downloads` on Windows) instead of silently failing WebView downloads. **Reset Settings** has two-tap confirmation and restores hidden nav sections. MyAnimeList no longer shows "Connected" after a failed import; DoH is clearly labelled diagnostic-only; **Anime title language -> Native**, **AnimeTV.mx on/off** and **favorite-source head-start** now work. The **PC icon now matches the phone icon**, and old local build artifacts/fonts were cleaned up. Includes all 3.1.8 fixes.
+
+**Also in 3.1.8:** New US premieres unlock on their US air date - even without a TMDB key - so the new **Harry Potter** series shows its two December 25 episodes (`The Boy Who Lived`, `The Sorting Hat`) as available and playable (through VixSrc Direct HLS) while later episodes stay locked as `AIRS ...`. With a valid TMDB API key saved in Settings -> Sources, TV details also read TMDB season episodes and air dates (names, overviews, stills, runtime) like TvMoTo. TV and Movies also gain real TMDB **RECENTLY RELEASED** and **TRENDING TODAY** rows, so brand-new premieres appear at the top on release day instead of waiting for Cinemeta's popular list. A new **Clear Watch History** button (Settings -> System & About) removes Continue Watching, watched history, episode marks and the watch-day streak on that device while keeping My List, bookmarks, downloads, profile and settings; recent searches can be removed one by one (`x`) or with `Clear all` on Search. Android external links (Discord, RedotPay, trackers) now open through a native Android intent bridge instead of a shell command that failed in the app sandbox. Includes all 3.1.7 fixes.
 
 **Also in 3.1.7:** Egyptian and Turkish titles resolve to a validated direct MyCima MP4 ahead of western backup servers (a `Range: bytes=0-0` check plus one retry). English-titled Arabic/Turkish cards are recognised from Cinemeta's language/country metadata and their Arabic title is looked up on Wikidata (`Special Case` -> `حالة خاصة`, `Golden Boy` -> `الطائر الرفراف`), so they resolve even without a TMDB API key; a saved TMDB key adds Arabic alternative titles too. If no direct source exists, a clear notice appears instead of a 404 backup. The Subtitles settings dropdown owns remote/keyboard navigation, keeps focus, throttles held D-pad repeats and stops the phone Settings page from scrolling by itself.
 
@@ -36,7 +38,7 @@
 
 ## Preview
 
-<img src="assets/screenshots/home.png" alt="MoonTV 3.1.8 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
+<img src="assets/screenshots/home.png" alt="MoonTV 3.1.9 desktop home screen with the Moonrise theme, artwork hero and curated catalog rows" width="100%" />
 
 <table>
   <tr>
@@ -88,18 +90,18 @@
 - **Small, fast, quiet** — built with Tauri 2 and Rust on your system WebView. HLS playback loads on demand.
 - **No account, no cloud, no server** — no login, no subscription, no MoonTV ads or trackers.
 
-## Download · Version 3.1.8
+## Download · Version 3.1.9
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 (x64) | [MoonTV-3.1.8-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/MoonTV-3.1.8-windows-x64.exe) | Single-file app · uses WebView2 |
-| Android — universal (recommended) | [MoonTV-3.1.8-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/MoonTV-3.1.8-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
-| Android — arm64-v8a | [MoonTV-3.1.8-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/MoonTV-3.1.8-android-arm64-v8a.apk) | Modern 64-bit phones |
-| Android — armeabi-v7a | [MoonTV-3.1.8-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/MoonTV-3.1.8-android-armeabi-v7a.apk) | Older 32-bit devices |
-| Checksums | [SHA256SUMS-3.1.8.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.8/SHA256SUMS-3.1.8.txt) | SHA-256 for every file |
+| Windows 10/11 (x64) | [MoonTV-3.1.9-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.9/MoonTV-3.1.9-windows-x64.exe) | Single-file app · uses WebView2 |
+| Android — universal (recommended) | [MoonTV-3.1.9-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.9/MoonTV-3.1.9-android-universal.apk) | arm64-v8a + armeabi-v7a · phones, tablets and TV |
+| Android — arm64-v8a | [MoonTV-3.1.9-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.9/MoonTV-3.1.9-android-arm64-v8a.apk) | Modern 64-bit phones |
+| Android — armeabi-v7a | [MoonTV-3.1.9-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.9/MoonTV-3.1.9-android-armeabi-v7a.apk) | Older 32-bit devices |
+| Checksums | [SHA256SUMS-3.1.9.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.1.9/SHA256SUMS-3.1.9.txt) | SHA-256 for every file |
 
 - **Windows:** run the EXE. SmartScreen may warn because the EXE is not Authenticode-signed — choose **More info → Run anyway** for official downloads. Requires Windows 10/11 with WebView2.
-- **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3001007`), so updates install in place and keep profiles, My List, downloads and settings.
+- **Android:** open the APK and allow install from your browser or file manager. Requires Android 7.0+. All APKs share MoonTV's production signing key (v2 + v3, versionCode `3001009`), so updates install in place and keep profiles, My List, downloads and settings.
 - **Verify or mirror:** the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json) lists the current version and checksums; full notes are in [Releases](docs/releases.md).
 
 ## Documentation
