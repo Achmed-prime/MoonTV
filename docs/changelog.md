@@ -1,5 +1,12 @@
 # MoonTV Changelog
 
+## 3.2.1 - Fire TV / Fire Stick video fix
+
+- **TV defaults to the Compatible video layer:** Fire TV, Fire Stick and Android TV now use the software-safe Compatible display mode by default, fixing the hardware-composited layer that rendered black screens or played only audio. Picking Performance explicitly in Settings -> Playback (or Player Settings -> Video display mode) still overrides it on that device.
+- **Audio-only auto-recovery:** if a stream plays audio but decodes no video frames (for example HEVC/10-bit/4K anime levels a TV stick cannot decode), the player first forces the best H.264 HLS level, then switches to the next direct server automatically. With no backup it pauses instead of leaving a black screen. TV HLS playback also caps levels to the player size.
+- **Richer diagnostics:** Export Diagnostics now includes the WebView user agent, device/display mode, H.264/HEVC/AV1 decoder support, HLS level codecs, video size and decoded frame counts in a `playback` section.
+- Version **3.2.1** (Android versionCode 3002001). Includes all 3.2.0 fixes. Older releases stay available.
+
 ## 3.2.0 - Next Episode autoplay fix
 
 - **Next Episode starts on its own:** pressing **Next Episode** while an episode is playing no longer leaves the new episode paused behind the loading screen until you press Play. The player pauses the old stream to switch, and that programmatic pause was treated as a viewer pause so the newly resolved stream skipped `play()`; switch pauses are now marked and ignored by the pause handler.

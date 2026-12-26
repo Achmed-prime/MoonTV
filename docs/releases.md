@@ -1,6 +1,26 @@
 # Releases
 
-## MoonTV 3.2.0 - Next Episode autoplay fix (current)
+## MoonTV 3.2.1 - Fire TV / Fire Stick video fix (current)
+
+- **TV / Fire TV defaults to Compatible:** Fire TV, Fire Stick and Android TV use the software-safe Compatible video layer by default, removing the hardware-composited layer that caused black screens and audio-only playback. Choose Performance explicitly on the device if you want the GPU layer.
+- **Audio-only streams recover automatically:** when a stream plays sound but decodes no video frames, MoonTV forces the best H.264 HLS level, then switches to the next direct server automatically (and pauses instead of showing a black screen if no backup exists). TV HLS caps levels to the player size.
+- **Export Diagnostics now includes playback details:** WebView user agent, device/display mode, H.264/HEVC/AV1 decoder support, HLS codecs, video size and decoded frame counts.
+- Includes all 3.2.0 fixes (Next Episode autoplay, episode/audio/Watch Party switches). Android versionCode `3002001` / versionName `3.2.1`. Older releases stay available alongside 3.2.1.
+
+### Downloads
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) | Older devices |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
+
+Checksums are listed in the release's `SHA256SUMS-3.2.1.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+
+## MoonTV 3.2.0 - Next Episode autoplay fix (previous)
 
 - **Next Episode starts automatically:** pressing **Next Episode** while an episode is playing now starts the next episode instead of staying on the loading screen until you press Play. The player's own pause of the old stream while switching was being treated as a viewer pause, so the new stream loaded paused; switch pauses are now tracked separately.
 - **Fixed for every episode or stream switch:** picking another episode from the in-player episode list, switching anime SUB/DUB when streams are re-resolved, and Watch Party guests changing episode while the host is playing now autoplay. Real pauses still keep the next source paused.
