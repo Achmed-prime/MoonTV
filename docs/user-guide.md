@@ -42,7 +42,7 @@ MoonTV brings movies, TV and anime together for Windows, Android and Android TV.
 ## Profile & Library
 
 - Cover and avatar (device photos or artwork), name, stats and multiple local profiles.
-- Tabs and shortcuts for **Continue Watching**, **My List** (All, Watching, Plan to Watch, Completed, Favorites), **Saved Moments**, **History**, **Your Stats** and **Offline Downloads**.
+- Tabs and shortcuts for **Continue Watching**, **My List** (All, Watching, Plan to Watch, Completed, Favorites), **Saved Moments**, **History**, **Your Stats** and **Offline Downloads**. My List, Continue Watching, Downloads and Saved Moments split into **Movies**, **TV** and **Anime** sections with counts when present; My List bucket filters apply inside the sections.
 - **Friends & Watch Party**, tracker friends, AniList messages and **MoonTV Community**.
 - **Couch Remote** turns your phone into a remote for MoonTV on your PC over local Wi-Fi.
 

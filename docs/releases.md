@@ -1,6 +1,34 @@
 # Releases
 
-## MoonTV 3.2.3 - Maintenance update (includes all 3.2.2 fixes) (current)
+## MoonTV 3.2.4 - Wi-Fi Sync roles, background playback, smarter Search, smoother pages, new platforms (current)
+
+- **Wi-Fi Sync one role per device:** paired client (Switch to Host) or active host (Stop Sync Host), never both. Stop frees the sync and discovery ports and keeps your PIN/port; pairing as a client stops an active host first; both-flags devices migrate to client on startup.
+- **Android background playback:** foreground media-playback service with platform MediaSession + MediaStyle notification/lock-screen card: poster artwork, title/episode, play/pause, previous/next, Close. Tap returns to the app; Android 13+ asks for notification permission; paused card is dismissible; the WebView keeps running while playing.
+- **Windows sound identity:** MoonTV's audio sessions are labelled MoonTV with the app icon in the Volume mixer and an explicit AppUserModelID; richer media card with poster, local icon fallback, playback state and position.
+- **Search:** instant catalog-only suggestions (recents + local library/cache + already-returned live results, max 8), Enter/IME/magnifier finishes and hides the keyboard, outside tap and result scroll dismiss it, TV Down enters results. Zero-result "Try one of these" chips. Popular Movies/TV/Anime pills use the same feeds, order, cache and genre mapping as the category pages; All mixes the three lists.
+- **My List / Downloads / Continue Watching / Saved Moments:** separate Movies, TV and Anime sections (with counts) when available; bucket filters apply inside My List sections; downloads still group episodes per title; old moments classify automatically.
+- **PC keyboard:** shortcuts survive OSD clicks and slider drags, sliders release focus after mouse drag, Tab walks controls, arrows always seek/volume on PC, toggles ignore repeat, Ctrl/Alt/Meta combos ignored, `?`/`F1`/keyboard icon opens grouped cheat sheet shared with Settings, Esc stack fixed, HUD feedback for every action.
+- **Page animations:** directional page enter, short feed stagger, skeleton crossfade, in-place list fade with scroll preserved; Reduce Motion / system reduced motion makes it instant.
+- **Subtitle language boxes** are clickable across the whole box; translate/chevron stay separate. **Volume popup** closes on outside tap/click, stage taps, swipes, Esc; TV Left/Right leaves; drag still works. **PC icon** mark ~11% larger, Android icon unchanged.
+- **New builds:** Linux `.deb`/`.rpm`/`.AppImage`; macOS 12+ universal `.dmg`/`.app` (ad-hoc signed, not notarized); iPhone/iPad unsigned experimental `.ipa` for Sideloadly/AltStore with a free Apple ID (7-day expiry). CI validates each package and builds with `--locked`.
+- Android versionCode `3002004` / versionName `3.2.4`. Includes all 3.2.3 fixes. Older releases stay available alongside 3.2.4.
+
+### Downloads
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (x64) | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) | Older devices |
+| Linux (x64) | `MoonTV-3.2.4-linux-x64.deb` / `.rpm` / `.AppImage` | GitHub release; WebKitGTK 4.1 + GStreamer plugins |
+| macOS 12+ universal | `MoonTV-3.2.4-macos-universal.dmg` / `MoonTV-3.2.4-macos-universal-app.zip` | GitHub release; `.zip` contains `MoonTV.app`; ad-hoc signed, not notarized |
+| iPhone / iPad (experimental) | `MoonTV-3.2.4-ios-unsigned.ipa` | GitHub release; unsigned, Sideloadly/AltStore free Apple ID (7-day expiry) |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
+
+Checksums are listed in the release's `SHA256SUMS-3.2.4.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+## MoonTV 3.2.3 - Maintenance update (includes all 3.2.2 fixes)
 
 - **Maintenance update:** no functional changes beyond 3.2.2; version bump (`3.2.3` / Android versionCode `3002003`) so everyone on 3.2.2 receives the latest build through in-app updates.
 - **Included from 3.2.2:** Subtitle sync for every language, collapsible subtitle language rows, local-date episode unlock, new-on-streaming RECENTLY RELEASED row, centered PC window, PC Skip fix, larger PC icon.
