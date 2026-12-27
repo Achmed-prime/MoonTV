@@ -2,6 +2,8 @@
 
 ## MoonTV 3.2.2 - Subtitle sync for every language, PC Skip fix, larger PC logo (current)
 
+- **RECENTLY RELEASED TV row without a TMDB key:** TVMaze-backed "New on streaming" row on home and TV shows fresh premieres like Harry Potter out of the box.
+- **Episodes unlock on the displayed local date:** `AIRS DEC 27` unlocks at local midnight Dec 27, not hours later at US-Eastern/UTC midnight.
 - **Collapsible language rows:** Subtitles -> Tracks shows language rows only; click a language for its best-synced version or expand the chevron to see all versions.
 - **Provider-timeline subtitle sync:** VixSrc's ~15s intro ident made all external subtitles 14-16s off; MoonTV now uses the provider's official captions as timing ground truth (e.g. `English · VixSrc Stream`) and maps every other version onto the stream timeline automatically.
 - **Subtitles match the scene on every TV & Movie:** each language lists several release-labelled versions (WEBRip/WEB-DL/BluRay/HDTV/DVDRip) instead of one arbitrary track; auto-pick scores them against the episode's IntroDB recap/title/credits anchors, auto-shifts constant offsets and corrects 23.976/25/29.97 FPS drift. The chosen release is remembered per show.
@@ -88,7 +90,7 @@ Checksums are listed in the release's `SHA256SUMS-3.1.9.txt` and in the live [ve
 
 ## MoonTV 3.1.8 - New premieres on TV (TMDB episodes & rows) + Clear Watch History (previous)
 
-- **New premieres unlock on release day:** TV air dates use the US calendar premiere date, so the new **Harry Potter** series unlocks `The Boy Who Lived` and `The Sorting Hat` (December 25 US) immediately and plays through VixSrc Direct HLS while later episodes stay locked as `AIRS ...` - even without a TMDB key. With a valid TMDB API key in Settings -> Sources, TV details also read TMDB season episodes and air dates (names, overviews, stills, runtime) like TvMoTo.
+- **New premieres unlock on release day:** TV air dates use the US calendar premiere date, so the new **Harry Potter** series unlocks `The Boy Who Lived` and `The Sorting Hat` (December 25 US) immediately and plays through VixSrc Direct HLS while later episodes stay locked as `AIRS ...` - even without a TMDB key. With a valid TMDB API key in Settings -> Sources, TV details also read TMDB season episodes and air dates (names, overviews, stills, runtime).
 - **Real Recently Released / Trending Today rows:** TV and Movies use TMDB `discover` (newest first-air dates up to today) and `/trending/day` when a valid TMDB key is saved, so brand-new shows appear at the top of RECENTLY RELEASED on release day. Cinemeta rows remain the fallback without a key.
 - **Clear Watch History:** new Settings -> System & About button (tap twice to confirm) removes Continue Watching, watched history, watched/skipped episode marks and the watch-day streak on that device while keeping My List, bookmarks, downloads, recent searches, profile and settings.
 - **Recent searches removable:** each Recent search chip has its own `x` remove button and there is a `Clear all` button next to the RECENT heading.
