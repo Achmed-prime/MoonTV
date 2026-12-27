@@ -28,10 +28,6 @@ Those services receive your connection like any other website. MoonTV does not u
 - **Watch Party** uses a public ntfy.sh relay when you create or join a room; the app shows a clear public-relay warning in the room dialog.
 - **MoonTV Community** profile sharing is opt-in and off by default. Nothing is published to the public relay unless you enable community sharing or post there yourself.
 
-## Removed Music and Manga data
-
-MoonTV 3.0 no longer includes the Music and Manga hubs. Existing profile files load safely and the removed hubs disappear from the UI. Previously saved music or manga offline files are not deleted automatically; you can remove them from the app's data folder if you no longer need them.
-
 ## Your choices
 
 - Disconnect trackers at any time in Settings.
