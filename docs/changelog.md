@@ -1,5 +1,9 @@
 # MoonTV Changelog
 
+## 3.2.3 - Maintenance update
+
+- Same app as 3.2.2 with all fixes included; version bump (Android versionCode `3002003`) so everyone on 3.2.2 receives the latest build (provider-timeline subtitle sync, collapsible subtitle language rows, local-date episode unlock, new-on-streaming RECENTLY RELEASED row, centered PC window, PC Skip fix, larger PC icon). No functional changes beyond 3.2.2. Older releases stay available.
+
 ## 3.2.2 - Subtitle sync for every language, PC Skip fix, larger PC logo
 
 - **Centered PC window:** the Windows app now opens centered on the screen on normal launch.

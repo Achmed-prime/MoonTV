@@ -1,7 +1,9 @@
 # Releases
 
-## MoonTV 3.2.2 - Subtitle sync for every language, PC Skip fix, larger PC logo (current)
+## MoonTV 3.2.3 - Maintenance update (includes all 3.2.2 fixes) (current)
 
+- **Maintenance update:** no functional changes beyond 3.2.2; version bump (`3.2.3` / Android versionCode `3002003`) so everyone on 3.2.2 receives the latest build through in-app updates.
+- **Included from 3.2.2:** Subtitle sync for every language, collapsible subtitle language rows, local-date episode unlock, new-on-streaming RECENTLY RELEASED row, centered PC window, PC Skip fix, larger PC icon.
 - **Centered PC window:** the Windows app opens centered on the screen on normal launch.
 - **RECENTLY RELEASED TV row without a TMDB key:** TVMaze-backed "New on streaming" row on home and TV shows fresh premieres like Harry Potter out of the box.
 - **Episodes unlock on the displayed local date:** `AIRS DEC 27` unlocks at local midnight Dec 27, not hours later at US-Eastern/UTC midnight.
@@ -12,7 +14,7 @@
 - **Preferred quality on the player:** persistent Auto / 4K / 1080p / 720p / 480p / 360p control in Quality & Video; playback starts on a matching source and HLS is capped to that tier.
 - **PC Skip button fixed:** Skip Intro / Recap / Outro no longer pauses playback after skipping on Windows; Cancel X has the same guard.
 - **PC icon logo about 28% larger** (~50% of the icon width), phone icon unchanged.
-- Includes all 3.2.1 fixes (Fire TV / Fire Stick Compatible default, audio-only auto-recovery, diagnostics). Android versionCode `3002002` / versionName `3.2.2`. Older releases stay available alongside 3.2.2.
+- Includes all 3.2.1 fixes (Fire TV / Fire Stick Compatible default, audio-only auto-recovery, diagnostics). Android versionCode `3002003` / versionName `3.2.3`. Older releases stay available alongside 3.2.3.
 
 ### Downloads
 
@@ -25,7 +27,7 @@
 
 GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/latest>
 
-Checksums are listed in the release's `SHA256SUMS-3.2.2.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
+Checksums are listed in the release's `SHA256SUMS-3.2.3.txt` and in the live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json).
 
 ## MoonTV 3.2.1 - Fire TV / Fire Stick video fix (previous)
 
