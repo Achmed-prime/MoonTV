@@ -171,25 +171,20 @@
   @media (max-width: 760px) { .gallery.phones { grid-template-columns: 1fr; } }
 
   /* Feature directory */
-  .feat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .feat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
   .feat { padding: 24px; border-radius: var(--radius); background: linear-gradient(155deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.015)); border: 1px solid var(--line); }
   .feat-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
   .feat-head .ico { margin: 0; width: 36px; height: 36px; flex: none; border-radius: 11px; }
   .feat-head .ico svg { width: 18px; height: 18px; }
   .feat h3 { margin: 0; font-family: var(--display); font-size: 1.06rem; font-weight: 700; letter-spacing: -0.02em; }
-  .feat ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
-  .feat li { position: relative; padding-left: 16px; color: var(--text-2); font-size: 0.87rem; line-height: 1.6; }
-  .feat li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); opacity: .85; }
-  .feat li b { color: var(--text); font-weight: 700; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+  .chips span { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.035); color: var(--text-2); font-size: 0.79rem; font-weight: 600; line-height: 1.35; }
+  .chips span.hot { border-color: rgba(242, 198, 109, 0.4); color: var(--text); }
+  .chips.more { margin-top: 22px; }
+  .chips.more span { font-family: var(--mono); font-size: 0.72rem; letter-spacing: .04em; }
   @media (max-width: 860px) { .feat-grid { grid-template-columns: 1fr; } }
 
-  /* Screen directory + screenshot grids */
-  .screen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 8px; }
-  .screen-card { padding: 20px 22px; border-radius: 16px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.03); }
-  .screen-card h3 { margin: 0 0 6px; font-family: var(--display); font-size: 0.98rem; font-weight: 700; letter-spacing: -0.015em; }
-  .screen-card p { margin: 0; color: var(--text-2); font-size: 0.84rem; line-height: 1.6; }
-  @media (max-width: 980px) { .screen-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 620px) { .screen-grid { grid-template-columns: 1fr; } }
+  /* Screenshot grids */
   .sub-head { margin: 36px 0 16px; font-family: var(--display); font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
   .shots-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .shots-grid .shot img { height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top center; }
@@ -311,138 +306,242 @@
       <div class="section-head">
         <p class="kicker">Every feature</p>
         <h2>All of MoonTV, nothing hidden.</h2>
-        <p>Everything the app can do, grouped so it is easy to scan — from what is on the home page to the deepest setting. No account, no server, no ads.</p>
+        <p>Everything the app can do, at a glance — no account, no server, no ads.</p>
       </div>
       <div class="feat-grid">
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></svg></span><h3>Browse &amp; discover</h3></div>
-          <ul>
-            <li><b>Movies, TV and Anime</b> feeds, each with a spotlight hero: title logo, rating, year, runtime, synopsis, Play, + My List, carousel arrows and progress line.</li>
-            <li><b>Curated rows:</b> Continue Watching, Recently Aired / Recently Released, Trending, Top Rated, Upcoming, My List and new-on-streaming premieres — toggle and reorder them.</li>
-            <li><b>Genre bar</b> with Pick For Me, All, popular genres and a More toggle that expands the full list in place.</li>
-            <li><b>Anime Airing Schedule</b>, next-episode countdowns and upcoming episodes marked <code>AIRS …</code> that stay locked until their local release day.</li>
-            <li><b>Official title logos</b>, episode badges, anime title language (English / Romaji / Native) and hidden titles.</li>
-            <li><b>Optional free TMDB API key</b> adds season and episode details, Upcoming dates, Trending Today and Egyptian &amp; Turkish series rows — stored only on your device.</li>
-            <li><b>No algorithmic shelves</b> — no “For You” or “Because you watched…” rows.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">Movies · TV · Anime feeds</span>
+            <span class="hot">Spotlight hero</span>
+            <span>Continue Watching</span>
+            <span>Recently Released / Aired</span>
+            <span>Trending</span>
+            <span>Top Rated</span>
+            <span>Upcoming</span>
+            <span>Airing Schedule</span>
+            <span>Pick For Me · genre bar</span>
+            <span>AIRS … unlock</span>
+            <span>Official title logos</span>
+            <span>Hidden titles</span>
+            <span>Optional TMDB rows</span>
+            <span>No “For You” shelves</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></span><h3>Search</h3></div>
-          <ul>
-            <li><b>One search across Movies, TV and Anime</b>.</li>
-            <li><b>Popular pills</b> — with an empty box, Movies, TV and Anime show the same titles, order and cache as those pages; All mixes the three lists.</li>
-            <li><b>Instant suggestions</b> from recents, your library and already-returned live results, with match highlighting, type tag and year.</li>
-            <li><b>Recent searches</b> with per-chip remove and Clear all; zero-result searches offer local “Try one of these” chips.</li>
-            <li><b>Filters:</b> type, genre, sort (Best Match, Top Rated, Newest, A-Z) and Grouped results by Movies / TV / Anime.</li>
-            <li><b>People &amp; Studios</b> band with cast and director filmography plus studios.</li>
-            <li><b>Clear empty, offline and error states</b> with Clear filters / Retry, a TV on-screen keyboard and Android TV voice search.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">Movies · TV · Anime</span>
+            <span>Popular pills</span>
+            <span>Instant suggestions</span>
+            <span>Recent searches</span>
+            <span>Type · genre · sort</span>
+            <span>Grouped results</span>
+            <span>People &amp; Studios</span>
+            <span>TV keyboard</span>
+            <span>Voice search</span>
+            <span>Empty / offline states</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 9h10M7 13h7M7 17h4"/></svg></span><h3>Title pages</h3></div>
-          <ul>
-            <li><b>Artwork, logo or title, status, rating, year, genres, runtime and synopsis</b>.</li>
-            <li><b>Play, Trailer</b> (when available), <b>My List</b>, season selector, audio and subtitle preferences, and <b>SUB / DUB</b> for anime.</li>
-            <li><b>Episodes</b> with stills, titles, air dates, overviews, watched progress and per-episode download buttons.</li>
-            <li><b>Batch Save</b> a whole season or <b>Download Next 3 / 5 Unwatched Episodes</b>.</li>
-            <li><b>Cast &amp; Voice Actors</b>, <b>More Like This</b> and official <b>OP / ED themes</b> for anime.</li>
-            <li><b>Sticky bottom bar</b> on phones keeps Play / SUB / + List always in reach.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">Play · Trailer · My List</span>
+            <span>Synopsis &amp; metadata</span>
+            <span>Seasons &amp; episodes</span>
+            <span>Episode stills</span>
+            <span>Air dates</span>
+            <span>Per-episode download</span>
+            <span>Batch Save</span>
+            <span>Next 3 / 5 unwatched</span>
+            <span>Cast &amp; Voice Actors</span>
+            <span>More Like This</span>
+            <span>OP / ED themes</span>
+            <span>SUB / DUB</span>
+            <span class="hot">Sticky Play bar</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4V8Z" fill="currentColor" stroke="none"/></svg></span><h3>Player</h3></div>
-          <ul>
-            <li><b>HLS and MP4</b> through MoonTV’s localhost proxy; direct sources play in the native player, embedded players only as fallback.</li>
-            <li><b>Sources:</b> resolvers and server streams with source priority, health probes, failover timing, automatic fallback and a Direct HLS / MP4 only mode.</li>
-            <li><b>Quality:</b> Preferred quality (Auto, 4K, 1080p, 720p, 480p, 360p) caps adaptive HLS and starts on a matching source; server quality streams are listed per source.</li>
-            <li><b>Audio:</b> SUB / DUB for anime, preferred audio language, embedded audio tracks, Audio volume boost and Night Mode loudness normaliser.</li>
-            <li><b>Subtitles:</b> several release versions per language, auto-picked sync, per-title timing offset, frame-rate drift correction, auto-translation, caption styling, offline subtitles.</li>
-            <li><b>Skip &amp; next:</b> Skip Intro / Recap / Outro with auto-skip, auto-skip filler episodes, Next Episode, Up Next card with countdown, Auto-Play Next Episode and pre-resolve.</li>
-            <li><b>Tools:</b> speed control, frame step, A-B loop, sleep timer, hold 2.0x, resume behaviour, seek step, duration display, control styles.</li>
-            <li><b>Picture:</b> video fit, picture presets, filter levels, Ambilight ambient glow and Performance / Compatible display modes.</li>
-            <li><b>More Tools:</b> save a Moment, PNG frame screenshot, Stats for Nerds HUD, Picture-in-Picture / Mini Player, Cast to Smart TV (DLNA), Watch Party sync and Pin window always-on-top.</li>
-            <li><b>Desktop:</b> mouse and keyboard controls, grouped <b>?</b> / <b>F1</b> shortcut cheat sheet and HUD feedback for every action.</li>
-            <li><b>Phone gestures:</b> centre swipe to seek, vertical swipes for brightness and volume, double-tap sides to step, double-tap centre to play/pause, pinch to zoom; auto-landscape, auto PiP and hold 2.0x options.</li>
-            <li><b>TV &amp; remote:</b> D-pad / OK / Back, hold-to-seek, focusable seek bar, auto-focus on Skip / Next, five-card rows, TV keyboard, Android TV voice search and the Compatible video layer by default on TV and Fire TV.</li>
-            <li><b>Android background playback:</b> foreground service and lock-screen / notification card with poster, play/pause, previous/next and Close — audio keeps playing with the screen off.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">HLS + MP4</span>
+            <span class="hot">Preferred quality 4K–360p</span>
+            <span>Source priority &amp; auto-fallback</span>
+            <span>Direct-only mode</span>
+            <span>Audio tracks</span>
+            <span>SUB / DUB</span>
+            <span>Volume boost</span>
+            <span>Night Mode</span>
+            <span>Subtitle versions</span>
+            <span>Auto-sync</span>
+            <span>Timing offset</span>
+            <span>Auto-translate</span>
+            <span>Caption styling</span>
+            <span>Offline subtitles</span>
+            <span>Skip Intro / Recap / Outro</span>
+            <span>Auto-skip filler</span>
+            <span>Next Episode</span>
+            <span>Up Next countdown</span>
+            <span>Auto-play next</span>
+            <span>Pre-resolve</span>
+            <span>Speed · frame step</span>
+            <span>A-B loop</span>
+            <span>Sleep timer</span>
+            <span>Hold 2.0x</span>
+            <span>PiP / Mini Player</span>
+            <span>DLNA cast</span>
+            <span>Ambilight</span>
+            <span>Picture presets</span>
+            <span>Performance / Compatible</span>
+            <span>Stats for Nerds</span>
+            <span>PNG screenshot</span>
+            <span>Moments</span>
+            <span class="hot">? / F1 shortcuts</span>
+            <span>Phone gestures</span>
+            <span>TV remote</span>
+            <span>Pin window on top</span>
+            <span class="hot">Android background playback</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4V3Z"/></svg></span><h3>Library &amp; profiles</h3></div>
-          <ul>
-            <li><b>Multiple local profiles</b> with cover, avatar (device photos or built-in artwork), display name and an optional 4-digit PIN lock.</li>
-            <li><b>Profile overview:</b> watch time, episodes watched, finished titles, rewatches, watch-day streak, what you watch by type, in progress, last watched and hours watched.</li>
-            <li><b>Profile tabs:</b> Community &amp; Friends, Continue Watching, My List, Saved Moments, Downloads, History and Your Stats.</li>
-            <li><b>My List buckets:</b> All, Watching, Plan to Watch, Completed and Favorites.</li>
-            <li><b>By type:</b> My List, Continue Watching, Downloads and Saved Moments split into Movies, TV and Anime sections with counts when present.</li>
-            <li><b>Saved Moments</b> bookmarks from the player, hidden titles, <b>Clear Watch History</b> and <b>Backup &amp; Restore</b> (tokens redacted).</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">Local profiles + PIN</span>
+            <span>Cover &amp; avatar</span>
+            <span>Watch stats &amp; streak</span>
+            <span>My List buckets</span>
+            <span>All · Watching · Plan · Completed · Favorites</span>
+            <span class="hot">Movies / TV / Anime sections</span>
+            <span>Continue Watching</span>
+            <span>Saved Moments</span>
+            <span>History</span>
+            <span>Your Stats</span>
+            <span>Hidden titles</span>
+            <span>Clear Watch History</span>
+            <span>Backup &amp; Restore</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg></span><h3>Offline downloads</h3></div>
-          <ul>
-            <li><b>Save movies and episodes</b> with their artwork; posters and episode stills stay visible without internet.</li>
-            <li><b>Batch Save</b> a season or the next 3 / 5 unwatched episodes.</li>
-            <li><b>Download quality</b>, full video downloads and offline storage controls.</li>
-            <li><b>Grouped per title</b> in Profile → Downloads, with progress on the title page.</li>
-            <li><b>Plays offline</b> in the native player; removing a download deletes only that title’s files.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">Movies &amp; episodes</span>
+            <span>Artwork kept offline</span>
+            <span>Batch Save</span>
+            <span>Download quality</span>
+            <span>Offline storage</span>
+            <span>Progress on title page</span>
+            <span>Grouped by title</span>
+            <span>Plays offline</span>
+            <span>Remove per title</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 7 2 2 4-4M13 7h7M4 16l2 2 4-4M13 16h7"/></svg></span><h3>Trackers</h3></div>
-          <ul>
-            <li><b>AniList</b> — username plus optional token, two-way episode progress and list sync, friends and private messages.</li>
-            <li><b>MyAnimeList</b> — import your public list and stats from your MAL username.</li>
-            <li><b>Trakt.tv</b> — device-code login, scrobbling, watchlist sync and live friends; optional <b>Simkl</b>.</li>
-            <li><b>Direct connections</b> to each tracker’s own API — no MoonTV account or server in between, tokens stay on your device.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">AniList</span>
+            <span>Two-way sync</span>
+            <span>Friends &amp; messages</span>
+            <span class="hot">MyAnimeList</span>
+            <span>List import</span>
+            <span class="hot">Trakt.tv</span>
+            <span>Device-code login</span>
+            <span>Scrobbling</span>
+            <span>Watchlist sync</span>
+            <span>Simkl</span>
+            <span>Direct connections</span>
+            <span>Tokens stay local</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/><path d="M16 5.5a3 3 0 0 1 0 5.5M17 14c2.4.4 4 2.2 4 5"/></svg></span><h3>Watch together</h3></div>
-          <ul>
-            <li><b>Watch Party:</b> create or join with a 10-character room code; play, pause, seek and episode changes follow the host almost instantly, and guests autoplay when the host changes episode.</li>
-            <li><b>Friends &amp; Watch Party</b> strip with tracker friends, presence, activity and one-tap invite.</li>
-            <li><b>MoonTV Community:</b> opt-in public profile sharing (off by default), handle, bio and profile card, plus official Discord links for support, feedback and ideas.</li>
-            <li><b>Public ntfy.sh relay</b> (no MoonTV server) — the app explains the privacy trade-off before you share.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">Watch Party</span>
+            <span>10-character room code</span>
+            <span>Host follows playback</span>
+            <span>Guests autoplay</span>
+            <span>Friends &amp; presence</span>
+            <span>Tracker friends</span>
+            <span class="hot">MoonTV Community</span>
+            <span>Opt-in profile sharing</span>
+            <span>Discord links</span>
+            <span>ntfy.sh relay</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor" stroke="none"/></svg></span><h3>Wi-Fi Sync &amp; Couch Remote</h3></div>
-          <ul>
-            <li><b>Wi-Fi Sync:</b> one role per device — paired client with Switch to Host, or active host with Stop Sync Host and a 6-digit PIN.</li>
-            <li><b>Auto-discovery</b> on local Wi-Fi; pair once and progress, episode marks, My List and buckets sync both ways while both apps are open.</li>
-            <li><b>Couch Remote:</b> turn a phone into a remote for MoonTV on your PC — Prev / Play-Pause / Next, -10s / +10s, fullscreen, volume, mute, send a search query to the PC screen and exit the player.</li>
-            <li><b>No cloud login</b> — everything stays on your local network.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">Wi-Fi Sync</span>
+            <span>Host / client role</span>
+            <span>6-digit PIN</span>
+            <span>Auto-discovery</span>
+            <span>Progress &amp; My List both ways</span>
+            <span class="hot">Couch Remote</span>
+            <span>Prev · Play · Next</span>
+            <span>±10s · volume · mute</span>
+            <span>Fullscreen</span>
+            <span>Send search to PC</span>
+            <span>Local network only</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.7 0 2.4-1.2 1.8-2.4-.7-1.4.4-2.8 2-2.8h1.7a3 3 0 0 0 3-3c0-4.8-3.8-8.8-8.5-8.8Z"/><circle cx="8.2" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="7.5" r=".9" fill="currentColor" stroke="none"/><circle cx="15.8" cy="10" r=".9" fill="currentColor" stroke="none"/></svg></span><h3>Themes &amp; appearance</h3></div>
-          <ul>
-            <li><b>28 handcrafted themes</b> with <b>Moonrise</b> as the default, plus dark and light palettes.</li>
-            <li><b>Manual, Auto</b> (daylight palette 07:00–19:00, night palette after) or <b>Random</b> (one pick per launch).</li>
-            <li><b>Layout:</b> top bar or slim left spine rail, Auto / TV / Desktop / Phone mode, starting tab and desktop window state.</li>
-            <li><b>Typography &amp; feed:</b> interface zoom, text size, interface font, anime title language, title logos, ambient idle slideshow.</li>
-            <li><b>Motion &amp; rows:</b> Reduce Motion / Instant UI, navigation sounds, row toggles and ordering, episode badges and tile style, hidden titles.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">28 themes</span>
+            <span>Moonrise default</span>
+            <span>Dark &amp; light palettes</span>
+            <span>Manual · Auto · Random</span>
+            <span>Top bar or left rail</span>
+            <span>Auto / TV / Desktop / Phone layout</span>
+            <span>Fonts · zoom · text size</span>
+            <span>Anime title language</span>
+            <span>Idle slideshow</span>
+            <span>Row ordering</span>
+            <span>Episode tiles</span>
+            <span>Reduce Motion</span>
+            <span>Navigation sounds</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></svg></span><h3>Platforms &amp; performance</h3></div>
-          <ul>
-            <li><b>Windows 10/11 (x64):</b> single EXE on WebView2, centered window on launch, custom title bar, Volume-mixer identity with the app icon and a richer media card.</li>
-            <li><b>Android 7.0+:</b> phones, tablets, Android TV, Google TV and Fire TV; background playback with lock-screen card; native intent bridge for external links.</li>
-            <li><b>Linux</b> (.deb, .rpm, .AppImage), <b>macOS 12+</b> universal .dmg / .app, <b>iPhone / iPad</b> experimental unsigned .ipa (iOS 14+).</li>
-            <li><b>Tauri 2 + Rust</b> on the system WebView, localhost HLS / Range proxy, low-RAM mode, HLS buffer profile and cache stats.</li>
-            <li><b>Smooth pages:</b> directional transitions, feed stagger, skeleton crossfade and Reduce Motion; loading rings keep moving with a seconds timer even when OS animations are off.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">Windows 10/11</span>
+            <span>WebView2 single EXE</span>
+            <span>Volume-mixer identity</span>
+            <span>Media card</span>
+            <span class="hot">Android 7.0+</span>
+            <span>TV · Google TV · Fire TV</span>
+            <span>Lock-screen card</span>
+            <span class="hot">Linux</span>
+            <span>deb · rpm · AppImage</span>
+            <span class="hot">macOS 12+</span>
+            <span>Universal dmg / app</span>
+            <span class="hot">iPhone / iPad</span>
+            <span>Experimental IPA</span>
+            <span>Tauri 2 + Rust</span>
+            <span>Localhost HLS proxy</span>
+            <span>Low-RAM mode</span>
+            <span>HLS buffer profile</span>
+            <span>Cache stats</span>
+            <span>Smooth page transitions</span>
+            <span>JS loading rings</span>
+          </div>
         </article>
         <article class="feat">
           <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Privacy, updates &amp; data</h3></div>
-          <ul>
-            <li><b>No MoonTV account, server, cloud sync, analytics, ads or sponsored placements.</b></li>
-            <li><b>Your data stays local</b> — profiles, history, My List, downloads and settings live on your device.</li>
-            <li><b>Signed updates:</b> Ed25519-signed manifests and SHA-256 package checks; in-app update checker and download gate.</li>
-            <li><b>Controls:</b> portable data mode, Export Diagnostics, Clear Watch History, Reset Settings (two-tap confirmation) and Welcome setup.</li>
-          </ul>
+          <div class="chips">
+            <span class="hot">No account</span>
+            <span class="hot">No server</span>
+            <span class="hot">No ads or trackers</span>
+            <span>Data on your device</span>
+            <span>Ed25519-signed manifests</span>
+            <span>SHA-256 checks</span>
+            <span>In-app updates</span>
+            <span>Portable data mode</span>
+            <span>Export Diagnostics</span>
+            <span>Clear Watch History</span>
+            <span>Reset Settings</span>
+            <span>Welcome setup</span>
+          </div>
         </article>
       </div>
       <div class="theme-strip" aria-label="Theme examples">
@@ -461,26 +560,32 @@
     <div class="wrap">
       <div class="section-head">
         <p class="kicker">Every screen</p>
-        <h2>Every page, explained.</h2>
-        <p>From the first-run setup to the player drawers and settings panes, here is what each screen in MoonTV is for — with real captures from the Windows and Android apps.</p>
+        <h2>Every page, at a glance.</h2>
+        <p>Real captures from the Windows and Android apps.</p>
       </div>
-      <div class="screen-grid">
-        <article class="screen-card"><h3>Welcome setup</h3><p>First-run onboarding: choose visible sections, theme and starting tab. Replay it any time from Settings → System &amp; About → Welcome setup.</p></article>
-        <article class="screen-card"><h3>Home</h3><p>Movies / TV / Anime tabbed feed with the spotlight hero, genre bar and Pick For Me, Continue Watching, curated rows, My List and the Anime Airing Schedule.</p></article>
-        <article class="screen-card"><h3>Movies · TV · Anime</h3><p>Dedicated category feeds with genre filters, endless rows and rated title cards; each tab keeps its scroll position and loaded artwork when you switch away.</p></article>
-        <article class="screen-card"><h3>Search</h3><p>Search every catalog with Popular pills, instant suggestions, recent searches, type / genre / sort / grouped filters and the People &amp; Studios band.</p></article>
-        <article class="screen-card"><h3>Title details</h3><p>Artwork, synopsis and metadata; Play, Trailer and My List; seasons and episodes with stills, progress and downloads; Batch Save, cast, More Like This and OP / ED themes.</p></article>
-        <article class="screen-card"><h3>Player</h3><p>Full-screen or windowed playback with OSD controls, seek bar, skip buttons and Up Next, plus drawers for Episodes, Sources, Quality &amp; Video, Audio, Subtitles and More Tools.</p></article>
-        <article class="screen-card"><h3>Profile → Overview &amp; Account</h3><p>Cover, avatar, watch statistics and streak, Friends &amp; Watch Party strip, and quick pills for Watch Party, Couch Remote, Saved Moments, Downloads and Community.</p></article>
-        <article class="screen-card"><h3>Profile tabs</h3><p>Community &amp; Friends, Continue Watching, My List (buckets + Movies / TV / Anime sections), Saved Moments, Downloads, History and Your Stats.</p></article>
-        <article class="screen-card"><h3>MoonTV Community</h3><p>Official Discord links, your community profile card, opt-in public sharing, friends, friend activity and public community profiles.</p></article>
-        <article class="screen-card"><h3>Watch Party</h3><p>Create a room, share the 10-character code and watch together, or join a friend’s room to follow their play, pause, seek and episode changes.</p></article>
-        <article class="screen-card"><h3>Wi-Fi Couch Remote</h3><p>Use your phone as a remote for MoonTV on your PC: find the PC or enter host + PIN, then control playback, volume, fullscreen and search.</p></article>
-        <article class="screen-card"><h3>Settings</h3><p>Two-pane settings with 14 sections: Appearance, Themes, Playback, Subtitles, Sources, Network, Rust &amp; Memory, AniList, MyAnimeList, Trakt.tv, Wi-Fi Sync, Community Privacy, System &amp; About and Support.</p></article>
-        <article class="screen-card"><h3>Wi-Fi Sync</h3><p>Start a PIN-protected sync host or pair with another device, then let progress, episode marks and My List merge over local Wi-Fi.</p></article>
-        <article class="screen-card"><h3>Offline Downloads</h3><p>Downloaded movies and episodes grouped by title, with storage info, play and remove actions — playable with no connection.</p></article>
-        <article class="screen-card"><h3>System &amp; About</h3><p>Build info, update checker, Backup &amp; Restore, Clear Watch History, Reset Settings, Welcome setup and the keyboard &amp; remote shortcut list.</p></article>
-        <article class="screen-card"><h3>Windows app chrome</h3><p>Custom title bar with profile, offline, tracker pill, pin always-on-top and window buttons; first-play PC shortcut card; update gate when a new version is available.</p></article>
+      <div class="chips more" aria-label="All screens">
+        <span>Welcome setup</span>
+        <span class="hot">Home</span>
+        <span>Movies</span>
+        <span>TV</span>
+        <span>Anime</span>
+        <span class="hot">Search</span>
+        <span class="hot">Title details</span>
+        <span class="hot">Player</span>
+        <span class="hot">Profile</span>
+        <span>Continue Watching</span>
+        <span>My List</span>
+        <span>Saved Moments</span>
+        <span>Downloads</span>
+        <span>History</span>
+        <span>Your Stats</span>
+        <span class="hot">Community &amp; Friends</span>
+        <span class="hot">Watch Party</span>
+        <span class="hot">Couch Remote</span>
+        <span class="hot">Settings</span>
+        <span>Wi-Fi Sync</span>
+        <span>System &amp; About</span>
+        <span>Update gate</span>
       </div>
 
       <h3 class="sub-head">Windows &amp; desktop</h3>
@@ -639,51 +744,51 @@
       <div class="faq">
         <details open>
           <summary>Is MoonTV free? Do I need an account?</summary>
-          <p>Yes, MoonTV is free and requires no MoonTV account. Profiles, watch progress, My List, downloads and settings stay on your device. AniList, MyAnimeList, Trakt.tv and Simkl are optional connections you control from Settings.</p>
+          <p>Free, and no account. Profiles, history, My List, downloads and settings stay on your device; AniList, MyAnimeList, Trakt.tv and Simkl are optional.</p>
         </details>
         <details>
           <summary>Does it need a PC server or a subscription?</summary>
-          <p>No. MoonTV has no server component, no login, no cloud sync and no subscription. Wi-Fi Sync and Couch Remote work directly between your devices on your home network.</p>
+          <p>No. Wi-Fi Sync and Couch Remote work directly on your home Wi-Fi — there is no MoonTV server, login or subscription.</p>
         </details>
         <details>
-          <summary>Does MoonTV have ads or trackers?</summary>
-          <p>MoonTV itself has no ads, sponsored placements, analytics or trackers. Some playback sources are third-party embedded players with their own controls; choosing a direct HLS/MP4 source plays inside MoonTV’s native player with its own subtitles, audio, quality and speed controls.</p>
+          <summary>Does it have ads or trackers?</summary>
+          <p>No ads, analytics or trackers in MoonTV itself. Embedded third-party sources keep their own controls; direct HLS/MP4 plays in MoonTV’s player.</p>
         </details>
         <details>
           <summary>Which download is for my device?</summary>
-          <p>Windows 10/11 → the EXE. Android phones, tablets, Android TV, Google TV and Fire TV → the universal APK (choose arm64-v8a or armeabi-v7a for a smaller file). Linux → .deb, .rpm or .AppImage. macOS 12+ → the universal .dmg or .app.zip. iPhone / iPad → the experimental unsigned .ipa, installed with Sideloadly or AltStore and a free Apple ID (7-day expiry).</p>
+          <p>Windows → EXE · Android / Android TV / Fire TV → universal APK · Linux → .deb / .rpm / .AppImage · macOS 12+ → .dmg · iPhone / iPad → unsigned .ipa (Sideloadly / AltStore, free Apple ID, 7-day expiry).</p>
         </details>
         <details>
-          <summary>How do offline downloads work?</summary>
-          <p>Open a movie or an episode and choose Download — or Batch Save a whole season or the next 3 / 5 unwatched episodes. Downloads keep their artwork, appear under Profile → Downloads grouped by title, and play offline from the native player. Download quality and offline storage live in Settings → Rust &amp; Memory.</p>
+          <summary>How do downloads work?</summary>
+          <p>Choose Download on a movie or episode, or Batch Save a season or the next 3 / 5 unwatched episodes. They keep their artwork and play offline from Profile → Downloads.</p>
         </details>
         <details>
           <summary>How do trackers, Wi-Fi Sync, Couch Remote and Watch Party work?</summary>
-          <p>AniList, MyAnimeList, Trakt.tv and Simkl connect directly from Settings → trackers. Wi-Fi Sync and Couch Remote work between your own devices on the same Wi-Fi with a PIN — no cloud login. Watch Party uses a 10-character room code and the public ntfy.sh relay (no MoonTV server), so anyone who knows the code can see playback state; share it only with people you trust.</p>
+          <p>Trackers connect directly from Settings. Wi-Fi Sync and Couch Remote use your home Wi-Fi with a PIN. Watch Party uses a 10-character room code over the public ntfy.sh relay — share codes only with people you trust.</p>
         </details>
         <details>
-          <summary>How do subtitles and translation work?</summary>
-          <p>Subtitles draw from several release versions per language and auto-pick the version that matches the stream’s timing. You can shift timing for one title or by default, auto-translate to your language, restyle captions and keep subtitles with offline downloads. The player’s Subtitles drawer lists every language and version; Settings → Subtitles holds your defaults.</p>
+          <summary>How do subtitles work?</summary>
+          <p>Pick a language and version in the player’s Subtitles drawer. Timing offset, auto-translation, caption styling and offline subtitles are included.</p>
         </details>
         <details>
           <summary>How do updates work?</summary>
-          <p>On Android, install a newer APK over the existing app or use Settings → System &amp; About → Check for updates — profiles, My List and downloads stay in place. On Windows, download the new EXE and run it; your data stays in the app data folder. In-app updates verify a signed manifest and SHA-256 checksum before installing.</p>
+          <p>Android: install the new APK over the app or use Check for updates — data stays. Windows: run the new EXE. Updates verify a signed manifest and SHA-256 hash.</p>
         </details>
         <details>
           <summary>Why does Windows SmartScreen warn me?</summary>
-          <p>The EXE is not Authenticode-signed. Download it only from the official GitHub release or R2 link, and choose <b>More info → Run anyway</b> if prompted. In-app updates verify the signed manifest and SHA-256 hash before installing.</p>
+          <p>The EXE is not Authenticode-signed. Download only from the official GitHub release or R2 link and choose <b>More info → Run anyway</b>.</p>
         </details>
         <details>
-          <summary>How do I install MoonTV on iPhone or iPad?</summary>
-          <p>Download the unsigned .ipa on a Windows PC or Mac, install Apple’s device drivers and Sideloadly (or AltStore), connect and trust the iPhone, then sign the IPA with your own free Apple ID. On iOS 16+ enable Developer Mode and trust your Apple ID under Settings → VPN &amp; Device Management. Free-account signatures expire after 7 days — re-sign with the same tool to continue. The iOS build is experimental and has not been tested on physical iPhone hardware yet.</p>
+          <summary>How do I install on iPhone or iPad?</summary>
+          <p>Sign the unsigned .ipa with Sideloadly or AltStore using your free Apple ID (needs a PC/Mac with Apple device drivers). Enable Developer Mode and trust your Apple ID on the phone. Free signatures last 7 days — re-sign to renew. Experimental, not yet tested on physical iPhones.</p>
         </details>
         <details>
           <summary>Where does the content come from?</summary>
-          <p>MoonTV does not host or store media. Catalog and artwork come from public metadata services such as AniList, Jikan, Cinemeta, TVMaze and TMDB; playback comes from independent third-party sources. Availability varies by title and region. Use MoonTV only with sources you are legally allowed to access.</p>
+          <p>MoonTV does not host or store media. Catalog and artwork come from public metadata services; playback comes from independent third-party sources. Use only sources you may legally access.</p>
         </details>
         <details>
           <summary>Can I support MoonTV?</summary>
-          <p>Yes — support is handled through RedotPay, also available as a QR code in Settings → Support inside the app: <a href="https://p.redotpay.com/m/kcXxuorVTp">p.redotpay.com/m/kcXxuorVTp</a>.</p>
+          <p>Yes — via RedotPay: <a href="https://p.redotpay.com/m/kcXxuorVTp">p.redotpay.com/m/kcXxuorVTp</a> (also a QR code in Settings → Support).</p>
         </details>
       </div>
     </div>
