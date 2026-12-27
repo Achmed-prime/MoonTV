@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>MoonTV 3.2.3 — Movies, TV and anime in one quiet place</title>
-<meta name="description" content="MoonTV brings movies, TV and anime together on Windows, Android and Android TV. Offline downloads, AniList/MAL/Trakt sync, Wi-Fi Sync, Couch Remote and 28 themes — with no MoonTV account or server." />
+<title>MoonTV 3.2.4 — Movies, TV and anime in one quiet place</title>
+<meta name="description" content="MoonTV brings movies, TV and anime together on Windows, Android, Android TV, Linux, macOS and iPhone/iPad. Offline downloads, AniList/MAL/Trakt sync, Wi-Fi Sync, Couch Remote and 28 themes — with no MoonTV account or server." />
 <meta name="theme-color" content="#090d18" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="MoonTV 3.2.3 — Every kind of story. One quiet place." />
-<meta property="og:description" content="Movies, TV and anime for Windows, Android and Android TV. No account, no server, no ads or trackers." />
+<meta property="og:title" content="MoonTV 3.2.4 — Every kind of story. One quiet place." />
+<meta property="og:description" content="Movies, TV and anime for Windows, Android, Android TV, Linux, macOS and iPhone/iPad. No account, no server, no ads or trackers." />
 <meta property="og:image" content="https://achmed-prime.github.io/MoonTV/assets/branding/social-preview.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="MoonTV 3.2.3 — Every kind of story. One quiet place." />
+<meta property="og:image:alt" content="MoonTV 3.2.4 — Every kind of story. One quiet place." />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="MoonTV 3.2.3 — Every kind of story. One quiet place." />
-<meta name="twitter:description" content="Movies, TV and anime for Windows, Android and Android TV. No account, no server, no ads or trackers." />
+<meta name="twitter:title" content="MoonTV 3.2.4 — Every kind of story. One quiet place." />
+<meta name="twitter:description" content="Movies, TV and anime for Windows, Android, Android TV, Linux, macOS and iPhone/iPad. No account, no server, no ads or trackers." />
 <meta name="twitter:image" content="https://achmed-prime.github.io/MoonTV/assets/branding/social-preview.jpg" />
 <meta property="og:url" content="https://achmed-prime.github.io/MoonTV/" />
 <link rel="canonical" href="https://achmed-prime.github.io/MoonTV/" />
@@ -26,10 +26,10 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "MoonTV",
-  "softwareVersion": "3.2.3",
+  "softwareVersion": "3.2.4",
   "operatingSystem": "Windows 10/11, Android 7.0+, Android TV, Google TV",
   "applicationCategory": "EntertainmentApplication",
-  "description": "MoonTV brings movies, TV and anime together on Windows, Android and Android TV with offline downloads, trackers, Wi-Fi Sync and Couch Remote. No MoonTV account or server.",
+  "description": "MoonTV brings movies, TV and anime together on Windows, Android, Android TV, Linux, macOS and iPhone/iPad with offline downloads, trackers, Wi-Fi Sync and Couch Remote. No MoonTV account or server.",
   "url": "https://achmed-prime.github.io/MoonTV/",
   "downloadUrl": "https://github.com/Achmed-prime/MoonTV/releases/latest",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
@@ -166,6 +166,9 @@
   .shot figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 13px 16px; color: var(--text-3); font-family: var(--mono); font-size: 0.65rem; letter-spacing: .08em; text-transform: uppercase; border-top: 1px solid var(--line); }
   .shot figcaption strong { color: var(--text); font-family: var(--body); font-size: 0.82rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
   @media (max-width: 760px) { .gallery { grid-template-columns: 1fr; } .shot.tall { grid-row: auto; } }
+  .gallery.phones { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 820px; margin: 0 auto; }
+  .gallery.phones .shot img { height: auto; }
+  @media (max-width: 760px) { .gallery.phones { grid-template-columns: 1fr; } }
 
   /* TV band */
   .tv-band { padding: 0; }
@@ -235,7 +238,7 @@
       <a href="#tv">For your TV</a>
       <a href="#download">Download</a>
       <a href="#faq">FAQ</a>
-      <a class="cta" href="#download">Get 3.2.3</a>
+      <a class="cta" href="#download">Get 3.2.4</a>
     </nav>
   </div>
 </header>
@@ -244,13 +247,13 @@
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">Windows · Android · Android TV · Version 3.2.3</p>
+        <p class="eyebrow">Windows / Android / Android TV / Linux / macOS / iPhone &amp; iPad / Version 3.2.4</p>
         <h1>Every kind of story.<em>One quiet place.</em></h1>
-        <p class="lead">Movies, series and anime — with your watchlist, downloads and trackers already in sync. On your PC, phone and TV. No account. No server. No noise.</p>
+        <p class="lead">Movies, series and anime — with your watchlist, downloads and trackers already in sync. On your PC, phone, TV, Linux desktop, Mac and iPhone/iPad. No account. No server. No noise.</p>
         <div class="hero-actions">
           <a class="btn primary" href="#download">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
-            Download MoonTV 3.2.3
+            Download MoonTV 3.2.4
           </a>
           <a class="btn ghost" href="#tour">Take the tour</a>
         </div>
@@ -263,11 +266,11 @@
       </div>
       <div class="hero-visual">
         <figure class="app-frame">
-          <img src="assets/screenshots/home.png" width="1280" height="800" alt="MoonTV 3.2.3 home screen with the Moonrise theme and current artwork hero" fetchpriority="high" />
+          <img src="assets/screenshots/home.png" width="1280" height="800" alt="MoonTV 3.2.4 home screen with the Moonrise theme and current artwork hero" fetchpriority="high" />
         </figure>
         <div class="float-card" aria-hidden="true">
           <span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15.6 3.5a8.8 8.8 0 1 0 4.9 15.1A7.3 7.3 0 0 1 15.6 3.5Z"/><path d="M11.6 9.2l4.8 2.8-4.8 2.8V9.2Z" fill="currentColor" stroke="none"/></svg></span>
-          <div><strong>MoonTV 3.2.3</strong><span>Subtitle sync + Skip fix · Real exports · Native anime titles · PC icon · 28 themes</span></div>
+          <div><strong>MoonTV 3.2.4</strong><span>Wi-Fi Sync roles / Background playback / New Search / My List by type / PC cheat sheet / Linux, macOS &amp; iOS</span></div>
         </div>
       </div>
     </div>
@@ -302,7 +305,7 @@
         <article class="card">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
           <h3>Yours, not ours</h3>
-          <p>No MoonTV account or cloud. Profiles, history and settings live on your device, and trackers connect straight to AniList, MyAnimeList and Trakt.</p>
+          <p>No MoonTV account or cloud. Profiles, history and settings live on your device, and trackers connect straight to AniList, MyAnimeList and Trakt. My List, Continue Watching, Downloads and Saved Moments split into Movies, TV and Anime sections with counts when present.</p>
           <span class="accent-line"></span>
         </article>
         <article class="card half">
@@ -338,7 +341,7 @@
       </div>
       <div class="gallery">
         <figure class="shot tall">
-          <img src="assets/screenshots/phone-home.png" width="384" height="856" alt="MoonTV 3.2.3 on Android — home hero and Continue Watching" loading="lazy" />
+          <img src="assets/screenshots/phone-home.png" width="384" height="856" alt="MoonTV 3.2.4 on Android — home hero and Continue Watching" loading="lazy" />
           <figcaption><strong>Phone home</strong><span>5 tabs · 1:1 hero kept</span></figcaption>
         </figure>
         <figure class="shot">
@@ -346,8 +349,28 @@
           <figcaption><strong>Title details</strong><span>One clear Play</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/screenshots/phone-details.png" width="384" height="856" alt="MoonTV 3.2.3 title details on Android" loading="lazy" />
+          <img src="assets/screenshots/phone-details.png" width="384" height="856" alt="MoonTV 3.2.4 title details on Android" loading="lazy" />
           <figcaption><strong>Phone details</strong><span>Sticky Play bar</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" style="padding-top: 18px;">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Yours, sorted</p>
+        <h2>Movies, TV and Anime - each in its place.</h2>
+        <p>My List, Continue Watching, Downloads and Saved Moments split into Movies, TV and Anime sections with counts when present. Bucket filters stay inside My List, downloads still group episodes per title, and every card keeps its usual layout.</p>
+      </div>
+      <div class="gallery phones">
+        <figure class="shot">
+          <img src="assets/screenshots/phone-mylist.png" width="768" height="1545" alt="MoonTV 3.2.4 on Android - My List grouped into TV, Movies and Anime sections with counts" loading="lazy" />
+          <figcaption><strong>My List</strong><span>TV section with count</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshots/phone-mylist-anime.png" width="768" height="1545" alt="MoonTV 3.2.4 on Android - Anime section in My List with a new-episode card" loading="lazy" />
+          <figcaption><strong>Anime section</strong><span>Separate heading and count</span></figcaption>
         </figure>
       </div>
     </div>
@@ -359,7 +382,7 @@
         <div>
           <p class="kicker">For Google TV & Android TV</p>
           <h2>Built with a real TV remote, not a keyboard shortcut.</h2>
-          <p>Our TV fixes come straight from testing on a 1.5 GB MiTV running Google TV. Every change stays covered in 3.2.3 so a redesign never breaks the couch.</p>
+          <p>Our TV fixes come straight from testing on a 1.5 GB MiTV running Google TV. Every change stays covered in 3.2.4 so a redesign never breaks the couch.</p>
         </div>
         <ul class="tv-list">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>OK opens the focused card</b> — short press plays/opens; hold still opens quick actions.</span></li>
@@ -375,7 +398,7 @@
   <section id="download">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">Download · Version 3.2.3 · Moonrise</p>
+        <p class="kicker">Download · Version 3.2.4 · Moonrise</p>
         <h2>Pick your screen. Keep your data.</h2>
         <p>Updating from 2.5.5? Install over the existing app — profiles, My List, downloads and settings stay in place.</p>
       </div>
@@ -401,8 +424,28 @@
             <a href="https://github.com/Achmed-prime/MoonTV/releases/latest">GitHub release</a>
           </div>
         </article>
-      </div>
-      <p class="dl-note">Windows EXE is not Authenticode-signed, so SmartScreen may ask you to confirm. Android APKs are signed with MoonTV's production key so they update in place. All downloads are also listed in <a href="docs/releases.md">Releases</a>; source code is not published in this repository.</p>
+        <article class="dl-card">
+          <div class="platform"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <h3>MoonTV for Linux</h3>
+          <p><code>.deb</code>, <code>.rpm</code> and <code>.AppImage</code> builds. Needs WebKitGTK 4.1 and the usual GStreamer plugins.</p>
+          <a class="btn primary" href="https://github.com/Achmed-prime/MoonTV/releases/latest">Download Linux build</a>
+          <div class="alt"><a href="docs/releases.md">Install notes</a></div>
+        </article>
+        <article class="dl-card">
+          <div class="platform"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="12" rx="2"/><path d="M2 20h20"/></svg></div>
+          <h3>MoonTV for macOS</h3>
+          <p>Universal <code>.dmg</code> and <code>.app</code> for Intel and Apple Silicon. Requires macOS 12 or newer. Ad-hoc signed (not notarized): allow it in Privacy &amp; Security on first launch.</p>
+          <a class="btn primary" href="https://github.com/Achmed-prime/MoonTV/releases/latest">Download macOS build</a>
+          <div class="alt"><a href="docs/releases.md">Install notes</a></div>
+        </article>
+        <article class="dl-card">
+          <div class="platform"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+          <h3>MoonTV for iPhone &amp; iPad <small>(experimental)</small></h3>
+          <p>Unsigned experimental <code>.ipa</code> for Sideloadly or AltStore with a free Apple ID (7-day expiry).</p>
+          <a class="btn primary" href="https://github.com/Achmed-prime/MoonTV/releases/latest">Download iOS build</a>
+          <div class="alt"><a href="docs/releases.md">Install notes</a></div>
+        </article>      </div>
+      <p class="dl-note">Windows EXE is not Authenticode-signed, so SmartScreen may ask you to confirm. Android APKs are signed with MoonTV's production key so they update in place. Linux, macOS and iOS builds come from the CI workflow; Linux is unsigned, macOS is ad-hoc signed (not notarized), and the iOS IPA is experimental and unsigned. All downloads are also listed in <a href="docs/releases.md">Releases</a>; source code is not published in this repository.</p>
     </div>
   </section>
 
