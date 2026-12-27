@@ -2,6 +2,7 @@
 
 ## MoonTV 3.2.2 - Subtitle sync for every language, PC Skip fix, larger PC logo (current)
 
+- **Centered PC window:** the Windows app opens centered on the screen on normal launch.
 - **RECENTLY RELEASED TV row without a TMDB key:** TVMaze-backed "New on streaming" row on home and TV shows fresh premieres like Harry Potter out of the box.
 - **Episodes unlock on the displayed local date:** `AIRS DEC 27` unlocks at local midnight Dec 27, not hours later at US-Eastern/UTC midnight.
 - **Collapsible language rows:** Subtitles -> Tracks shows language rows only; click a language for its best-synced version or expand the chevron to see all versions.

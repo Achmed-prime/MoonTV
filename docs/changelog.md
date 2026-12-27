@@ -2,6 +2,7 @@
 
 ## 3.2.2 - Subtitle sync for every language, PC Skip fix, larger PC logo
 
+- **Centered PC window:** the Windows app now opens centered on the screen on normal launch.
 - **RECENTLY RELEASED TV row without a TMDB key:** home and the TV tab now add a new-on-streaming row from TVMaze's recent premiere schedule, so brand-new shows like Harry Potter appear even without a TMDB API key.
 - **Episodes unlock on the displayed local date:** future episodes marked `AIRS DEC 27` now unlock at local midnight Dec 27 instead of waiting for US-Eastern/UTC midnight.
 - **Collapsible language rows:** Subtitles -> Tracks now shows only language rows (translate icon + chevron-down); click the language name for its best-synced version, or expand the chevron to see every version for that language.
