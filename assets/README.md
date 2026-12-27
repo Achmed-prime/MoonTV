@@ -15,7 +15,7 @@ Bundled for the website: **Sora**, **Manrope** and **JetBrains Mono**, all under
 
 ## Screenshots (`screenshots/`)
 
-Captured from MoonTV 3.1.x with a local demo profile; no real account or personal viewing history is included.
+Captured from MoonTV 3.1.x and 3.2.4 with a local demo profile; no real account or personal viewing history is included.
 
 | File | Screen |
 |---|---|
@@ -27,6 +27,8 @@ Captured from MoonTV 3.1.x with a local demo profile; no real account or persona
 | `phone-home.png` | Android home: five-tab bar and artwork hero |
 | `phone-details.png` | Android title details with sticky Play bar |
 | `phone-profile.png` | Android profile: stats, watch party and downloads |
+| `phone-mylist.png` | Android My List: TV section with count, buckets and Pick For Me (3.2.4) |
+| `phone-mylist-anime.png` | Android My List: Anime section with count and new-episode card (3.2.4) |
 
 ## Listing copy
 
