@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://achmed-prime.github.io/MoonTV/">
-    <img src="assets/branding/social-preview.jpg" alt="MoonTV 3.2.5 — Every kind of story. One quiet place." width="860" />
+    <img src="assets/branding/social-preview.jpg" alt="MoonTV 3.2.6 — Every kind of story. One quiet place." width="860" />
   </a>
 
   <h1>MoonTV</h1>
@@ -9,14 +9,14 @@
   Movies, TV and anime for Windows, Android, Android TV, Linux, macOS and iPhone/iPad.</p>
 
   <p>
-    <img alt="Version 3.2.5" src="https://img.shields.io/badge/version-3.2.5-f2c66d?style=flat-square&labelColor=111829" />
+    <img alt="Version 3.2.6" src="https://img.shields.io/badge/version-3.2.6-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20Android%20%C2%B7%20Android%20TV%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20iOS-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="No account required" src="https://img.shields.io/badge/account-not%20required-f2c66d?style=flat-square&labelColor=111829" />
     <img alt="Free" src="https://img.shields.io/badge/price-free-f2c66d?style=flat-square&labelColor=111829" />
   </p>
 
   <p>
-    <a href="https://github.com/Achmed-prime/MoonTV/releases/tag/v3.2.5"><img alt="Download MoonTV 3.2.5" src="https://img.shields.io/badge/Download-3.2.5-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
+    <a href="https://github.com/Achmed-prime/MoonTV/releases/tag/v3.2.6"><img alt="Download MoonTV 3.2.6" src="https://img.shields.io/badge/Download-3.2.6-f2c66d?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
     <a href="https://achmed-prime.github.io/MoonTV/"><img alt="Website" src="https://img.shields.io/badge/Website-MoonTV-111829?style=for-the-badge&labelColor=0b0805" /></a>
     &nbsp;
@@ -30,16 +30,16 @@ A free, quiet home for **movies, TV and anime** — browse, press play, download
 
 > Public showcase & docs. Application source is not published in this repository.
 
-## Download — 3.2.5
+## Download — 3.2.6
 
 | Platform | Version | File | Notes |
 |---|---|---|---|
-| Windows 10/11 | 3.2.5 | [MoonTV-3.2.5-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-windows-x64.exe) | Single file · WebView2 |
-| Android | 3.2.5 | [universal](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-android-universal.apk) · [arm64-v8a](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-android-arm64-v8a.apk) · [armeabi-v7a](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-android-armeabi-v7a.apk) | Android 7.0+ · phones, tablets, Android TV, Google TV, Fire TV · player TV remote fix |
-| Linux x64 | 3.2.5 | [.AppImage](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-linux-x64.AppImage) · [.deb](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-linux-x64.deb) · [.rpm](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-linux-x64.rpm) | WebKitGTK 4.1 + GStreamer |
-| macOS 12+ | 3.2.5 | [.dmg](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-macos-universal.dmg) · [.app.zip](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-macos-universal-app.zip) | Universal · ad-hoc signed · anime source and softsub fixes |
-| iPhone / iPad | 3.2.5 | [unsigned .ipa](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-ios-unsigned.ipa) | Experimental · Sideloadly / AltStore · free Apple ID, 7-day expiry |
-| Checksums | 3.2.5 | [SHA256SUMS-3.2.5.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/SHA256SUMS-3.2.5.txt) | SHA-256 for every 3.2.5 file |
+| Windows 10/11 | 3.2.6 | [MoonTV-3.2.6-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-windows-x64.exe) | Single file · WebView2 |
+| Android | 3.2.6 | [universal](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-android-universal.apk) · [arm64-v8a](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-android-arm64-v8a.apk) · [armeabi-v7a](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-android-armeabi-v7a.apk) | Android 7.0+ · phones, tablets, Android TV, Google TV, Fire TV · player TV remote fix |
+| Linux x64 | 3.2.6 | [.AppImage](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-linux-x64.AppImage) · [.deb](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-linux-x64.deb) · [.rpm](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-linux-x64.rpm) | WebKitGTK 4.1 + GStreamer |
+| macOS 12+ | 3.2.6 | [.dmg](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-macos-universal.dmg) · [.app.zip](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-macos-universal-app.zip) | Universal · ad-hoc signed · anime source and softsub fixes |
+| iPhone / iPad | 3.2.6 | [unsigned .ipa](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-ios-unsigned.ipa) | Experimental · Sideloadly / AltStore · free Apple ID, 7-day expiry |
+| Checksums | 3.2.6 | [SHA256SUMS-3.2.6.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/SHA256SUMS-3.2.6.txt) | SHA-256 for every 3.2.6 file |
 
 Install notes live in [Releases](docs/releases.md). Windows may show SmartScreen (not Authenticode-signed) — choose **More info → Run anyway**.
 
@@ -80,15 +80,12 @@ Install notes live in [Releases](docs/releases.md). Windows may show SmartScreen
 
 [More screenshots on the website](https://achmed-prime.github.io/MoonTV/#screens)
 
-## What's new in 3.2.5
+## What's new in 3.2.6
 
-- **TV remote navigation** — on Android TV / Google TV, Up/Down reaches the bottom controls (Episodes, Subtitles) instead of changing volume when no control is focused.
-- **TV episode grid** — the Episodes sheet scrolls vertically on TV so Down walks through episodes; phones and desktop keep the swipe strip.
-- **Seeking stays put** — Left/Right still seeks, volume changes only while the volume control is focused, and OK on hidden controls still plays/pauses.
-- **Anime sources fixed** — AnimeHeaven stops offering its placeholder splash clip as Direct or Mirror, and the source test rejects placeholder clips instead of marking them online.
-- **Subtitles & dub fixes** — auto-pick prefers the complete release (e.g. full German OpenSubtitles track over a partial provider track), says when your language is unavailable, and macOS no longer lets native WebKit captions cover the chosen softsub.
-- **One guide button on PC** — the duplicate hand button is gone; the keyboard icon opens the shortcut sheet.
-- **Every platform on 3.2.5** — Windows, Android, Linux, macOS and iOS.
+- **Audio panel matches what's playing** — when English (DUB) isn't available for an anime episode, Japanese (Original · SOFTSUB) is checked and active, English (DUB) is dimmed without a check, and the paused info card reads SUB instead of DUB.
+- **AnimeHeaven is labelled Hardsub EN** — the app tells you English subtitles are burned into that video and can't be turned off, shows a note in the Subtitles drawer, lifts a German/other softsub above the burned-in line, and no longer stacks a second English softsub when English is selected.
+- **Includes all 3.2.5 fixes** — TV remote D-pad navigation and vertical TV episode grid, AnimeHeaven placeholder-splash fix and stream probe, complete-release subtitle picking with fallback notices, macOS WebKit captions disabled, and one PC guide button.
+- **Every platform on 3.2.6** — Windows, Android, Linux, macOS and iOS.
 
 ## Learn more
 
