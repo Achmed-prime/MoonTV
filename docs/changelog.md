@@ -1,5 +1,15 @@
 # MoonTV Changelog
 
+## 3.2.5 - TV remote fix, anime sources, subtitles and one guide button
+
+- **Android TV / Google TV remote in the player:** when the player controls are visible and no control is focused, Up/Down now moves focus into the bottom control row (last-used chip, else Episodes, else Subtitles) instead of changing volume, so Episodes and Subtitles are reachable with a physical TV remote. Left/Right still seeks; volume changes only while the volume control is focused; the seek bar keeps Left/Right for scrubbing while focused; OK on hidden controls still plays/pauses.
+- **TV episode sheet:** on TV the Episodes sheet is a multi-row, vertically scrolling grid so Down walks through episodes; the active episode is centered vertically and the list resets to the top when opened. Phones and desktop keep the horizontal swipe strip.
+- **AnimeHeaven sources fixed:** the resolver now skips the tiny `&bot` / `&error2` "Watch episodes on AnimeHeaven.Me" placeholder clips and size-checks each candidate, so Direct and Mirror are real episode mirrors instead of the splash clip. The stream health probe also rejects placeholder-sized MP4s and HTML bodies, so a splash clip is never shown as online.
+- **Subtitles pick the complete release:** when anchor scores tie (typical for anime, where IntroDB has no anchors), the auto-pick now prefers the track that covers the whole episode over a partial provider track - e.g. the full OpenSubtitles German track instead of a provider VTT that starts ~2 minutes in. A toast says when your preferred subtitle language is not available for the source, and a track that fails to load no longer keeps a stale "German" label.
+- **macOS subtitles and audio:** native WebKit text tracks (captions embedded in HLS) are kept disabled so they can no longer appear in English over the chosen German/other softsub, and the softsub layer is composited above the video plane on Apple WebKit. SUB / DUB / Auto keep falling back to Japanese SUB with a clear note when the source has no English dub.
+- **One PC guide button:** the hand "Player Gestures" button and the keyboard button opened the same PC shortcut sheet; PC now shows only the keyboard button, while phones and TVs keep the gesture/remote button.
+- Version **3.2.5** (Android versionCode `3002005`). Windows, Android, Linux, macOS and iOS are all rebuilt for 3.2.5. Includes all 3.2.4 fixes.
+
 ## 3.2.4 - Wi-Fi Sync roles, background playback, smarter Search, smoother pages, new platforms
 
 - **Wi-Fi Sync one role per device:** paired clients show **Switch to Host**; an active host shows **Stop Sync Host** and hides pairing controls. Stopping frees the sync and discovery ports, keeps the PIN/port, and pairing as a client stops an active host first. Startup migrates devices with both flags to client mode.

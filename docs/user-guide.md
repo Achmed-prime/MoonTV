@@ -67,7 +67,7 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 ### Player drawers
 
 - **Episodes:** switch episodes or seasons without leaving the player.
-- **Sources:** pick a resolver or server stream, see source health, and test sources; enable **Direct HLS / MP4 only** to skip embedded players.
+- **Sources:** pick a resolver or server stream, see source health, and test sources; placeholder splash clips and HTML pages are rejected so a dead mirror is never marked online; enable **Direct HLS / MP4 only** to skip embedded players.
 - **Quality & Video:** preferred quality, per-source quality streams, picture presets, fit and zoom, Ambilight, display mode and filter levels.
 - **Audio:** SUB / DUB, preferred audio language, embedded audio tracks, volume boost and Night Mode.
 - **Subtitles:** language rows with versions, auto-translation, caption styling and timing offset.
@@ -77,7 +77,8 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 ### Subtitles and translation
 
 - The **Subtitles** drawer lists each language once; click the language name to use its best-synced version, or expand the chevron to see every release version.
-- MoonTV lists several release versions per language and auto-picks the version that matches the episode's timing, correcting constant offsets and frame-rate drift; the chosen version is remembered per show.
+- MoonTV lists several release versions per language and auto-picks the version that matches the episode's timing, correcting constant offsets and frame-rate drift; the chosen version is remembered per show. When scores tie (common for anime), the release that covers the whole episode wins - for example the full OpenSubtitles German track instead of a provider track that starts late.
+- If your preferred subtitle language is not available for the current source, a short toast says which language is playing instead. A track that cannot be loaded never keeps a stale language label. On macOS, captions embedded in an HLS stream are suppressed so only the subtitle you picked is shown.
 - Timing offsets (`-0.5s / 0 / +0.5s`) at the bottom of Subtitles → Tracks are saved for that title; the global default lives in **Settings → Subtitles**.
 - **Auto-translate** converts subtitles to your target language. Caption styling covers font family, weight, size, colour, edge style, text opacity, background opacity and bottom distance.
 - Offline subtitles can be kept with downloads so captions work without internet.
@@ -92,7 +93,7 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 ### Desktop controls and shortcuts
 
 - Click the video to play/pause, double-click for fullscreen, hold to speed up, and use the mouse wheel for volume.
-- Keyboard shortcuts keep working after clicking an OSD button or dragging a slider (focused sliders own the arrow keys; mouse drags release focus). Press **?** or **F1** (or the keyboard icon) for the grouped cheat sheet; **Esc** closes the sheet, then panels, then the player.
+- Keyboard shortcuts keep working after clicking an OSD button or dragging a slider (focused sliders own the arrow keys; mouse drags release focus). Press **?** or **F1** (or the keyboard icon) for the grouped cheat sheet; **Esc** closes the sheet, then panels, then the player. PC shows only the keyboard guide button; phones and TVs keep the hand gesture/remote button.
 
 | Group | Keys |
 |---|---|
@@ -105,6 +106,7 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 ### TV and remote
 
 - D-pad and OK handling from the native Android TV remote bridge: short OK opens the focused card, long OK opens quick actions, **Left/Right** steps and hold-to-seeks, the seek bar is focusable, and focus jumps to **Skip Intro / Skip Outro / Play Next Episode** when they appear.
+- In the player, when the controls are visible and nothing is focused, **Up/Down** enters the bottom chip row (last-used chip, else Episodes, else Subtitles) instead of changing volume, and **OK** opens the focused chip. **Left/Right** still seeks, volume changes only while the volume control is focused, and **OK** while the controls are hidden still plays/pauses. The Episodes sheet is a multi-row, vertically scrolling grid on TV so Down walks through episodes.
 - Five-card rows on TV, a top bar that returns only when you reach the top, Up moving row by row, the TV search keyboard and native Android TV voice search.
 - Back closes sheets, drawers and the player in order.
 

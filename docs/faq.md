@@ -14,15 +14,15 @@ No ads, sponsored placements, analytics or trackers in MoonTV itself. Some playb
 
 ## Which download is for my device?
 
-| Device | Download |
-|---|---|
-| Windows 10/11 (x64) | `MoonTV-3.2.4-windows-x64.exe` (WebView2) |
-| Android / Android TV / Google TV / Fire TV | `MoonTV-3.2.4-android-universal.apk` (or the smaller `arm64-v8a` / `armeabi-v7a` builds) |
-| Linux (x64) | `MoonTV-3.2.4-linux-x64.deb`, `.rpm` or `.AppImage` (WebKitGTK 4.1 + GStreamer) |
-| macOS 12+ | `MoonTV-3.2.4-macos-universal.dmg` or `MoonTV-3.2.4-macos-universal-app.zip` |
-| iPhone / iPad (experimental) | `MoonTV-3.2.4-ios-unsigned.ipa` (Sideloadly / AltStore, free Apple ID, 7-day expiry) |
+| Device | Version | Download |
+|---|---|---|
+| Windows 10/11 (x64) | 3.2.5 | `MoonTV-3.2.5-windows-x64.exe` (WebView2) |
+| Android / Android TV / Google TV / Fire TV | 3.2.5 | `MoonTV-3.2.5-android-universal.apk` (or the smaller `arm64-v8a` / `armeabi-v7a` builds) |
+| Linux (x64) | 3.2.5 | `MoonTV-3.2.5-linux-x64.deb`, `.rpm` or `.AppImage` (WebKitGTK 4.1 + GStreamer) |
+| macOS 12+ | 3.2.5 | `MoonTV-3.2.5-macos-universal.dmg` or `MoonTV-3.2.5-macos-universal-app.zip` |
+| iPhone / iPad (experimental) | 3.2.5 | `MoonTV-3.2.5-ios-unsigned.ipa` (Sideloadly / AltStore, free Apple ID, 7-day expiry) |
 
-All Android APKs share one production signing key, so updates install in place and keep your data.
+Every platform is version 3.2.5: the Android TV / Google TV player remote fix, AnimeHeaven placeholder-clip fix, complete-release subtitle picking, macOS softsub/native-caption fix and one PC guide button. All Android APKs share one production signing key, so updates install in place and keep your data.
 
 ## How do offline downloads work?
 

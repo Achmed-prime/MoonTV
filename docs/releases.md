@@ -1,6 +1,32 @@
 # Releases
 
-## MoonTV 3.2.4 - Wi-Fi Sync roles, background playback, smarter Search, smoother pages, new platforms (current)
+## MoonTV 3.2.5 - TV remote fix, anime sources, subtitles and one guide button (current)
+
+- **TV remote D-pad in the player:** with the player controls visible and no control focused, Up/Down moves focus into the bottom control row (last-used chip, else Episodes, else Subtitles) instead of changing volume. Episodes and Subtitles are now reachable on a physical Android TV / Google TV remote.
+- **Seeking and volume stay predictable:** Left/Right still seeks; volume changes only while the volume control is focused; the seek bar keeps Left/Right while focused; OK while controls are hidden still plays/pauses.
+- **TV episode sheet:** on TV, Episodes is a multi-row, vertically scrolling grid so Down walks through episodes; the active episode is centered vertically. Phones and desktop keep the horizontal strip.
+- **AnimeHeaven placeholder fix:** Direct and Mirror now skip the tiny `&bot` / `&error2` "Watch episodes on AnimeHeaven.Me" splash clips and only expose size-checked episode mirrors; the source health probe also rejects placeholder-sized MP4s and HTML bodies instead of marking them online.
+- **Subtitles & dub fixes:** when anchor scores tie (anime), auto-pick prefers the track that covers the whole episode - for example the full OpenSubtitles German track instead of a provider VTT that starts ~2 minutes in. A toast says when the preferred subtitle language is unavailable, failed tracks no longer keep a stale label, and native WebKit captions are disabled on macOS so they cannot cover the chosen softsub.
+- **One PC guide button:** the duplicate hand "Player Gestures" button is hidden on PC; the keyboard button opens the same shortcut sheet. Phones and TVs keep the gesture/remote button.
+- Android versionCode `3002005` / versionName `3.2.5`. Windows, Android, Linux, macOS and iOS are all rebuilt for 3.2.5. Includes all 3.2.4 fixes.
+
+### Downloads
+
+| Platform | Version | File | Notes |
+|---|---|---|---|
+| Windows 10/11 (x64) | 3.2.5 | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) · [GitHub EXE](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-windows-x64.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | 3.2.5 | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) · [GitHub APK](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | 3.2.5 | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) · [GitHub APK](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | 3.2.5 | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) · [GitHub APK](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-android-armeabi-v7a.apk) | Older devices |
+| Linux (x64) | 3.2.5 | [.AppImage](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-linux-x64.AppImage) · [.deb](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-linux-x64.deb) · [.rpm](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-linux-x64.rpm) | WebKitGTK 4.1 + GStreamer plugins |
+| macOS 12+ universal | 3.2.5 | [.dmg](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-macos-universal.dmg) · [.app.zip](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-macos-universal-app.zip) | Universal; ad-hoc signed, not notarized; includes anime source and softsub fixes |
+| iPhone / iPad (experimental) | 3.2.5 | [unsigned .ipa](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.5/MoonTV-3.2.5-ios-unsigned.ipa) | Sideloadly/AltStore, free Apple ID (7-day expiry) |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/tag/v3.2.5>
+
+Checksums: `SHA256SUMS-3.2.5.txt` in the v3.2.5 release covers every 3.2.5 file. The live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json) carries the Windows and Android 3.2.5 hashes and signature. Older releases remain available.
+
+## MoonTV 3.2.4 - Wi-Fi Sync roles, background playback, smarter Search, smoother pages, new platforms (previous)
 
 - **Wi-Fi Sync one role per device:** paired client (Switch to Host) or active host (Stop Sync Host), never both. Stop frees the sync and discovery ports and keeps your PIN/port; pairing as a client stops an active host first; both-flags devices migrate to client on startup.
 - **Android background playback:** foreground media-playback service with platform MediaSession + MediaStyle notification/lock-screen card: poster artwork, title/episode, play/pause, previous/next, Close. Tap returns to the app; Android 13+ asks for notification permission; paused card is dismissible; the WebView keeps running while playing.
