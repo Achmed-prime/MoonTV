@@ -170,19 +170,46 @@
   .gallery.phones .shot img { height: auto; }
   @media (max-width: 760px) { .gallery.phones { grid-template-columns: 1fr; } }
 
-  /* Feature directory */
-  .feat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
-  .feat { padding: 24px; border-radius: var(--radius); background: linear-gradient(155deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.015)); border: 1px solid var(--line); }
-  .feat-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-  .feat-head .ico { margin: 0; width: 36px; height: 36px; flex: none; border-radius: 11px; }
-  .feat-head .ico svg { width: 18px; height: 18px; }
-  .feat h3 { margin: 0; font-family: var(--display); font-size: 1.06rem; font-weight: 700; letter-spacing: -0.02em; }
-  .chips { display: flex; flex-wrap: wrap; gap: 7px; }
-  .chips span { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.035); color: var(--text-2); font-size: 0.79rem; font-weight: 600; line-height: 1.35; }
-  .chips span.hot { border-color: rgba(242, 198, 109, 0.4); color: var(--text); }
-  .chips.more { margin-top: 22px; }
-  .chips.more span { font-family: var(--mono); font-size: 0.72rem; letter-spacing: .04em; }
-  @media (max-width: 860px) { .feat-grid { grid-template-columns: 1fr; } }
+  /* Feature moments */
+  .moments { display: grid; gap: 24px; }
+  .moment { display: grid; grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr); gap: 46px; align-items: center; padding: 34px; border-radius: 26px; background: linear-gradient(155deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.012)); border: 1px solid var(--line); }
+  .moment:nth-child(even) { grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr); }
+  .moment:nth-child(even) .moment-copy { order: 2; }
+  .moment:nth-child(even) .moment-media { order: 1; }
+  .moment-copy .kicker { margin-bottom: 12px; }
+  .moment-copy h3 { margin: 0; font-family: var(--display); font-size: clamp(1.5rem, 2.5vw, 2.1rem); font-weight: 700; line-height: 1.14; letter-spacing: -0.035em; text-wrap: balance; }
+  .moment-copy p { margin: 14px 0 0; color: var(--text-2); font-size: 0.98rem; line-height: 1.7; }
+  .moment-copy p b { color: var(--text); }
+  .moment-copy .theme-strip { margin-top: 20px; }
+  .moment-shot { margin: 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--line-strong); background: var(--surface); box-shadow: 0 26px 70px rgba(0, 0, 0, 0.45); transition: border-color .15s ease; }
+  .moment-shot:hover { border-color: rgba(242, 198, 109, 0.45); }
+  .moment-shot img { width: 100%; height: auto; }
+  .moment-phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start; }
+  .moment-phones figure { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line-strong); background: var(--surface); box-shadow: 0 22px 60px rgba(0, 0, 0, 0.42); transition: border-color .15s ease; }
+  .moment-phones figure:hover { border-color: rgba(242, 198, 109, 0.45); }
+  .moment-phones img { width: 100%; height: auto; }
+  @media (max-width: 900px) {
+    .moment, .moment:nth-child(even) { grid-template-columns: 1fr; gap: 22px; padding: 22px; }
+    .moment:nth-child(even) .moment-copy, .moment:nth-child(even) .moment-media { order: initial; }
+  }
+
+  /* Also inside */
+  .also { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 32px; }
+  .also article { padding-top: 18px; border-top: 1px solid var(--line); }
+  .also h4 { margin: 0 0 6px; font-family: var(--display); font-size: 1rem; font-weight: 700; letter-spacing: -0.02em; }
+  .also p { margin: 0; color: var(--text-2); font-size: 0.88rem; line-height: 1.65; }
+  @media (max-width: 860px) { .also { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .also { grid-template-columns: 1fr; } }
+
+  /* Collapsed reference lists */
+  .full-list { margin-top: 22px; }
+  .full-list summary { padding: 19px 0; font-family: var(--display); font-size: 1.04rem; letter-spacing: -0.02em; }
+  .full-list summary span { margin-left: auto; margin-right: 6px; color: var(--text-3); font-family: var(--body); font-size: 0.82rem; font-weight: 500; letter-spacing: 0; }
+  .fl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 36px; padding: 2px 0 14px; }
+  .fl-grid h4 { margin: 0 0 5px; font-family: var(--display); font-size: 0.86rem; font-weight: 700; letter-spacing: -0.01em; color: var(--text); }
+  details.full-list .fl-grid p { margin: 0 0 18px; max-width: none; font-size: 0.84rem; line-height: 1.7; }
+  @media (max-width: 760px) { .fl-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .full-list summary span { display: none; } }
 
   /* Screenshot grids */
   .sub-head { margin: 36px 0 16px; font-family: var(--display); font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
@@ -245,6 +272,17 @@
   footer a:hover { color: var(--gold); }
   .legal { margin-top: 18px; color: var(--text-3); font-size: 0.74rem; max-width: 840px; }
 
+  /* Lightbox */
+  .shot img, .moment-shot img, .moment-phones img { cursor: zoom-in; }
+  .lightbox { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 26px; background: rgba(4, 7, 14, 0.93); backdrop-filter: blur(10px); cursor: zoom-out; }
+  .lightbox[hidden] { display: none; }
+  .lightbox figure { margin: 0; max-width: min(1380px, 96vw); text-align: center; cursor: default; }
+  .lightbox img { width: auto; max-width: 100%; max-height: 86vh; margin: 0 auto; border-radius: 14px; border: 1px solid var(--line-strong); box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6); }
+  .lightbox figcaption { margin-top: 12px; color: var(--text-2); font-size: 0.84rem; min-height: 1.2em; }
+  .lightbox button { position: fixed; top: 18px; right: 20px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line-strong); background: rgba(17, 24, 41, 0.92); color: var(--text); font-size: 1.3rem; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+  .lightbox button:hover { border-color: rgba(242, 198, 109, 0.55); color: var(--gold); }
+  body.lb-open { overflow: hidden; }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; animation: none !important; }
@@ -304,255 +342,106 @@
   <section id="features">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">Every feature</p>
-        <h2>All of MoonTV, nothing hidden.</h2>
-        <p>Everything the app can do, at a glance — no account, no server, no ads.</p>
+        <p class="kicker">A closer look</p>
+        <h2>Less hunting. More watching.</h2>
+        <p>What MoonTV feels like in the hand — from the first title page to the last episode.</p>
       </div>
-      <div class="feat-grid">
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></svg></span><h3>Browse &amp; discover</h3></div>
-          <div class="chips">
-            <span class="hot">Movies · TV · Anime feeds</span>
-            <span class="hot">Spotlight hero</span>
-            <span>Continue Watching</span>
-            <span>Recently Released / Aired</span>
-            <span>Trending</span>
-            <span>Top Rated</span>
-            <span>Upcoming</span>
-            <span>Airing Schedule</span>
-            <span>Pick For Me · genre bar</span>
-            <span>AIRS … unlock</span>
-            <span>Official title logos</span>
-            <span>Hidden titles</span>
-            <span>Optional TMDB rows</span>
-            <span>No “For You” shelves</span>
+
+      <div class="moments">
+        <article class="moment">
+          <div class="moment-copy">
+            <p class="kicker">The player</p>
+            <h3>Everything you need is one key away.</h3>
+            <p>HLS and MP4, 4K to 360p, any audio or subtitle language, skip intro and Up Next — and <b>?</b> shows every shortcut. PiP, DLNA cast, Ambilight and a sleep timer come standard.</p>
           </div>
+          <figure class="moment-media moment-shot">
+            <img src="assets/screenshots/player.png" width="1280" height="800" alt="MoonTV player showing a movie with subtitles and source, audio, quality, subtitle and speed controls" loading="lazy" />
+          </figure>
         </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></span><h3>Search</h3></div>
-          <div class="chips">
-            <span class="hot">Movies · TV · Anime</span>
-            <span>Popular pills</span>
-            <span>Instant suggestions</span>
-            <span>Recent searches</span>
-            <span>Type · genre · sort</span>
-            <span>Grouped results</span>
-            <span>People &amp; Studios</span>
-            <span>TV keyboard</span>
-            <span>Voice search</span>
-            <span>Empty / offline states</span>
+
+        <article class="moment">
+          <div class="moment-copy">
+            <p class="kicker">Title pages</p>
+            <h3>The whole story before you press play.</h3>
+            <p>Trailer, cast, seasons, episode stills, OP / ED themes and More Like This — plus Batch Save to take a whole season offline.</p>
           </div>
+          <figure class="moment-media moment-shot">
+            <img src="assets/screenshots/details.png" width="1280" height="800" alt="MoonTV title details page with Play, Trailer, My List, Save, artwork and metadata" loading="lazy" />
+          </figure>
         </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 9h10M7 13h7M7 17h4"/></svg></span><h3>Title pages</h3></div>
-          <div class="chips">
-            <span class="hot">Play · Trailer · My List</span>
-            <span>Synopsis &amp; metadata</span>
-            <span>Seasons &amp; episodes</span>
-            <span>Episode stills</span>
-            <span>Air dates</span>
-            <span>Per-episode download</span>
-            <span>Batch Save</span>
-            <span>Next 3 / 5 unwatched</span>
-            <span>Cast &amp; Voice Actors</span>
-            <span>More Like This</span>
-            <span>OP / ED themes</span>
-            <span>SUB / DUB</span>
-            <span class="hot">Sticky Play bar</span>
+
+        <article class="moment">
+          <div class="moment-copy">
+            <p class="kicker">Together</p>
+            <h3>Same couch. Different rooms.</h3>
+            <p>Start a Watch Party with a 10-character code, or turn your phone into the remote with Couch Remote. On home Wi-Fi, Wi-Fi Sync keeps progress and My List in step.</p>
           </div>
+          <figure class="moment-media moment-shot">
+            <img src="assets/screenshots/couch-remote.png" width="1280" height="800" alt="MoonTV Wi-Fi Couch Remote screen with connect and playback controls" loading="lazy" />
+          </figure>
         </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4V8Z" fill="currentColor" stroke="none"/></svg></span><h3>Player</h3></div>
-          <div class="chips">
-            <span class="hot">HLS + MP4</span>
-            <span class="hot">Preferred quality 4K–360p</span>
-            <span>Source priority &amp; auto-fallback</span>
-            <span>Direct-only mode</span>
-            <span>Audio tracks</span>
-            <span>SUB / DUB</span>
-            <span>Volume boost</span>
-            <span>Night Mode</span>
-            <span>Subtitle versions</span>
-            <span>Auto-sync</span>
-            <span>Timing offset</span>
-            <span>Auto-translate</span>
-            <span>Caption styling</span>
-            <span>Offline subtitles</span>
-            <span>Skip Intro / Recap / Outro</span>
-            <span>Auto-skip filler</span>
-            <span>Next Episode</span>
-            <span>Up Next countdown</span>
-            <span>Auto-play next</span>
-            <span>Pre-resolve</span>
-            <span>Speed · frame step</span>
-            <span>A-B loop</span>
-            <span>Sleep timer</span>
-            <span>Hold 2.0x</span>
-            <span>PiP / Mini Player</span>
-            <span>DLNA cast</span>
-            <span>Ambilight</span>
-            <span>Picture presets</span>
-            <span>Performance / Compatible</span>
-            <span>Stats for Nerds</span>
-            <span>PNG screenshot</span>
-            <span>Moments</span>
-            <span class="hot">? / F1 shortcuts</span>
-            <span>Phone gestures</span>
-            <span>TV remote</span>
-            <span>Pin window on top</span>
-            <span class="hot">Android background playback</span>
+
+        <article class="moment">
+          <div class="moment-copy">
+            <p class="kicker">Make it yours</p>
+            <h3>Twenty-eight ways to feel at home.</h3>
+            <p>Moonrise by default, with 27 more dark and light palettes that can follow the clock or change each launch. Top bar or left rail, your fonts, your layout.</p>
+            <div class="theme-strip" aria-label="Theme examples">
+              <span class="theme-pill active"><i style="background:linear-gradient(135deg,#090d18 0 33%,#1a2338 33% 66%,#f2c66d 66%)"></i>Moonrise</span>
+              <span class="theme-pill"><i style="background:linear-gradient(135deg,#110f0d 0 33%,#2b2620 33% 66%,#e09f3e 66%)"></i>Amber Black</span>
+              <span class="theme-pill"><i style="background:linear-gradient(135deg,#081113 0 33%,#1b3137 33% 66%,#45c9b8 66%)"></i>Teal Black</span>
+              <span class="theme-pill"><i style="background:linear-gradient(135deg,#110c16 0 33%,#2e203b 33% 66%,#cf92f4 66%)"></i>Purple Black</span>
+              <span class="theme-pill"><i style="background:linear-gradient(135deg,#f3eee3 0 33%,#d8ceb9 33% 66%,#8a5a19 66%)"></i>Cream Brown</span>
+              <span class="theme-pill"><i style="background:linear-gradient(135deg,#0b0e14 0 33%,#222c3d 33% 66%,#8ab8f8 66%)"></i>Blue Steel</span>
+              <span class="theme-pill">+ 22 more</span>
+            </div>
           </div>
+          <figure class="moment-media moment-shot">
+            <img src="assets/screenshots/themes.png" width="1280" height="800" alt="MoonTV Themes settings with dark palette swatches and theme mode controls" loading="lazy" />
+          </figure>
         </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4V3Z"/></svg></span><h3>Library &amp; profiles</h3></div>
-          <div class="chips">
-            <span class="hot">Local profiles + PIN</span>
-            <span>Cover &amp; avatar</span>
-            <span>Watch stats &amp; streak</span>
-            <span>My List buckets</span>
-            <span>All · Watching · Plan · Completed · Favorites</span>
-            <span class="hot">Movies / TV / Anime sections</span>
-            <span>Continue Watching</span>
-            <span>Saved Moments</span>
-            <span>History</span>
-            <span>Your Stats</span>
-            <span>Hidden titles</span>
-            <span>Clear Watch History</span>
-            <span>Backup &amp; Restore</span>
+
+        <article class="moment">
+          <div class="moment-copy">
+            <p class="kicker">Android · TV</p>
+            <h3>Pocket to big screen, without missing a beat.</h3>
+            <p>Background playback with a lock-screen card, thumb-friendly gestures and My List split by Movies, TV and Anime. On Android TV, Google TV and Fire TV the whole app is built for the D-pad.</p>
           </div>
-        </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg></span><h3>Offline downloads</h3></div>
-          <div class="chips">
-            <span class="hot">Movies &amp; episodes</span>
-            <span>Artwork kept offline</span>
-            <span>Batch Save</span>
-            <span>Download quality</span>
-            <span>Offline storage</span>
-            <span>Progress on title page</span>
-            <span>Grouped by title</span>
-            <span>Plays offline</span>
-            <span>Remove per title</span>
-          </div>
-        </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 7 2 2 4-4M13 7h7M4 16l2 2 4-4M13 16h7"/></svg></span><h3>Trackers</h3></div>
-          <div class="chips">
-            <span class="hot">AniList</span>
-            <span>Two-way sync</span>
-            <span>Friends &amp; messages</span>
-            <span class="hot">MyAnimeList</span>
-            <span>List import</span>
-            <span class="hot">Trakt.tv</span>
-            <span>Device-code login</span>
-            <span>Scrobbling</span>
-            <span>Watchlist sync</span>
-            <span>Simkl</span>
-            <span>Direct connections</span>
-            <span>Tokens stay local</span>
-          </div>
-        </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/><path d="M16 5.5a3 3 0 0 1 0 5.5M17 14c2.4.4 4 2.2 4 5"/></svg></span><h3>Watch together</h3></div>
-          <div class="chips">
-            <span class="hot">Watch Party</span>
-            <span>10-character room code</span>
-            <span>Host follows playback</span>
-            <span>Guests autoplay</span>
-            <span>Friends &amp; presence</span>
-            <span>Tracker friends</span>
-            <span class="hot">MoonTV Community</span>
-            <span>Opt-in profile sharing</span>
-            <span>Discord links</span>
-            <span>ntfy.sh relay</span>
-          </div>
-        </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor" stroke="none"/></svg></span><h3>Wi-Fi Sync &amp; Couch Remote</h3></div>
-          <div class="chips">
-            <span class="hot">Wi-Fi Sync</span>
-            <span>Host / client role</span>
-            <span>6-digit PIN</span>
-            <span>Auto-discovery</span>
-            <span>Progress &amp; My List both ways</span>
-            <span class="hot">Couch Remote</span>
-            <span>Prev · Play · Next</span>
-            <span>±10s · volume · mute</span>
-            <span>Fullscreen</span>
-            <span>Send search to PC</span>
-            <span>Local network only</span>
-          </div>
-        </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.7 0 2.4-1.2 1.8-2.4-.7-1.4.4-2.8 2-2.8h1.7a3 3 0 0 0 3-3c0-4.8-3.8-8.8-8.5-8.8Z"/><circle cx="8.2" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="7.5" r=".9" fill="currentColor" stroke="none"/><circle cx="15.8" cy="10" r=".9" fill="currentColor" stroke="none"/></svg></span><h3>Themes &amp; appearance</h3></div>
-          <div class="chips">
-            <span class="hot">28 themes</span>
-            <span>Moonrise default</span>
-            <span>Dark &amp; light palettes</span>
-            <span>Manual · Auto · Random</span>
-            <span>Top bar or left rail</span>
-            <span>Auto / TV / Desktop / Phone layout</span>
-            <span>Fonts · zoom · text size</span>
-            <span>Anime title language</span>
-            <span>Idle slideshow</span>
-            <span>Row ordering</span>
-            <span>Episode tiles</span>
-            <span>Reduce Motion</span>
-            <span>Navigation sounds</span>
-          </div>
-        </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></svg></span><h3>Platforms &amp; performance</h3></div>
-          <div class="chips">
-            <span class="hot">Windows 10/11</span>
-            <span>WebView2 single EXE</span>
-            <span>Volume-mixer identity</span>
-            <span>Media card</span>
-            <span class="hot">Android 7.0+</span>
-            <span>TV · Google TV · Fire TV</span>
-            <span>Lock-screen card</span>
-            <span class="hot">Linux</span>
-            <span>deb · rpm · AppImage</span>
-            <span class="hot">macOS 12+</span>
-            <span>Universal dmg / app</span>
-            <span class="hot">iPhone / iPad</span>
-            <span>Experimental IPA</span>
-            <span>Tauri 2 + Rust</span>
-            <span>Localhost HLS proxy</span>
-            <span>Low-RAM mode</span>
-            <span>HLS buffer profile</span>
-            <span>Cache stats</span>
-            <span>Smooth page transitions</span>
-            <span>JS loading rings</span>
-          </div>
-        </article>
-        <article class="feat">
-          <div class="feat-head"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Privacy, updates &amp; data</h3></div>
-          <div class="chips">
-            <span class="hot">No account</span>
-            <span class="hot">No server</span>
-            <span class="hot">No ads or trackers</span>
-            <span>Data on your device</span>
-            <span>Ed25519-signed manifests</span>
-            <span>SHA-256 checks</span>
-            <span>In-app updates</span>
-            <span>Portable data mode</span>
-            <span>Export Diagnostics</span>
-            <span>Clear Watch History</span>
-            <span>Reset Settings</span>
-            <span>Welcome setup</span>
+          <div class="moment-media moment-phones">
+            <figure><img src="assets/screenshots/phone-home.png" width="768" height="1712" alt="MoonTV on Android — home screen with artwork hero and Continue Watching" loading="lazy" /></figure>
+            <figure><img src="assets/screenshots/phone-details.png" width="768" height="1712" alt="MoonTV on Android — title details with sticky Play bar" loading="lazy" /></figure>
+            <figure><img src="assets/screenshots/phone-mylist.png" width="768" height="1545" alt="MoonTV on Android — My List grouped into TV, Movies and Anime sections with counts" loading="lazy" /></figure>
           </div>
         </article>
       </div>
-      <div class="theme-strip" aria-label="Theme examples">
-        <span class="theme-pill active"><i style="background:linear-gradient(135deg,#090d18 0 33%,#1a2338 33% 66%,#f2c66d 66%)"></i>Moonrise</span>
-        <span class="theme-pill"><i style="background:linear-gradient(135deg,#110f0d 0 33%,#2b2620 33% 66%,#e09f3e 66%)"></i>Amber Black</span>
-        <span class="theme-pill"><i style="background:linear-gradient(135deg,#081113 0 33%,#1b3137 33% 66%,#45c9b8 66%)"></i>Teal Black</span>
-        <span class="theme-pill"><i style="background:linear-gradient(135deg,#110c16 0 33%,#2e203b 33% 66%,#cf92f4 66%)"></i>Purple Black</span>
-        <span class="theme-pill"><i style="background:linear-gradient(135deg,#f3eee3 0 33%,#d8ceb9 33% 66%,#8a5a19 66%)"></i>Cream Brown</span>
-        <span class="theme-pill"><i style="background:linear-gradient(135deg,#0b0e14 0 33%,#222c3d 33% 66%,#8ab8f8 66%)"></i>Blue Steel</span>
-        <span class="theme-pill">+ 22 more</span>
+
+      <h3 class="sub-head">Also inside</h3>
+      <div class="also">
+        <article><h4>Search</h4><p>Instant suggestions, grouped results, People &amp; Studios, and voice search on TV.</p></article>
+        <article><h4>Library &amp; profiles</h4><p>Local profiles with PIN, My List buckets, stats and streaks, Saved Moments, and Backup &amp; Restore.</p></article>
+        <article><h4>Offline downloads</h4><p>Download an episode or Batch Save a season — artwork included, plays with no connection.</p></article>
+        <article><h4>Trackers</h4><p>AniList, MyAnimeList, Trakt.tv and Simkl connect directly; tokens stay on your device.</p></article>
+        <article><h4>Wi-Fi Sync</h4><p>One host and a 6-digit PIN merge progress, episode marks and My List both ways.</p></article>
+        <article><h4>Private by default</h4><p>No account, server, ads or trackers. Signed updates and portable data mode.</p></article>
       </div>
+
+      <details class="full-list">
+        <summary>The full feature list <span>Every control, setting and detail — nothing hidden.</span></summary>
+        <div class="fl-grid">
+          <div><h4>Browse &amp; discover</h4><p>Movies, TV and Anime feeds · spotlight hero · Continue Watching · Recently Released / Aired · Trending · Top Rated · Upcoming · Airing Schedule · genre bar · Pick For Me · AIRS unlock · official title logos · hidden titles · optional TMDB rows · no “For You” shelves</p></div>
+          <div><h4>Search</h4><p>every catalog in one search · Popular pills · instant suggestions · recent searches · type, genre and sort filters · grouped results · People &amp; Studios · TV keyboard · voice search · empty and offline states</p></div>
+          <div><h4>Title pages</h4><p>Play, Trailer and My List · synopsis and metadata · seasons and episodes · episode stills · air dates · per-episode download · Batch Save · next 3 / 5 unwatched · Cast &amp; Voice Actors · More Like This · OP / ED themes · SUB / DUB · sticky Play bar</p></div>
+          <div><h4>Player</h4><p>HLS + MP4 · preferred quality 4K–360p · source priority and auto-fallback · Direct-only mode · audio tracks · SUB / DUB · volume boost · Night Mode · subtitle versions, auto-sync, timing offset, auto-translate, caption styling and offline subtitles · Skip Intro / Recap / Outro · auto-skip filler · Next Episode · Up Next countdown · autoplay next · pre-resolve · speed and frame step · A-B loop · sleep timer · hold for 2.0x · PiP / Mini Player · DLNA cast · Ambilight · picture presets · Performance / Compatible modes · Stats for Nerds · PNG screenshot · Moments · ? / F1 shortcuts · phone gestures · TV remote · pin window on top · Android background playback</p></div>
+          <div><h4>Library &amp; profiles</h4><p>local profiles with optional PIN · cover and avatar · watch stats and streak · My List buckets (All, Watching, Plan to Watch, Completed, Favorites) · Movies / TV / Anime sections · Continue Watching · Saved Moments · History · Your Stats · hidden titles · Clear Watch History · Backup &amp; Restore</p></div>
+          <div><h4>Offline downloads</h4><p>movies and episodes · artwork kept offline · Batch Save · download quality · offline storage · progress on the title page · grouped by title · plays offline · remove per title</p></div>
+          <div><h4>Trackers</h4><p>AniList with two-way sync, friends and messages · MyAnimeList with list import · Trakt.tv with device-code login, scrobbling and watchlist sync · Simkl · direct connections · tokens stay local</p></div>
+          <div><h4>Watch together</h4><p>Watch Party with a 10-character room code, host-follows-playback and guests autoplay · Friends and presence · tracker friends · MoonTV Community with opt-in profile sharing and Discord links · ntfy.sh relay</p></div>
+          <div><h4>Wi-Fi Sync &amp; Couch Remote</h4><p>Wi-Fi Sync host / client roles, 6-digit PIN, auto-discovery, progress and My List both ways · Couch Remote with Prev / Play / Next, ±10s, volume, mute, fullscreen and send-search-to-PC · local network only</p></div>
+          <div><h4>Themes &amp; appearance</h4><p>28 themes with Moonrise default · dark and light palettes · Manual, Auto or Random · top bar or left rail · Auto / TV / Desktop / Phone layout · fonts, zoom and text size · anime title language · idle slideshow · row ordering · episode tiles · Reduce Motion · navigation sounds</p></div>
+          <div><h4>Platforms &amp; performance</h4><p>Windows 10/11 single WebView2 EXE, Volume-mixer identity and media card · Android 7.0+ on phones, tablets, Google TV, Android TV and Fire TV with lock-screen card · Linux .deb / .rpm / .AppImage · macOS 12+ universal .dmg / .app · experimental iPhone / iPad IPA · Tauri 2 + Rust · localhost HLS proxy · low-RAM mode · HLS buffer profile · cache stats · smooth page transitions · JS loading rings</p></div>
+          <div><h4>Privacy, updates &amp; data</h4><p>no account, server, ads or trackers · data stays on your device · Ed25519-signed manifests and SHA-256 checks · in-app updates · portable data mode · Export Diagnostics · Clear Watch History · Reset Settings · Welcome setup</p></div>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -561,31 +450,7 @@
       <div class="section-head">
         <p class="kicker">Every screen</p>
         <h2>Every page, at a glance.</h2>
-        <p>Real captures from the Windows and Android apps.</p>
-      </div>
-      <div class="chips more" aria-label="All screens">
-        <span>Welcome setup</span>
-        <span class="hot">Home</span>
-        <span>Movies</span>
-        <span>TV</span>
-        <span>Anime</span>
-        <span class="hot">Search</span>
-        <span class="hot">Title details</span>
-        <span class="hot">Player</span>
-        <span class="hot">Profile</span>
-        <span>Continue Watching</span>
-        <span>My List</span>
-        <span>Saved Moments</span>
-        <span>Downloads</span>
-        <span>History</span>
-        <span>Your Stats</span>
-        <span class="hot">Community &amp; Friends</span>
-        <span class="hot">Watch Party</span>
-        <span class="hot">Couch Remote</span>
-        <span class="hot">Settings</span>
-        <span>Wi-Fi Sync</span>
-        <span>System &amp; About</span>
-        <span>Update gate</span>
+        <p>Real captures from the Windows and Android apps. Tap any image to enlarge it.</p>
       </div>
 
       <h3 class="sub-head">Windows &amp; desktop</h3>
@@ -631,8 +496,8 @@
           <figcaption><strong>Watch Party</strong><span>Create a room or join with a code</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/screenshots/themes.png" width="1280" height="800" alt="MoonTV themes settings with 28 dark and light palettes" loading="lazy" />
-          <figcaption><strong>Themes</strong><span>Moonrise plus dark and light palettes</span></figcaption>
+          <img src="assets/screenshots/themes.png" width="1280" height="800" alt="MoonTV Themes settings showing theme mode and dark palette swatches" loading="lazy" />
+          <figcaption><strong>Themes</strong><span>28 dark and light palettes, Moonrise by default</span></figcaption>
         </figure>
       </div>
 
@@ -659,6 +524,28 @@
           <figcaption><strong>Anime section</strong><span>Separate heading and count</span></figcaption>
         </figure>
       </div>
+
+      <details class="full-list">
+        <summary>Every screen, explained <span>What each page in the app is for.</span></summary>
+        <div class="fl-grid">
+          <div><h4>Welcome setup</h4><p>First-run onboarding: choose visible sections, theme and starting tab. Replay it any time from Settings → System &amp; About → Welcome setup.</p></div>
+          <div><h4>Home</h4><p>Movies / TV / Anime tabbed feed with the spotlight hero, genre bar and Pick For Me, Continue Watching, curated rows, My List and the Anime Airing Schedule.</p></div>
+          <div><h4>Movies · TV · Anime</h4><p>Dedicated category feeds with genre filters, endless rows and rated title cards; each tab keeps its scroll position and loaded artwork when you switch away.</p></div>
+          <div><h4>Search</h4><p>Search every catalog with Popular pills, instant suggestions, recent searches, type / genre / sort / grouped filters and the People &amp; Studios band.</p></div>
+          <div><h4>Title details</h4><p>Artwork, synopsis and metadata; Play, Trailer and My List; seasons and episodes with stills, progress and downloads; Batch Save, cast, More Like This and OP / ED themes.</p></div>
+          <div><h4>Player</h4><p>Full-screen or windowed playback with OSD controls, seek bar, skip buttons and Up Next, plus drawers for Episodes, Sources, Quality &amp; Video, Audio, Subtitles and More Tools.</p></div>
+          <div><h4>Profile → Overview &amp; Account</h4><p>Cover, avatar, watch statistics and streak, Friends &amp; Watch Party strip, and quick pills for Watch Party, Couch Remote, Saved Moments, Downloads and Community.</p></div>
+          <div><h4>Profile tabs</h4><p>Community &amp; Friends, Continue Watching, My List (buckets + Movies / TV / Anime sections), Saved Moments, Downloads, History and Your Stats.</p></div>
+          <div><h4>MoonTV Community</h4><p>Official Discord links, your community profile card, opt-in public sharing, friends, friend activity and public community profiles.</p></div>
+          <div><h4>Watch Party</h4><p>Create a room, share the 10-character code and watch together, or join a friend’s room to follow their play, pause, seek and episode changes.</p></div>
+          <div><h4>Wi-Fi Couch Remote</h4><p>Use your phone as a remote for MoonTV on your PC: find the PC or enter host + PIN, then control playback, volume, fullscreen and search.</p></div>
+          <div><h4>Settings</h4><p>Two-pane settings with 14 sections: Appearance, Themes, Playback, Subtitles, Sources, Network, Rust &amp; Memory, AniList, MyAnimeList, Trakt.tv, Wi-Fi Sync, Community Privacy, System &amp; About and Support.</p></div>
+          <div><h4>Wi-Fi Sync</h4><p>Start a PIN-protected sync host or pair with another device, then let progress, episode marks and My List merge over local Wi-Fi.</p></div>
+          <div><h4>Offline Downloads</h4><p>Downloaded movies and episodes grouped by title, with storage info, play and remove actions — playable with no connection.</p></div>
+          <div><h4>System &amp; About</h4><p>Build info, update checker, Backup &amp; Restore, Clear Watch History, Reset Settings, Welcome setup and the keyboard &amp; remote shortcut list.</p></div>
+          <div><h4>Windows app chrome</h4><p>Custom title bar with profile, offline, tracker pill, pin always-on-top and window buttons; first-play PC shortcut card; update gate when a new version is available.</p></div>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -813,5 +700,38 @@
     © 2026 MoonTV. MoonTV does not host, upload or distribute media. Third-party names and artwork belong to their respective owners. Bundled fonts are licensed under the SIL Open Font License.
   </div>
 </footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+  <button type="button" aria-label="Close screenshot">×</button>
+  <figure><img alt="" /><figcaption></figcaption></figure>
+</div>
+
+<script>
+(() => {
+  const lb = document.getElementById('lightbox');
+  if (!lb) return;
+  const img = lb.querySelector('img');
+  const cap = lb.querySelector('figcaption');
+  const close = () => { lb.hidden = true; document.body.classList.remove('lb-open'); };
+  const open = (el) => {
+    img.src = el.currentSrc || el.src;
+    img.alt = el.alt || '';
+    const fig = el.closest('figure');
+    const fc = fig && fig.querySelector('figcaption');
+    const parts = fc ? [fc.querySelector('strong'), fc.querySelector('span')].map(n => n && n.textContent.trim()).filter(Boolean) : [];
+    cap.textContent = parts.join(' — ') || (el.alt || '');
+    lb.hidden = false;
+    document.body.classList.add('lb-open');
+  };
+  document.querySelectorAll('.shot img, .moment-shot img, .moment-phones img').forEach(el => {
+    el.tabIndex = 0;
+    el.setAttribute('role', 'button');
+    el.addEventListener('click', () => open(el));
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(el); } });
+  });
+  lb.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) close(); });
+})();
+</script>
 </body>
 </html>
