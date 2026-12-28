@@ -7,7 +7,7 @@ Images and fonts used by the MoonTV website and README.
 | File | Use |
 |---|---|
 | `icon.png` | App icon, README/website favicon and Apple touch icon |
-| `social-preview.jpg` | README hero and link/social preview card (1200×630) — MoonTV branding with the desktop app |
+| `social-preview.jpg` | README hero and link/social preview card (1200×630) — MoonTV 3.2.5 banner with the real desktop home capture and a poster row (One Piece, Demon Slayer, Breaking Bad, Arcane, Dune, The Batman, Oppenheimer) |
 
 ## Fonts (`fonts/`)
 
@@ -15,11 +15,11 @@ Bundled for the website: **Sora**, **Manrope** and **JetBrains Mono**, all under
 
 ## Screenshots (`screenshots/`)
 
-Captured from MoonTV 3.1.x and 3.2.4 with local demo profiles; no real account, personal network details or viewing history is included.
+Captured from MoonTV 3.1.x–3.2.5 with local demo profiles; no real account, personal network details or viewing history is included.
 
 | File | Screen |
 |---|---|
-| `home.png` | Desktop home: artwork hero, Moonrise theme, curated rows |
+| `home.png` | Desktop home (3.2.5): Dune artwork hero, Moonrise theme, Continue Watching row (Dune, Interstellar, The Batman, Oppenheimer, Spider-Verse) |
 | `details.png` | Desktop title details with Play, seasons, episodes and cast |
 | `search.png` | Desktop search across movies, TV and anime |
 | `player.png` | Desktop player: subtitles, source, audio, quality and speed controls (3.2.4) |
@@ -30,11 +30,11 @@ Captured from MoonTV 3.1.x and 3.2.4 with local demo profiles; no real account, 
 | `couch-remote.png` | Wi-Fi Couch Remote: connect to a PC and control playback (3.2.4) |
 | `watch-party.png` | Watch Party dialog: create a room or join with a code (3.2.4) |
 | `themes.png` | Settings → Themes with dark and light palettes |
-| `phone-home.png` | Android home: five-tab bar and artwork hero |
-| `phone-details.png` | Android title details with sticky Play bar |
-| `phone-profile.png` | Android profile: stats, watch party and downloads |
-| `phone-mylist.png` | Android My List: TV section with count, buckets and Pick For Me (3.2.4) |
-| `phone-mylist-anime.png` | Android My List: Anime section with count and new-episode card (3.2.4) |
+| `phone-home.png` | Android home (3.2.5): five-tab bar, Dune hero and Continue Watching row |
+| `phone-details.png` | Android title details (3.2.5): Game of Thrones banner, logo, metadata, cast and sticky Play bar |
+| `phone-profile.png` | Android profile (3.2.5): MoonTV cover, 79 hours / 131 episodes stats, Watch Party, Couch Remote and library tiles |
+| `phone-mylist.png` | Android My List (3.2.5): Movies (Dune, Interstellar, The Batman, Oppenheimer, Spider-Verse) and start of TV section with counts and Pick For Me |
+| `phone-mylist-anime.png` | Android My List Anime section (3.2.5): One Piece, Demon Slayer, Attack on Titan, Solo Leveling, Jujutsu Kaisen with count and rewatch badge |
 
 ## Listing copy
 
