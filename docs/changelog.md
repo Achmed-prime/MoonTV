@@ -1,5 +1,12 @@
 # MoonTV Changelog
 
+## 3.2.6 - Anime audio state and hardsub handling
+
+- **Audio panel matches what is playing:** when English (DUB) is requested for an anime episode with no English dub, the Audio & Enhancement panel now checks/activates Japanese (Original · SOFTSUB) with "Currently playing - this episode has no English dub", dims the unavailable English (DUB) row without a checkmark (its subtext still says "Not available for this episode - playing Japanese (SUB)"), and the PAUSED info card badge reads SUB instead of DUB. The Audio chip already said Japanese (SUB).
+- **AnimeHeaven is labelled Hardsub EN:** server rows now read `Direct 1080p MP4 (Hardsub EN)` / `Mirror 1080p MP4 (Hardsub EN)` because English subtitles are burned into those MP4s and cannot be turned off. Switching to one shows a one-time notice - "English subtitles are burned into this AnimeHeaven video and can't be turned off. Pick another source for clean subtitles." - and the Subtitles drawer shows the same note.
+- **No double subtitles on hardsub sources:** with an AnimeHeaven source active, a chosen non-English softsub (e.g. German) is lifted 76px above the burned-in English line so the two do not collide; with English selected, auto-pick no longer stacks a second English softsub on top of the burned-in English (the chip shows Subtitle Off and the notice explains why).
+- Version **3.2.6** (Android versionCode `3002006`). Windows, Android, Linux, macOS and iOS are all rebuilt for 3.2.6. Includes all 3.2.5 fixes.
+
 ## 3.2.5 - TV remote fix, anime sources, subtitles and one guide button
 
 - **Android TV / Google TV remote in the player:** when the player controls are visible and no control is focused, Up/Down now moves focus into the bottom control row (last-used chip, else Episodes, else Subtitles) instead of changing volume, so Episodes and Subtitles are reachable with a physical TV remote. Left/Right still seeks; volume changes only while the volume control is focused; the seek bar keeps Left/Right for scrubbing while focused; OK on hidden controls still plays/pauses.

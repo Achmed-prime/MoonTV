@@ -69,7 +69,7 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 - **Episodes:** switch episodes or seasons without leaving the player.
 - **Sources:** pick a resolver or server stream, see source health, and test sources; placeholder splash clips and HTML pages are rejected so a dead mirror is never marked online; enable **Direct HLS / MP4 only** to skip embedded players.
 - **Quality & Video:** preferred quality, per-source quality streams, picture presets, fit and zoom, Ambilight, display mode and filter levels.
-- **Audio:** SUB / DUB, preferred audio language, embedded audio tracks, volume boost and Night Mode.
+- **Audio:** SUB / DUB, preferred audio language, embedded audio tracks, volume boost and Night Mode. For anime, the checked stream is always what is actually playing: when English (DUB) is unavailable, Japanese (Original · SOFTSUB) is checked and the DUB row is dimmed with "Not available for this episode — playing Japanese (SUB)"; the paused info card reads SUB.
 - **Subtitles:** language rows with versions, auto-translation, caption styling and timing offset.
 - **More Tools → Settings:** toggles for auto-skip intro/outro/recap/filler, auto-skip delay, Auto-Play Next Episode, Up Next countdown and resume behaviour.
 - **More Tools → More Tools:** **Moments, Frame Step & A-B Loop**, **Save Frame Screenshot**, **Stats for Nerds HUD**, **Picture-in-Picture / Mini Player**, **Cast to Smart TV (DLNA)**, **Watch Party Sync** and **Pin Window Always-on-Top** (desktop).
@@ -82,6 +82,7 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 - Timing offsets (`-0.5s / 0 / +0.5s`) at the bottom of Subtitles → Tracks are saved for that title; the global default lives in **Settings → Subtitles**.
 - **Auto-translate** converts subtitles to your target language. Caption styling covers font family, weight, size, colour, edge style, text opacity, background opacity and bottom distance.
 - Offline subtitles can be kept with downloads so captions work without internet.
+- **Hardsub sources (AnimeHeaven):** those MP4 mirrors have English subtitles burned into the video and are labelled `(Hardsub EN)` in Sources. They cannot be turned off; switching to one shows a notice, and the Subtitles drawer shows the same note. A German/other softsub you pick is lifted above the burned-in English line so they do not collide, and when English is selected no second English softsub is stacked on top of the burned-in English.
 
 ### Phone gestures
 

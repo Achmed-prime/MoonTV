@@ -16,13 +16,13 @@ No ads, sponsored placements, analytics or trackers in MoonTV itself. Some playb
 
 | Device | Version | Download |
 |---|---|---|
-| Windows 10/11 (x64) | 3.2.5 | `MoonTV-3.2.5-windows-x64.exe` (WebView2) |
-| Android / Android TV / Google TV / Fire TV | 3.2.5 | `MoonTV-3.2.5-android-universal.apk` (or the smaller `arm64-v8a` / `armeabi-v7a` builds) |
-| Linux (x64) | 3.2.5 | `MoonTV-3.2.5-linux-x64.deb`, `.rpm` or `.AppImage` (WebKitGTK 4.1 + GStreamer) |
-| macOS 12+ | 3.2.5 | `MoonTV-3.2.5-macos-universal.dmg` or `MoonTV-3.2.5-macos-universal-app.zip` |
-| iPhone / iPad (experimental) | 3.2.5 | `MoonTV-3.2.5-ios-unsigned.ipa` (Sideloadly / AltStore, free Apple ID, 7-day expiry) |
+| Windows 10/11 (x64) | 3.2.6 | `MoonTV-3.2.6-windows-x64.exe` (WebView2) |
+| Android / Android TV / Google TV / Fire TV | 3.2.6 | `MoonTV-3.2.6-android-universal.apk` (or the smaller `arm64-v8a` / `armeabi-v7a` builds) |
+| Linux (x64) | 3.2.6 | `MoonTV-3.2.6-linux-x64.deb`, `.rpm` or `.AppImage` (WebKitGTK 4.1 + GStreamer) |
+| macOS 12+ | 3.2.6 | `MoonTV-3.2.6-macos-universal.dmg` or `MoonTV-3.2.6-macos-universal-app.zip` |
+| iPhone / iPad (experimental) | 3.2.6 | `MoonTV-3.2.6-ios-unsigned.ipa` (Sideloadly / AltStore, free Apple ID, 7-day expiry) |
 
-Every platform is version 3.2.5: the Android TV / Google TV player remote fix, AnimeHeaven placeholder-clip fix, complete-release subtitle picking, macOS softsub/native-caption fix and one PC guide button. All Android APKs share one production signing key, so updates install in place and keep your data.
+Every platform is version 3.2.6: the audio panel now checks what is really playing (Japanese SUB when English DUB is unavailable), AnimeHeaven is labelled Hardsub EN with a notice and a lifted softsub so German/other subtitles do not collide with the burned-in English, and English softsubs are not stacked on an English hardsub. Includes all 3.2.5 fixes: TV remote D-pad navigation and vertical episode grid, AnimeHeaven placeholder-splash fix, complete-release subtitle picking, macOS WebKit captions disabled and one PC guide button. All Android APKs share one production signing key, so updates install in place and keep your data.
 
 ## How do offline downloads work?
 

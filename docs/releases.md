@@ -1,6 +1,29 @@
 # Releases
 
-## MoonTV 3.2.5 - TV remote fix, anime sources, subtitles and one guide button (current)
+## MoonTV 3.2.6 - Anime audio state and hardsub handling (current)
+
+- **Audio panel matches what is playing:** when English (DUB) is requested for an anime episode with no English dub, the Audio & Enhancement panel now checks/activates Japanese (Original · SOFTSUB) with "Currently playing - this episode has no English dub", dims the unavailable English (DUB) row without a checkmark, and the PAUSED info card badge reads SUB instead of DUB.
+- **AnimeHeaven is labelled Hardsub EN:** server rows read `Direct/Mirror 1080p MP4 (Hardsub EN)` because English subtitles are burned into those MP4s and cannot be turned off. Switching to one shows a one-time notice, and the Subtitles drawer shows the same note; pick another source for clean subtitles.
+- **No double subtitles on hardsub sources:** a chosen German/other softsub is lifted 76px above the burned-in English line so they do not collide; with English selected, auto-pick no longer stacks a second English softsub on the burned-in English.
+- Android versionCode `3002006` / versionName `3.2.6`. Windows, Android, Linux, macOS and iOS are all rebuilt for 3.2.6. Includes all 3.2.5 fixes: TV remote D-pad navigation and vertical TV episode grid, AnimeHeaven placeholder-splash fix and stream probe, complete-release subtitle picking with fallback notices, macOS WebKit captions disabled, and one PC guide button.
+
+### Downloads
+
+| Platform | Version | File | Notes |
+|---|---|---|---|
+| Windows 10/11 (x64) | 3.2.6 | [MoonTV.exe](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV.exe) · [GitHub EXE](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-windows-x64.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | 3.2.6 | [MoonTV-android-universal.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-universal.apk) · [GitHub APK](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | 3.2.6 | [MoonTV-android-arm64-v8a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-arm64-v8a.apk) · [GitHub APK](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | 3.2.6 | [MoonTV-android-armeabi-v7a.apk](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/MoonTV-android-armeabi-v7a.apk) · [GitHub APK](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-android-armeabi-v7a.apk) | Older devices |
+| Linux (x64) | 3.2.6 | [.AppImage](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-linux-x64.AppImage) · [.deb](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-linux-x64.deb) · [.rpm](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-linux-x64.rpm) | WebKitGTK 4.1 + GStreamer plugins |
+| macOS 12+ universal | 3.2.6 | [.dmg](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-macos-universal.dmg) · [.app.zip](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-macos-universal-app.zip) | Universal; ad-hoc signed, not notarized; includes the anime audio state and hardsub fixes |
+| iPhone / iPad (experimental) | 3.2.6 | [unsigned .ipa](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.6/MoonTV-3.2.6-ios-unsigned.ipa) | Sideloadly/AltStore, free Apple ID (7-day expiry) |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/tag/v3.2.6>
+
+Checksums: `SHA256SUMS-3.2.6.txt` in the v3.2.6 release covers every 3.2.6 file. The live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json) carries the Windows and Android 3.2.6 hashes and signature. Older releases remain available.
+
+## MoonTV 3.2.5 - TV remote fix, anime sources, subtitles and one guide button (previous)
 
 - **TV remote D-pad in the player:** with the player controls visible and no control focused, Up/Down moves focus into the bottom control row (last-used chip, else Episodes, else Subtitles) instead of changing volume. Episodes and Subtitles are now reachable on a physical Android TV / Google TV remote.
 - **Seeking and volume stay predictable:** Left/Right still seeks; volume changes only while the volume control is focused; the seek bar keeps Left/Right while focused; OK while controls are hidden still plays/pauses.
