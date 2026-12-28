@@ -7,7 +7,7 @@ Images and fonts used by the MoonTV website and README.
 | File | Use |
 |---|---|
 | `icon.png` | App icon, README/website favicon and Apple touch icon |
-| `social-preview.jpg` | README hero and link/social preview card (1200×630) — MoonTV 3.2.5 banner with the real desktop home capture and a poster row (One Piece, Demon Slayer, Breaking Bad, Arcane, Dune, The Batman, Oppenheimer) |
+| `social-preview.jpg` | README hero and link/social preview card (1200×630) — MoonTV 3.2.6 banner with the real desktop home capture and a poster row (One Piece, Demon Slayer, Breaking Bad, Arcane, Dune, The Batman, Oppenheimer) |
 
 ## Fonts (`fonts/`)
 
