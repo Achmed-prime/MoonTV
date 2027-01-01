@@ -4,28 +4,30 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 
 ## Getting started
 
-- Download the build for your device from [Releases](releases.md) or the [website](https://achmed-prime.github.io/MoonTV/).
+- Download the build for your device from [Releases](releases.md) or the [releases page](https://github.com/Achmed-prime/MoonTV/releases). Every platform - Windows, Android, Linux, macOS and iPhone/iPad - is current at 3.2.7.
 - **Windows:** run the EXE (WebView2 is required). **Android:** open the APK and allow installs from your browser or file manager. **Linux:** install the `.deb` / `.rpm` or make the `.AppImage` executable. **macOS:** open the `.dmg` and drag MoonTV to Applications. **iPhone/iPad:** sign the unsigned `.ipa` with Sideloadly or AltStore and a free Apple ID (see [Platform notes](#platform-notes)).
-- The first launch opens **Welcome setup**, where you choose visible sections, theme and starting tab. You can replay it any time from **Settings → System & About → Welcome setup**.
+- A short launch splash showing the real MoonTV logo (gold crescent, play mark and wordmark with their native glow on a dark backdrop) plays while MoonTV starts; tap or press any key to skip it. On first run, **Welcome setup** opens right after it: name, age group, country and language, then interests and genres, then theme and layout. You can replay it any time from **Settings → System & About → Welcome setup**.
 - No MoonTV account is needed. Profiles, history, My List, downloads and settings stay on your device.
 
 ## Navigation
 
 - **Phone:** five tabs — **Search, Movies, TV, Anime and Profile**. Settings opens from Profile.
 - **Desktop / TV:** **Movies, TV and Anime** tabs, plus search, settings and profile in the top bar. You can switch to a slim **Left Spine Rail** and choose the layout mode (Auto / TV / Desktop / Phone).
-- **Top bar chips:** Profile, Offline (downloads), tracker quick-connect, search, settings and your profile avatar. On Windows the custom title bar also holds pin always-on-top and the window buttons.
+- **Top bar chips:** Refresh, Profile, Offline (downloads), tracker quick-connect, search, settings and your profile avatar. On Windows the custom title bar also holds pin always-on-top and the window buttons.
 - Sections can be hidden in Welcome setup or **Settings → Appearance → Sections in navigation**. Search, Profile and Settings always stay available, and at least one video section stays visible.
 - Use **Back** (or Esc on desktop) to return; the top bar and rail follow your layout choice.
 
 ## Home
 
 - Switch between **Movies**, **TV** and **Anime** from the top bar on desktop/TV or the bottom bar on phones.
-- The artwork-led spotlight hero shows a title logo (when available), metadata, synopsis, **Play**, **+ My List**, carousel arrows and a progress line. Use the arrows or swipe to move through featured titles.
+- The artwork-led spotlight hero fills the desktop window with high-resolution background art, a title logo (when available), metadata, synopsis, **Play**, **+ My List**, carousel arrows and a progress line. Artwork is preloaded and decoded before it is shown, so the hero swaps in sharp with no blur. Use the arrows or swipe to move through featured titles.
 - Below the hero: **Continue Watching** when you have progress, your next-episode countdowns, **Recently Aired / Recently Released**, **Trending**, **Top Rated**, **Upcoming**, **My List** and an **Airing Schedule** on Anime.
 - The genre bar starts compact: **Pick For Me**, **All**, five popular genres and **More**. Expand it in place to see every genre.
 - Rows can be toggled and reordered in **Settings → Appearance** (Continue Watching row, Recently Aired & Trending rows, Row ordering, Pin My List on browse feeds).
 - Upcoming episodes show `AIRS MON DD` and stay locked until their local release date; unaired episodes can be hidden from cards.
 - MoonTV does not add algorithmic "For You" or "Because you watched…" shelves. The rows are curated and predictable.
+- **Refresh:** pull down at the top of a page on a phone to refresh, press the **Refresh** button in the top bar on desktop or with a TV remote D-pad, or press **F5**. The current page reloads from the catalog without losing your place when nothing changed.
+- **Artwork loads on entry:** hero art and visible posters are warmed as soon as a page opens and kept in a bounded decoded-image memory cache (smaller in Low-RAM mode), so pages and title cards appear with their images already in place. Rows keep end padding so the last card is never clipped.
 
 ## Movies, TV and Anime feeds
 
@@ -48,6 +50,7 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 - Backdrop artwork, title logo or title, status, rating, year, genres, runtime and synopsis.
 - A compact action row: **Play**, **Trailer** (when available), **My List**, season selector, and audio/subtitle preferences; anime adds **SUB / DUB**.
 - **Episodes** show stills, titles, air dates, overviews, watched progress and per-episode download buttons. Use **Batch Save** for a whole season or **Download Next 3 / 5 Unwatched Episodes**.
+- On phones and tablets (outside the desktop layout), a horizontally scrollable row of **season pills** sits above the Episodes list. Tap, click or focus them with a D-pad; choosing a season resets the episode page and episode search to the top.
 - Below: **Cast & Voice Actors**, **More Like This** and official **OP / ED themes** (anime).
 - On phones, **Play / SUB / + List** sits in a sticky bottom bar so the primary action is always in reach.
 
@@ -55,7 +58,7 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 
 ### Playback
 
-- MoonTV plays HLS and MP4 through its localhost Rust stream proxy. Direct sources play in MoonTV's native player; embedded third-party players are used only when no direct source is available.
+- MoonTV plays HLS and MP4 through its localhost Rust stream proxy, and every built-in source is a direct stream that plays in MoonTV's native player (embedded third-party iframe players are no longer included).
 - The seek bar shows chapters and buffer; the OSD shows title, clock, pin, keyboard shortcuts, lock, sleep timer and more tools.
 - **Skip Intro / Recap / Outro** buttons appear when chapter or AniSkip data marks a segment. Auto-skip can run automatically with a configurable delay.
 - **Next Episode** starts the next episode immediately; **Up Next** shows a countdown card at the end, and Auto-Play Next Episode continues without input. Next episodes can be pre-resolved while you watch.
@@ -67,22 +70,23 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 ### Player drawers
 
 - **Episodes:** switch episodes or seasons without leaving the player.
-- **Sources:** pick a resolver or server stream, see source health, and test sources; placeholder splash clips and HTML pages are rejected so a dead mirror is never marked online; enable **Direct HLS / MP4 only** to skip embedded players.
+- **Sources:** pick a native direct stream (VixSrc, VidSync, HDHub, VidApi, KissKH, MyCima, custom addon and the direct anime resolvers), see source health, and test sources; every built-in source plays in MoonTV's own player - embedded iframe players are no longer included. Placeholder splash clips and HTML pages are rejected so a dead mirror is never marked online.
 - **Quality & Video:** preferred quality, per-source quality streams, picture presets, fit and zoom, Ambilight, display mode and filter levels.
 - **Audio:** SUB / DUB, preferred audio language, embedded audio tracks, volume boost and Night Mode. For anime, the checked stream is always what is actually playing: when English (DUB) is unavailable, Japanese (Original · SOFTSUB) is checked and the DUB row is dimmed with "Not available for this episode — playing Japanese (SUB)"; the paused info card reads SUB.
-- **Subtitles:** language rows with versions, auto-translation, caption styling and timing offset.
+- **Subtitles:** every language row is a full-height button you can click or focus anywhere on the row, with separate translate and expand controls; expand to see OpenSubtitles versions, auto-translation, caption styling and timing offset.
 - **More Tools → Settings:** toggles for auto-skip intro/outro/recap/filler, auto-skip delay, Auto-Play Next Episode, Up Next countdown and resume behaviour.
 - **More Tools → More Tools:** **Moments, Frame Step & A-B Loop**, **Save Frame Screenshot**, **Stats for Nerds HUD**, **Picture-in-Picture / Mini Player**, **Cast to Smart TV (DLNA)**, **Watch Party Sync** and **Pin Window Always-on-Top** (desktop).
 
 ### Subtitles and translation
 
-- The **Subtitles** drawer lists each language once; click the language name to use its best-synced version, or expand the chevron to see every release version.
-- MoonTV lists several release versions per language and auto-picks the version that matches the episode's timing, correcting constant offsets and frame-rate drift; the chosen version is remembered per show. When scores tie (common for anime), the release that covers the whole episode wins - for example the full OpenSubtitles German track instead of a provider track that starts late.
-- If your preferred subtitle language is not available for the current source, a short toast says which language is playing instead. A track that cannot be loaded never keeps a stale language label. On macOS, captions embedded in an HLS stream are suppressed so only the subtitle you picked is shown.
+- **Multiple subtitle sources:** every direct source offers OpenSubtitles v3 tracks alongside its own provider subtitles - stream/HLS captions and provider VTT tracks - deduplicated by URL. Online subtitle search stays OpenSubtitles v3, and provider captions remain the timing reference for aligning external subtitles.
+- The **Subtitles** drawer lists each language once; every language row is a single full-height button, so pressing anywhere on it selects the best-synced version. The chevron is its own button that expands every release version, and the Preferred Language card is a full button too.
+- MoonTV lists several OpenSubtitles release versions per language and auto-picks the version that matches the episode's timing, correcting constant offsets and frame-rate drift; the chosen version is remembered per show. When scores tie, the release that covers the whole episode wins.
+- If your preferred subtitle language is not available, a short toast says which language is playing instead. A track that cannot be loaded never keeps a stale language label. On macOS, captions embedded in an HLS stream are suppressed so only the subtitle you picked is shown.
 - Timing offsets (`-0.5s / 0 / +0.5s`) at the bottom of Subtitles → Tracks are saved for that title; the global default lives in **Settings → Subtitles**.
 - **Auto-translate** converts subtitles to your target language. Caption styling covers font family, weight, size, colour, edge style, text opacity, background opacity and bottom distance.
 - Offline subtitles can be kept with downloads so captions work without internet.
-- **Hardsub sources (AnimeHeaven):** those MP4 mirrors have English subtitles burned into the video and are labelled `(Hardsub EN)` in Sources. They cannot be turned off; switching to one shows a notice, and the Subtitles drawer shows the same note. A German/other softsub you pick is lifted above the burned-in English line so they do not collide, and when English is selected no second English softsub is stacked on top of the burned-in English.
+- **Hardsub sources (AnimeHeaven):** those MP4 mirrors have English subtitles burned into the video and are labelled `(Hardsub EN)` in Sources. They cannot be turned off; switching to one shows a notice, and the Subtitles drawer shows the same note. A German/other softsub you pick (from OpenSubtitles) is lifted above the burned-in English line so they do not collide, and when English is selected no second English softsub is stacked on top of the burned-in English.
 
 ### Phone gestures
 
@@ -165,7 +169,7 @@ MoonTV brings movies, TV and anime together for Windows, Android, Android TV, Li
 | **Themes** | Palette picker, theme mode and daylight/night palettes |
 | **Playback** | Preferred quality, video fit and framing, Ambilight, display mode, audio options, player HUD, auto-skip, auto-play next, resume, auto-fallback, mobile gestures |
 | **Subtitles** | Preferred language, translation engine and target language, caption styling, background, position and default timing offset |
-| **Sources** | Anime source priority, Movies & TV resolver priority, optional TMDB API key, Direct HLS / MP4 only, failover timing, source health diagnostics |
+| **Sources** | Anime source priority, Movies & TV primary source and resolver priority (Auto / VixSrc / VidSync / HDHub / VidApi / KissKH), optional TMDB API key, failover timing, source health diagnostics |
 | **Network** | DNS diagnostic check, latency and catalog region, localhost stream proxy, PC Remote Receiver and Couch Remote |
 | **Rust & Memory** | HLS buffer profile, low-RAM mode, pre-resolve next episode, catalog memory cap, full video downloads, download quality, offline storage, stream proxy and cache stats |
 | **AniList** | AniList username/token, two-way sync and connect |

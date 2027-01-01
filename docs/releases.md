@@ -1,6 +1,43 @@
 # Releases
 
-## MoonTV 3.2.6 - Anime audio state and hardsub handling (current)
+## MoonTV 3.2.7 - Multiple subtitle sources, larger hero, phone season selector, launch splash and Welcome (current)
+
+- **Multiple subtitle sources:** OpenSubtitles v3 tracks are shared across every direct source alongside each source's own provider subtitles - stream/HLS captions (VixSrc, VidApi, etc.) and provider VTT tracks (KickAss, Miruro, MegaPlay, AnimeTV) - with duplicate URLs removed. Online subtitle search stays OpenSubtitles v3.
+- **Full-box subtitle controls:** every subtitle language row in the Subtitles drawer is a real full-height button, with separate 40 px translate and expand buttons and a real Preferred Language button.
+- **Bigger, sharper hero:** the desktop spotlight hero fills the window instead of capping at 1240 px, with a larger title, synopsis and Play / My List buttons while official title logos stay compact (up to 104 px tall). Metahub artwork is upgraded to large backdrops, medium posters and large logos everywhere.
+- **Instant hero and title pages, no loading skeletons:** paging the hero swaps the title, logo, metadata and buttons immediately and brings in the prefetched, decoded backdrop when ready; the plain title stays visible until the logo is decoded. Title/episode pages paint immediately from the clicked card with no skeleton or shimmer placeholders, keep the decoded backdrop and logo when changing season, episode page, search or save state, and cache opened titles for the session. Detail logos are 72 px tall on desktop and 60 px on phones.
+- **No blur-until-loaded:** the details skeleton backdrop and player boot backdrop are sharp immediately, and hero art is preloaded and decoded before it is shown.
+- **Phone Episodes season selector:** a horizontally scrollable row of season pills sits above the episode ranges outside the desktop layout, focusable by touch and D-pad, and selecting a season resets the episode page and search.
+- **Launch splash + Welcome setup:** a skippable, reduced-motion-aware launch splash with the real MoonTV lockup and its native golden glow plays first on a dark cinema backdrop, then the first-run Welcome wizard opens reliably.
+- **Fresh feeds after updating:** feed caches are versioned (`home_feed_v2`, `cat_v2_*`, WebView feed cache v8) and legacy cached feeds are pruned on startup, so anime heroes cached without title logos and pre-3.2.7 `medium` artwork URLs are replaced on first launch; the anime hero artwork lookup allows up to 4 s on cold starts.
+- **Cleaner Anime and TV feeds:** the Anime hero shows one card per show, collapsing duplicate seasons such as "Black Clover" and "Black Clover Season 2"; anime is kept out of the TV tab and TV rows (Cinemeta, TMDB and TVMaze Japanese Animation entries are filtered, Western animation stays).
+- **Translate icon feedback + calm placeholders:** each subtitle track's translate button turns orange while translating and stays orange for the active translated track; pressing it again turns translation off and restores the original captions. The choice is saved in Subtitles settings. Title pages keep their instant backdrop and title, animating placeholders that mirror the full page (meta, genres, actions, synopsis, episode rows and cast grid) until details arrive, poster cards show a soft accent sweep while their artwork loads, and catalog cards are top-aligned with a reserved genre line so every poster and title shares one baseline.
+- **Refresh on every screen:** pull down at the top of a page on phone (Pull / Release / Refreshing indicator), press the new top-bar Refresh button on desktop or with a TV remote D-pad, or press F5. Catalog refreshes bypass the backend cache and update the saved feed without flicker when nothing changed; Profile, Search, Settings, filmography, community and remote screens refresh in place.
+- **Artwork loads on page entry:** pages warm hero backdrops/logos and every visible card immediately, decoded images are held in a bounded memory cache (smaller in Low-RAM mode) and reused across page switches, and card images load eagerly, so pages open with artwork already in place.
+- **Clean row ends:** horizontal rows keep end padding and scroll-padding on desktop, phone and TV layouts so the last card is never clipped; finished or failed endless rows stop requesting, drop the loading card and stay stable.
+- **Native-player sources only:** built-in iframe/embed players (RiveStream, VidLink Pro, VidFast, VidPrime, VixSrc Cloud, MegaPlay / AnimeTV.mx / VidLink embeds) are removed, so every movie, TV and anime source plays in MoonTV's own player with OpenSubtitles v3. New native direct providers: VidSync (HLS with host fallback), HDHub (4K/1080p/720p MP4) and VidApi (HLS/MP4, with the localhost proxy inheriting the signed `token` into child `/plp/` playlists and segments), alongside VixSrc Direct and the direct anime resolvers. The redundant "Direct HLS / MP4 only" toggle is removed; Settings → Sources offers Auto / VixSrc / VidSync / HDHub / VidApi and migrates saved orders.
+- **KissKH + Cinejoy subtitles + PC episode strip drag:** KissKH (Asian dramas/movies, signed `kkey` stream + subtitle API) joins the Movies & TV resolvers with its own subtitle tracks; Cinejoy's open subtitle database (`subs.wing.st`, TMDB-keyed SRTs) is merged as an extra subtitle source for every Movies & TV stream; on PC the Episodes strip can be grabbed and dragged horizontally (with momentum) and a vertical mouse wheel scrolls it sideways.
+- **VidApi playback fixed + cleaner source headers:** VidApi's `/plp/` playlists serve JPEG-wrapped MPEG-TS segments (`/staticp/...jpg`); the localhost proxy now strips the JPEG prefix before playback, and the embed origin follows the provider's current host. Source group headers in the Video Sources drawer center their provider name ("VidApi", "VixSrc Direct", "MyCima") with proper left padding.
+- Android versionCode `3002007` / versionName `3.2.7`. Windows, Android, Linux, macOS and iOS are all rebuilt for 3.2.7.
+
+### Downloads
+
+| Platform | Version | File | Notes |
+|---|---|---|---|
+| Windows 10/11 (x64) | 3.2.7 | [MoonTV-3.2.7-windows-x64.exe](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-windows-x64.exe) | Single-file Tauri 2 build with WebView2 |
+| Android universal (recommended) | 3.2.7 | [MoonTV-3.2.7-android-universal.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-android-universal.apk) | arm64-v8a + armeabi-v7a; phones and TV |
+| Android 64-bit | 3.2.7 | [MoonTV-3.2.7-android-arm64-v8a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-android-arm64-v8a.apk) | Modern phones |
+| Android 32-bit | 3.2.7 | [MoonTV-3.2.7-android-armeabi-v7a.apk](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-android-armeabi-v7a.apk) | Older devices |
+| Linux (x64) | 3.2.7 | [.AppImage](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-linux-x64.AppImage) - [.deb](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-linux-x64.deb) - [.rpm](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-linux-x64.rpm) | WebKitGTK 4.1 + GStreamer plugins |
+| macOS 12+ universal | 3.2.7 | [.dmg](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-macos-universal.dmg) - [.app.zip](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-macos-universal-app.zip) | Universal; ad-hoc signed, not notarized |
+| iPhone / iPad (experimental) | 3.2.7 | [unsigned .ipa](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/MoonTV-3.2.7-ios-unsigned.ipa) | Sideloadly/AltStore, free Apple ID (7-day expiry) |
+| Checksums | 3.2.7 | [SHA256SUMS-3.2.7.txt](https://github.com/Achmed-prime/MoonTV/releases/download/v3.2.7/SHA256SUMS-3.2.7.txt) | SHA-256 for every 3.2.7 file |
+
+GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/tag/v3.2.7>
+
+Checksums: `SHA256SUMS-3.2.7.txt` covers every 3.2.7 file (10 files). The [version manifest](https://github.com/Achmed-prime/MoonTV/releases) carries the Windows and Android 3.2.7 hashes and signature once published.
+
+## MoonTV 3.2.6 - Anime audio state and hardsub handling (previous)
 
 - **Audio panel matches what is playing:** when English (DUB) is requested for an anime episode with no English dub, the Audio & Enhancement panel now checks/activates Japanese (Original · SOFTSUB) with "Currently playing - this episode has no English dub", dims the unavailable English (DUB) row without a checkmark, and the PAUSED info card badge reads SUB instead of DUB.
 - **AnimeHeaven is labelled Hardsub EN:** server rows read `Direct/Mirror 1080p MP4 (Hardsub EN)` because English subtitles are burned into those MP4s and cannot be turned off. Switching to one shows a one-time notice, and the Subtitles drawer shows the same note; pick another source for clean subtitles.
@@ -23,7 +60,7 @@ GitHub release: <https://github.com/Achmed-prime/MoonTV/releases/tag/v3.2.6>
 
 Checksums: `SHA256SUMS-3.2.6.txt` in the v3.2.6 release covers every 3.2.6 file. The live [version manifest](https://pub-3fb3895db2b44ee7a5744ab24cc956bf.r2.dev/version.json) carries the Windows and Android 3.2.6 hashes and signature. Older releases remain available.
 
-## MoonTV 3.2.5 - TV remote fix, anime sources, subtitles and one guide button (previous)
+## MoonTV 3.2.5 - TV remote fix, anime sources, subtitles and one guide button
 
 - **TV remote D-pad in the player:** with the player controls visible and no control focused, Up/Down moves focus into the bottom control row (last-used chip, else Episodes, else Subtitles) instead of changing volume. Episodes and Subtitles are now reachable on a physical Android TV / Google TV remote.
 - **Seeking and volume stay predictable:** Left/Right still seeks; volume changes only while the volume control is focused; the seek bar keeps Left/Right while focused; OK while controls are hidden still plays/pauses.
@@ -269,4 +306,4 @@ Checksums are listed in the release's `SHA256SUMS-3.1.5.txt` and in the live [ve
 
 ## Release history
 
-Current and previous releases stay available on GitHub Releases, and Discord #releases keeps its history. The website changelog keeps a concise history of each version.
+Current and previous releases stay available on GitHub Releases, and Discord #releases keeps its history. The [changelog](changelog.md) keeps a concise history of each version.

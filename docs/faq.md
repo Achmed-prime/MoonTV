@@ -10,19 +10,19 @@ No. MoonTV is server-free. Wi-Fi Sync and Couch Remote work directly between you
 
 ## Does MoonTV show ads or track users?
 
-No ads, sponsored placements, analytics or trackers in MoonTV itself. Some playback sources are embedded third-party players with their own controls; a direct HLS/MP4 source plays in MoonTV's player.
+No ads, sponsored placements, analytics or trackers in MoonTV itself. Every built-in movie, TV and anime source is a direct HLS/MP4 stream that plays in MoonTV's own player - embedded third-party iframe players are not used.
 
 ## Which download is for my device?
 
 | Device | Version | Download |
 |---|---|---|
-| Windows 10/11 (x64) | 3.2.6 | `MoonTV-3.2.6-windows-x64.exe` (WebView2) |
-| Android / Android TV / Google TV / Fire TV | 3.2.6 | `MoonTV-3.2.6-android-universal.apk` (or the smaller `arm64-v8a` / `armeabi-v7a` builds) |
-| Linux (x64) | 3.2.6 | `MoonTV-3.2.6-linux-x64.deb`, `.rpm` or `.AppImage` (WebKitGTK 4.1 + GStreamer) |
-| macOS 12+ | 3.2.6 | `MoonTV-3.2.6-macos-universal.dmg` or `MoonTV-3.2.6-macos-universal-app.zip` |
-| iPhone / iPad (experimental) | 3.2.6 | `MoonTV-3.2.6-ios-unsigned.ipa` (Sideloadly / AltStore, free Apple ID, 7-day expiry) |
+| Windows 10/11 (x64) | 3.2.7 | `MoonTV-3.2.7-windows-x64.exe` (WebView2) |
+| Android / Android TV / Google TV / Fire TV | 3.2.7 | `MoonTV-3.2.7-android-universal.apk` (or the smaller `arm64-v8a` / `armeabi-v7a` builds) |
+| Linux (x64) | 3.2.7 | `MoonTV-3.2.7-linux-x64.deb`, `.rpm` or `.AppImage` (WebKitGTK 4.1 + GStreamer) |
+| macOS 12+ | 3.2.7 | `MoonTV-3.2.7-macos-universal.dmg` or `MoonTV-3.2.7-macos-universal-app.zip` |
+| iPhone / iPad (experimental) | 3.2.7 | `MoonTV-3.2.7-ios-unsigned.ipa` (Sideloadly / AltStore, free Apple ID, 7-day expiry) |
 
-Every platform is version 3.2.6: the audio panel now checks what is really playing (Japanese SUB when English DUB is unavailable), AnimeHeaven is labelled Hardsub EN with a notice and a lifted softsub so German/other subtitles do not collide with the burned-in English, and English softsubs are not stacked on an English hardsub. Includes all 3.2.5 fixes: TV remote D-pad navigation and vertical episode grid, AnimeHeaven placeholder-splash fix, complete-release subtitle picking, macOS WebKit captions disabled and one PC guide button. All Android APKs share one production signing key, so updates install in place and keep your data.
+Every platform is version 3.2.7: OpenSubtitles v3 and provider captions/VTT tracks are all offered as subtitle sources, subtitle language rows are full-box buttons, KissKH joins the Movies & TV resolvers and Cinejoy's subtitle database is added as an extra subtitle source, the desktop hero fills the window with higher-resolution artwork and no blur-until-loaded, phones get a scrollable season selector above the episodes, a launch splash with the real MoonTV logo and its golden glow is followed by a reliable first-run Welcome setup, and catalog feed caches are versioned so old cached feeds are replaced on first launch. All Android APKs share one production signing key, so updates install in place and keep your data.
 
 ## How do offline downloads work?
 
